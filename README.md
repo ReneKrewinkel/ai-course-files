@@ -1,10 +1,7 @@
 # AI & Agentic Software Development — Examples 01–09
 
-Pak dit ZIP-bestand uit in de bovenliggende map van `ai-development-course/` (of kopieer de map `examples/` naar de projectroot). Er is geen Docusaurus-installatie nodig om de voorbeeldprojecten te gebruiken.
 
 ## Bestaande cursusversies
-
-De mappen `module-01` tot en met `module-09` zijn byte-identieke kopieën van de voorbeeldmappen uit de Docusaurus-pakketten; voor module 09 is de gecorrigeerde v2 gebruikt. De onderliggende directorystructuur blijft ongewijzigd. Bestaande bestanden met dezelfde naam kunnen bij uitpakken worden vervangen: maak eerst een back-up van eigen wijzigingen.
 
 | Module | Onderwerp | Startmap relatief aan examples/ | Bestanden |
 |---|---|---|---:|
