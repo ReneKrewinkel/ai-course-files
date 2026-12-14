@@ -1,0 +1,256 @@
+[
+  {
+    "id": "S01",
+    "name": "Architecture & boundaries",
+    "scope": "generic",
+    "dependencies": [],
+    "objective": "Behoud componentgrenzen en goedgekeurde beslissingen.",
+    "checks": "Controleer gewijzigde bestanden en afhankelijkheden tegen HLD/ASD.",
+    "exclusions": "Geen nieuwe architectuur zonder besluit.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S02",
+    "name": "Issue execution & traceability",
+    "scope": "generic",
+    "dependencies": [],
+    "objective": "Werk uitsluitend aan een afgebakend issue met bewijs.",
+    "checks": "Koppel wijziging aan issue, criteria en geplande tests.",
+    "exclusions": "Geen statuswijziging of merge zonder bevoegdheid.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S03",
+    "name": "Security & data handling",
+    "scope": "generic",
+    "dependencies": [],
+    "objective": "Voorkom ongeautoriseerde toegang, egress en secret leakage.",
+    "checks": "Negatieve toegangs- en dataklassificatietests; deny by default.",
+    "exclusions": "Geen geheimen in context of logs.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S04",
+    "name": "Testing & evidence",
+    "scope": "generic",
+    "dependencies": [],
+    "objective": "Maak positieve, negatieve en grenstests reproduceerbaar.",
+    "checks": "Bewaar werkelijk uitgevoerde commands, exitcodes en beperkingen.",
+    "exclusions": "Geen fictieve PASS.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S05",
+    "name": "JavaScript engineering",
+    "scope": "generic",
+    "dependencies": [
+      "S01"
+    ],
+    "objective": "Realiseer de gekozen Node.js-variant.",
+    "checks": "Syntax, lint en passende unit tests.",
+    "exclusions": "Geen Python-code vertalen tenzij expliciet gevraagd.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S06",
+    "name": "Python engineering",
+    "scope": "generic",
+    "dependencies": [
+      "S01"
+    ],
+    "objective": "Realiseer de gekozen Python-variant.",
+    "checks": "Compile, lint en passende unit tests.",
+    "exclusions": "Geen JavaScript-code vertalen tenzij expliciet gevraagd.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S07",
+    "name": "REST & schema contracts",
+    "scope": "generic",
+    "dependencies": [
+      "S03",
+      "S04"
+    ],
+    "objective": "Respecteer input/output en gecontroleerde foutmapping.",
+    "checks": "Schema-, grens- en negatieve HTTP-tests.",
+    "exclusions": "Geen nieuwe API-velden buiten goedgekeurd contract.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S08",
+    "name": "Identity & authorization",
+    "scope": "project",
+    "dependencies": [
+      "S03"
+    ],
+    "objective": "Gebruik alleen geverifieerde identiteit en server-side scopes.",
+    "checks": "Ontbrekende, vervalste en verlopen claims weigeren.",
+    "exclusions": "Geen identity provider kiezen zolang Q-001 openstaat.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S09",
+    "name": "Document lifecycle",
+    "scope": "project",
+    "dependencies": [
+      "S01",
+      "S03"
+    ],
+    "objective": "Bescherm immutable versies en actieve documentstatus.",
+    "checks": "Test staging, activatie, intrekking en scope.",
+    "exclusions": "Geen onbevestigde retentiepolicy.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S10",
+    "name": "Persistence & recovery",
+    "scope": "project",
+    "dependencies": [
+      "S03",
+      "S04"
+    ],
+    "objective": "Bewaak transacties, opslagintegriteit en herstel.",
+    "checks": "Test onderbreking, herstart en herstel met fixtures.",
+    "exclusions": "Geen fysieke cleanup zonder besluit.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S11",
+    "name": "Concurrency & idempotency",
+    "scope": "generic",
+    "dependencies": [
+      "S04"
+    ],
+    "objective": "Voorkom dubbel werk en races.",
+    "checks": "Test concurrerende claims, replay en stale updates.",
+    "exclusions": "Geen lock/lease-details verzinnen.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S12",
+    "name": "Chunking & embeddings",
+    "scope": "project",
+    "dependencies": [
+      "S04"
+    ],
+    "objective": "Respecteer chunk- en embeddingcontracten.",
+    "checks": "Test Unicode, lege tekst en dimensies.",
+    "exclusions": "Geen echte klantdata gebruiken.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S13",
+    "name": "Qdrant vector repository",
+    "scope": "project",
+    "dependencies": [
+      "S03",
+      "S04"
+    ],
+    "objective": "Beperk vectoroperaties tot juiste collectie en scope.",
+    "checks": "Test stabiele IDs, filtering en generatieisolatie.",
+    "exclusions": "Geen productiecollectie wijzigen.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S14",
+    "name": "RAG retrieval & context",
+    "scope": "project",
+    "dependencies": [
+      "S03",
+      "S13"
+    ],
+    "objective": "Selecteer uitsluitend toegestane, relevante context.",
+    "checks": "Test postfilter, contextbudget en ontbrekende kennis.",
+    "exclusions": "Geen filtercontrole aan het LLM delegeren.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S15",
+    "name": "Generation & output validation",
+    "scope": "project",
+    "dependencies": [
+      "S03",
+      "S04"
+    ],
+    "objective": "Valideer schema, bronlidmaatschap en antwoordstatus.",
+    "checks": "Test refusal, incomplete en onbekende bronnen.",
+    "exclusions": "Geen feitelijke garantie afleiden uit schema.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S16",
+    "name": "Observability & configuration",
+    "scope": "generic",
+    "dependencies": [
+      "S03"
+    ],
+    "objective": "Gebruik veilige configuratie, correlatie-ID en minimale logs.",
+    "checks": "Controleer ontbrekende config en redactie.",
+    "exclusions": "Geen prompts, tokens of documenten loggen.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S17",
+    "name": "Evaluation & performance",
+    "scope": "generic",
+    "dependencies": [
+      "S04"
+    ],
+    "objective": "Meet retrieval, groundedness, latency en capaciteit afzonderlijk.",
+    "checks": "Leg dataset, condities, meetmethode en ruwe resultaten vast.",
+    "exclusions": "Geen onbewezen benchmarkclaims.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S18",
+    "name": "MCP integration",
+    "scope": "generic",
+    "dependencies": [
+      "S03",
+      "S07"
+    ],
+    "objective": "Gebruik expliciete toolcontracten en beperkte rechten.",
+    "checks": "Test discovery, schema en deny-cases.",
+    "exclusions": "Geen impliciete write-permission.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S19",
+    "name": "n8n orchestration",
+    "scope": "generic",
+    "dependencies": [
+      "S03",
+      "S04",
+      "S11"
+    ],
+    "objective": "Maak begrensde workflows met gecontroleerde fouten.",
+    "checks": "Test branching, retries, limieten en approval.",
+    "exclusions": "Geen onbeperkte agent-loop of productieactivatie.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S20",
+    "name": "Git & review",
+    "scope": "generic",
+    "dependencies": [
+      "S02",
+      "S04"
+    ],
+    "objective": "Maak reviewbare wijzigingen met bewijs.",
+    "checks": "Controleer diff, branch en PR-scope.",
+    "exclusions": "Geen force push, merge of externe write zonder toestemming.",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "S21",
+    "name": "Documentation as code",
+    "scope": "generic",
+    "dependencies": [
+      "S02"
+    ],
+    "objective": "Documenteer aantoonbaar gerealiseerde functionaliteit.",
+    "checks": "Controleer links, status en bronbestanden.",
+    "exclusions": "Geen geplande features als gerealiseerd beschrijven.",
+    "status": "CANDIDATE"
+  }
+]

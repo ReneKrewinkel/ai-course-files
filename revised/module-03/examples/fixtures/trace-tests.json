@@ -1,0 +1,14 @@
+[
+  {
+    "id": "TC-001",
+    "requirement": "FR-001"
+  },
+  {
+    "id": "TC-002",
+    "requirement": "FR-002"
+  },
+  {
+    "id": "TC-003",
+    "requirement": "FR-003"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "uploaded": [
+    "indexing",
+    "deleting"
+  ],
+  "indexing": [
+    "indexed",
+    "failed"
+  ],
+  "failed": [
+    "indexing",
+    "deleting"
+  ],
+  "indexed": [
+    "updating",
+    "deleting"
+  ],
+  "updating": [
+    "indexed",
+    "update_failed"
+  ],
+  "update_failed": [
+    "updating",
+    "indexed",
+    "deleting"
+  ],
+  "deleting": [
+    "deleted",
+    "delete_failed"
+  ],
+  "delete_failed": [
+    "deleting"
+  ],
+  "deleted": []
+}

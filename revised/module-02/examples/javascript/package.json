@@ -1,0 +1,17 @@
+{
+  "name": "knowledge-assistant-v02-js",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "openai": "^5.0.0",
+    "dotenv": "^16.5.0"
+  },
+  "scripts": {
+    "test": "node --test core.test.js",
+    "ingest": "node ingest.js",
+    "start": "node app.js"
+  }
+}

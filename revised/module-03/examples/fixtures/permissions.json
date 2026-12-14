@@ -1,0 +1,16 @@
+{
+  "employee": [
+    "questions:create",
+    "sources:read"
+  ],
+  "admin": [
+    "questions:create",
+    "sources:read",
+    "documents:create",
+    "documents:update",
+    "documents:delete",
+    "documents:read",
+    "indexing:manage",
+    "system:read"
+  ]
+}

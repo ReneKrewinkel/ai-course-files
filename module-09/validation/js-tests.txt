@@ -1,0 +1,352 @@
+TAP version 13
+# Subtest: M09-S01-P expected and altered proposal
+ok 1 - M09-S01-P expected and altered proposal
+  ---
+  duration_ms: 2.417838
+  type: 'test'
+  ...
+# Subtest: M09-S01-N expected and altered proposal
+ok 2 - M09-S01-N expected and altered proposal
+  ---
+  duration_ms: 0.29227
+  type: 'test'
+  ...
+# Subtest: M09-S02-P expected and altered proposal
+ok 3 - M09-S02-P expected and altered proposal
+  ---
+  duration_ms: 0.103145
+  type: 'test'
+  ...
+# Subtest: M09-S02-N expected and altered proposal
+ok 4 - M09-S02-N expected and altered proposal
+  ---
+  duration_ms: 0.071778
+  type: 'test'
+  ...
+# Subtest: M09-S03-P expected and altered proposal
+ok 5 - M09-S03-P expected and altered proposal
+  ---
+  duration_ms: 0.136435
+  type: 'test'
+  ...
+# Subtest: M09-S03-N expected and altered proposal
+ok 6 - M09-S03-N expected and altered proposal
+  ---
+  duration_ms: 0.075243
+  type: 'test'
+  ...
+# Subtest: M09-S04-P expected and altered proposal
+ok 7 - M09-S04-P expected and altered proposal
+  ---
+  duration_ms: 0.157767
+  type: 'test'
+  ...
+# Subtest: M09-S04-N expected and altered proposal
+ok 8 - M09-S04-N expected and altered proposal
+  ---
+  duration_ms: 0.071467
+  type: 'test'
+  ...
+# Subtest: M09-S05-P expected and altered proposal
+ok 9 - M09-S05-P expected and altered proposal
+  ---
+  duration_ms: 0.231298
+  type: 'test'
+  ...
+# Subtest: M09-S05-N expected and altered proposal
+ok 10 - M09-S05-N expected and altered proposal
+  ---
+  duration_ms: 0.383027
+  type: 'test'
+  ...
+# Subtest: M09-S06-P expected and altered proposal
+ok 11 - M09-S06-P expected and altered proposal
+  ---
+  duration_ms: 0.1998
+  type: 'test'
+  ...
+# Subtest: M09-S06-N expected and altered proposal
+ok 12 - M09-S06-N expected and altered proposal
+  ---
+  duration_ms: 0.063065
+  type: 'test'
+  ...
+# Subtest: M09-S07-P expected and altered proposal
+ok 13 - M09-S07-P expected and altered proposal
+  ---
+  duration_ms: 0.048153
+  type: 'test'
+  ...
+# Subtest: M09-S07-N expected and altered proposal
+ok 14 - M09-S07-N expected and altered proposal
+  ---
+  duration_ms: 0.047892
+  type: 'test'
+  ...
+# Subtest: M09-S08-P expected and altered proposal
+ok 15 - M09-S08-P expected and altered proposal
+  ---
+  duration_ms: 0.041733
+  type: 'test'
+  ...
+# Subtest: M09-S08-N expected and altered proposal
+ok 16 - M09-S08-N expected and altered proposal
+  ---
+  duration_ms: 0.037686
+  type: 'test'
+  ...
+# Subtest: M09-S09-P expected and altered proposal
+ok 17 - M09-S09-P expected and altered proposal
+  ---
+  duration_ms: 0.037025
+  type: 'test'
+  ...
+# Subtest: M09-S09-N expected and altered proposal
+ok 18 - M09-S09-N expected and altered proposal
+  ---
+  duration_ms: 0.036585
+  type: 'test'
+  ...
+# Subtest: M09-S10-P expected and altered proposal
+ok 19 - M09-S10-P expected and altered proposal
+  ---
+  duration_ms: 0.041803
+  type: 'test'
+  ...
+# Subtest: M09-S10-N expected and altered proposal
+ok 20 - M09-S10-N expected and altered proposal
+  ---
+  duration_ms: 1.214668
+  type: 'test'
+  ...
+# Subtest: M09-S11-P expected and altered proposal
+ok 21 - M09-S11-P expected and altered proposal
+  ---
+  duration_ms: 0.142334
+  type: 'test'
+  ...
+# Subtest: M09-S11-N expected and altered proposal
+ok 22 - M09-S11-N expected and altered proposal
+  ---
+  duration_ms: 0.056515
+  type: 'test'
+  ...
+# Subtest: M09-S12-P expected and altered proposal
+ok 23 - M09-S12-P expected and altered proposal
+  ---
+  duration_ms: 0.041853
+  type: 'test'
+  ...
+# Subtest: M09-S12-N expected and altered proposal
+ok 24 - M09-S12-N expected and altered proposal
+  ---
+  duration_ms: 0.037937
+  type: 'test'
+  ...
+# Subtest: M09-S13-P expected and altered proposal
+ok 25 - M09-S13-P expected and altered proposal
+  ---
+  duration_ms: 0.038278
+  type: 'test'
+  ...
+# Subtest: M09-S13-N expected and altered proposal
+ok 26 - M09-S13-N expected and altered proposal
+  ---
+  duration_ms: 0.036615
+  type: 'test'
+  ...
+# Subtest: M09-S14-P expected and altered proposal
+ok 27 - M09-S14-P expected and altered proposal
+  ---
+  duration_ms: 0.034512
+  type: 'test'
+  ...
+# Subtest: M09-S14-N expected and altered proposal
+ok 28 - M09-S14-N expected and altered proposal
+  ---
+  duration_ms: 0.244378
+  type: 'test'
+  ...
+# Subtest: M09-S15-P expected and altered proposal
+ok 29 - M09-S15-P expected and altered proposal
+  ---
+  duration_ms: 0.051988
+  type: 'test'
+  ...
+# Subtest: M09-S15-N expected and altered proposal
+ok 30 - M09-S15-N expected and altered proposal
+  ---
+  duration_ms: 0.045198
+  type: 'test'
+  ...
+# Subtest: M09-S16-P expected and altered proposal
+ok 31 - M09-S16-P expected and altered proposal
+  ---
+  duration_ms: 0.043486
+  type: 'test'
+  ...
+# Subtest: M09-S16-N expected and altered proposal
+ok 32 - M09-S16-N expected and altered proposal
+  ---
+  duration_ms: 0.038668
+  type: 'test'
+  ...
+# Subtest: M09-S17-P expected and altered proposal
+ok 33 - M09-S17-P expected and altered proposal
+  ---
+  duration_ms: 0.049605
+  type: 'test'
+  ...
+# Subtest: M09-S17-N expected and altered proposal
+ok 34 - M09-S17-N expected and altered proposal
+  ---
+  duration_ms: 0.087051
+  type: 'test'
+  ...
+# Subtest: M09-S18-P expected and altered proposal
+ok 35 - M09-S18-P expected and altered proposal
+  ---
+  duration_ms: 0.046069
+  type: 'test'
+  ...
+# Subtest: M09-S18-N expected and altered proposal
+ok 36 - M09-S18-N expected and altered proposal
+  ---
+  duration_ms: 0.035413
+  type: 'test'
+  ...
+# Subtest: M09-S19-P expected and altered proposal
+ok 37 - M09-S19-P expected and altered proposal
+  ---
+  duration_ms: 0.036244
+  type: 'test'
+  ...
+# Subtest: M09-S19-N expected and altered proposal
+ok 38 - M09-S19-N expected and altered proposal
+  ---
+  duration_ms: 0.035263
+  type: 'test'
+  ...
+# Subtest: M09-S20-P expected and altered proposal
+ok 39 - M09-S20-P expected and altered proposal
+  ---
+  duration_ms: 0.035754
+  type: 'test'
+  ...
+# Subtest: M09-S20-N expected and altered proposal
+ok 40 - M09-S20-N expected and altered proposal
+  ---
+  duration_ms: 0.034101
+  type: 'test'
+  ...
+# Subtest: M09-S21-P expected and altered proposal
+ok 41 - M09-S21-P expected and altered proposal
+  ---
+  duration_ms: 0.035103
+  type: 'test'
+  ...
+# Subtest: M09-S21-N expected and altered proposal
+ok 42 - M09-S21-N expected and altered proposal
+  ---
+  duration_ms: 0.035894
+  type: 'test'
+  ...
+# Subtest: M09-S12-B01 expected and altered proposal
+ok 43 - M09-S12-B01 expected and altered proposal
+  ---
+  duration_ms: 0.071768
+  type: 'test'
+  ...
+# Subtest: M09-S12-B02 expected and altered proposal
+ok 44 - M09-S12-B02 expected and altered proposal
+  ---
+  duration_ms: 0.03953
+  type: 'test'
+  ...
+# Subtest: M09-S12-B03 expected and altered proposal
+ok 45 - M09-S12-B03 expected and altered proposal
+  ---
+  duration_ms: 0.371379
+  type: 'test'
+  ...
+# Subtest: M09-S12-B04 expected and altered proposal
+ok 46 - M09-S12-B04 expected and altered proposal
+  ---
+  duration_ms: 0.101493
+  type: 'test'
+  ...
+# Subtest: M09-X01 expected and altered proposal
+ok 47 - M09-X01 expected and altered proposal
+  ---
+  duration_ms: 0.05349
+  type: 'test'
+  ...
+# Subtest: M09-X02 expected and altered proposal
+ok 48 - M09-X02 expected and altered proposal
+  ---
+  duration_ms: 0.049905
+  type: 'test'
+  ...
+# Subtest: M09-X03 expected and altered proposal
+ok 49 - M09-X03 expected and altered proposal
+  ---
+  duration_ms: 0.045909
+  type: 'test'
+  ...
+# Subtest: M09-X04 expected and altered proposal
+ok 50 - M09-X04 expected and altered proposal
+  ---
+  duration_ms: 0.043005
+  type: 'test'
+  ...
+# Subtest: missing retained
+ok 51 - missing retained
+  ---
+  duration_ms: 0.244157
+  type: 'test'
+  ...
+# Subtest: duplicate rejected
+ok 52 - duplicate rejected
+  ---
+  duration_ms: 0.702007
+  type: 'test'
+  ...
+# Subtest: origin mix rejected
+ok 53 - origin mix rejected
+  ---
+  duration_ms: 0.190307
+  type: 'test'
+  ...
+# Subtest: no external action
+ok 54 - no external action
+  ---
+  duration_ms: 0.317648
+  type: 'test'
+  ...
+# Subtest: regression
+ok 55 - regression
+  ---
+  duration_ms: 1.080967
+  type: 'test'
+  ...
+# Subtest: invalid repeat
+ok 56 - invalid repeat
+  ---
+  duration_ms: 0.160712
+  type: 'test'
+  ...
+# Subtest: replay total
+ok 57 - replay total
+  ---
+  duration_ms: 1.084191
+  type: 'test'
+  ...
+1..57
+# tests 57
+# suites 0
+# pass 57
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 99.285633

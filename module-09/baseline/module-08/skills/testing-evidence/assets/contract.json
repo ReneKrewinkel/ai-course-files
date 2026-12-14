@@ -1,0 +1,206 @@
+{
+  "id": "S04",
+  "name": "testing-evidence",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [],
+  "activation": "Bij iedere implementeerbare wijziging of claim over kwaliteit, testresultaten en regressies.",
+  "objective": "Maak positieve, negatieve en grenstests reproduceerbaar.",
+  "inputs": [
+    "Acceptance criteria",
+    "Executable commands",
+    "Fixtures and expected outcomes"
+  ],
+  "outputs": [
+    "Test plan",
+    "Execution evidence with honest statuses",
+    "Findings"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S04-R01",
+      "level": "MUST",
+      "text": "Design positive, negative and boundary cases before claiming acceptance; include failure cases from the issue."
+    },
+    {
+      "id": "S04-R02",
+      "level": "MUST",
+      "text": "Record actual commands, exit codes, environment, commit/revision and observed output. Use NOT_EXECUTED for unrun tests and BLOCKED for missing prerequisites."
+    },
+    {
+      "id": "S04-R03",
+      "level": "MUST",
+      "text": "Never modify tests merely to make an incorrect implementation pass; reconcile changed expectations with an approved contract."
+    },
+    {
+      "id": "S04-R04",
+      "level": "MUST NOT",
+      "text": "Record a PASS for an unexecuted or failing test."
+    },
+    {
+      "id": "S04-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S04-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "A required command, fixture or environment is missing.",
+    "A required test fails or its evidence cannot be reproduced.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S04-G01",
+      "name": "Coverage",
+      "criterion": "All criteria have identified tests or manual review.",
+      "evidence": "Show the acceptance-to-case matrix."
+    },
+    {
+      "id": "S04-G02",
+      "name": "Evidence",
+      "criterion": "Required checks have actual, consistent, redacted results.",
+      "evidence": "Show command, exit code and observed result for each executed check."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-001",
+      "ISS-002",
+      "ISS-003",
+      "ISS-004",
+      "ISS-005",
+      "ISS-006",
+      "ISS-007",
+      "ISS-008",
+      "ISS-009",
+      "ISS-010",
+      "ISS-011",
+      "ISS-012",
+      "ISS-013",
+      "ISS-014",
+      "ISS-015",
+      "ISS-016",
+      "ISS-017",
+      "ISS-018",
+      "ISS-019",
+      "ISS-020",
+      "ISS-021",
+      "ISS-022",
+      "ISS-023",
+      "ISS-024",
+      "ISS-025",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-029",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032",
+      "ISS-033",
+      "ISS-034",
+      "ISS-035",
+      "ISS-036",
+      "ISS-037",
+      "ISS-038",
+      "ISS-039",
+      "ISS-040",
+      "ISS-041",
+      "ISS-042",
+      "ISS-043",
+      "ISS-044",
+      "ISS-045",
+      "ISS-046",
+      "ISS-047",
+      "ISS-048",
+      "ISS-049",
+      "ISS-050"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-001",
+      "FR-002",
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "FR-017",
+      "FR-018",
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-004",
+      "NFR-005",
+      "NFR-006",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009",
+      "NFR-010",
+      "NFR-011",
+      "NFR-012",
+      "NFR-013",
+      "NFR-014",
+      "SEC-001",
+      "SEC-002",
+      "SEC-003",
+      "SEC-004",
+      "SEC-005",
+      "SEC-006",
+      "SEC-007",
+      "SEC-008",
+      "SEC-009",
+      "SEC-010"
+    ],
+    "candidateId": "S04"
+  },
+  "example": "A local schema test may pass while a live MCP test is NOT_EXECUTED. Report both separately."
+}

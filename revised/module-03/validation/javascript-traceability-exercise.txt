@@ -1,0 +1,10 @@
+{
+  "missing": [
+    "FR-004"
+  ],
+  "orphan": [],
+  "duplicateRequirements": 0,
+  "duplicateTests": 0,
+  "coverage": 75
+}
+Exit code: 1 (expected 1)

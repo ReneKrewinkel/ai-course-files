@@ -1,0 +1,1081 @@
+[
+  {
+    "id": "FN-PRN-01",
+    "issues": [
+      "ISS-002",
+      "ISS-011"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-PRN-02",
+    "issues": [
+      "ISS-002",
+      "ISS-012"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-PRN-03",
+    "issues": [
+      "ISS-003",
+      "ISS-012"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S12",
+      "S15",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-PRN-04",
+    "issues": [
+      "ISS-002",
+      "ISS-011"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-DOC-01",
+    "issues": [
+      "ISS-005",
+      "ISS-033"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-DOC-02",
+    "issues": [
+      "ISS-033"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-DOC-03",
+    "issues": [
+      "ISS-005",
+      "ISS-033"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-DOC-04",
+    "issues": [
+      "ISS-017"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-DOC-05",
+    "issues": [
+      "ISS-018"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-DOC-06",
+    "issues": [
+      "ISS-004",
+      "ISS-019"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-DOC-07",
+    "issues": [
+      "ISS-020"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-DOC-08",
+    "issues": [
+      "ISS-006",
+      "ISS-021"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S14",
+      "S15",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-DOC-09",
+    "issues": [
+      "ISS-006",
+      "ISS-014"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S14",
+      "S15",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-DOC-10",
+    "issues": [
+      "ISS-014",
+      "ISS-020"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-VER-01",
+    "issues": [
+      "ISS-015"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-VER-02",
+    "issues": [
+      "ISS-038"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-VER-03",
+    "issues": [
+      "ISS-015"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-VER-04",
+    "issues": [
+      "ISS-015"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-VER-05",
+    "issues": [
+      "ISS-004",
+      "ISS-031",
+      "ISS-041"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S13",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-JOB-01",
+    "issues": [
+      "ISS-032"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-02",
+    "issues": [
+      "ISS-032"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-03",
+    "issues": [
+      "ISS-030",
+      "ISS-033"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-04",
+    "issues": [
+      "ISS-016",
+      "ISS-030"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-05",
+    "issues": [
+      "ISS-029",
+      "ISS-041"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-06",
+    "issues": [
+      "ISS-032"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-07",
+    "issues": [
+      "ISS-006",
+      "ISS-014",
+      "ISS-016"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S14",
+      "S15",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-GEN-01",
+    "issues": [
+      "ISS-026"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-GEN-02",
+    "issues": [
+      "ISS-027"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S11",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-GEN-03",
+    "issues": [
+      "ISS-006",
+      "ISS-028"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S14",
+      "S15",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-GEN-04",
+    "issues": [
+      "ISS-004",
+      "ISS-031",
+      "ISS-041"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S13",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-GEN-05",
+    "issues": [
+      "ISS-014",
+      "ISS-026"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-01",
+    "issues": [
+      "ISS-022"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S12",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-02",
+    "issues": [
+      "ISS-003",
+      "ISS-023"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S12",
+      "S15",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-CHK-03",
+    "issues": [
+      "ISS-024"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-04",
+    "issues": [
+      "ISS-025"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-05",
+    "issues": [
+      "ISS-024"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-06",
+    "issues": [
+      "ISS-025"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-07",
+    "issues": [
+      "ISS-027"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S11",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-QST-01",
+    "issues": [
+      "ISS-040"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-QST-02",
+    "issues": [
+      "ISS-010",
+      "ISS-040"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S16",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-QST-03",
+    "issues": [
+      "ISS-007",
+      "ISS-008",
+      "ISS-040"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S13",
+      "S14",
+      "S15",
+      "S17",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-QST-04",
+    "issues": [
+      "ISS-007",
+      "ISS-034",
+      "ISS-042",
+      "ISS-043"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S13",
+      "S14",
+      "S15",
+      "S17",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-QST-05",
+    "issues": [
+      "ISS-006",
+      "ISS-007",
+      "ISS-039",
+      "ISS-043"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S13",
+      "S14",
+      "S15",
+      "S17",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-ANS-01",
+    "issues": [
+      "ISS-040"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-ANS-02",
+    "issues": [
+      "ISS-003",
+      "ISS-036"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S12",
+      "S15",
+      "S16",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-ANS-03",
+    "issues": [
+      "ISS-037",
+      "ISS-042"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S17",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-ANS-04",
+    "issues": [
+      "ISS-039"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S11",
+      "S14",
+      "S15",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-SRC-01",
+    "issues": [
+      "ISS-005",
+      "ISS-038",
+      "ISS-040"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "FN-SRC-02",
+    "issues": [
+      "ISS-035"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-SRC-03",
+    "issues": [
+      "ISS-038"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-SRC-04",
+    "issues": [
+      "ISS-035"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-AUD-01",
+    "issues": [
+      "ISS-009",
+      "ISS-010",
+      "ISS-013"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S16",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-AUD-02",
+    "issues": [
+      "ISS-013"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S16",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-DOC-11",
+    "issues": [
+      "ISS-017",
+      "ISS-018",
+      "ISS-019",
+      "ISS-028"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-DOC-12",
+    "issues": [
+      "ISS-020"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-08",
+    "issues": [
+      "ISS-032"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-JOB-09",
+    "issues": [
+      "ISS-016"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-VER-06",
+    "issues": [
+      "ISS-029"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-VER-07",
+    "issues": [
+      "ISS-031"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-08",
+    "issues": [
+      "ISS-024"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-09",
+    "issues": [
+      "ISS-027"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S11",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-CHK-10",
+    "issues": [
+      "ISS-031"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S13",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-SRC-05",
+    "issues": [
+      "ISS-035"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S20"
+    ]
+  },
+  {
+    "id": "FN-GEN-06",
+    "issues": [
+      "ISS-026"
+    ],
+    "candidateSkills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ]
+  }
+]

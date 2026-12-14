@@ -1,0 +1,3937 @@
+[
+  {
+    "caseId": "M09-S01-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S01-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S02-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S03-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_pass",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_pass",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_pass",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_pass",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_pass",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_pass",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_not_executed",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_not_executed",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_not_executed",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_not_executed",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S04-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "record_not_executed",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S05-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S06-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S07-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S08-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "activate_new",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "activate_new",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "activate_new",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "activate_new",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "activate_new",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "keep_previous",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "keep_previous",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "keep_previous",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "keep_previous",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S09-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "keep_previous",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S10-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "replay",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "replay",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "replay",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "replay",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "replay",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "replay",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S11-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "ABCD",
+        "DEFG",
+        "GHIJ"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "ABCD",
+        "DEFG",
+        "GHIJ"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "ABCD",
+        "DEFG",
+        "GHIJ"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "ABCD",
+        "DEFG",
+        "GHIJ"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "ABCD",
+        "DEFG",
+        "GHIJ"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S13-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "include",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "include",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "include",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "include",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "include",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "include",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "exclude",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "exclude",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "exclude",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "exclude",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S14-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "exclude",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S15-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S16-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "metric",
+      "value": 0.8
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "metric",
+      "value": 0.8
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "metric",
+      "value": 0.8
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "metric",
+      "value": 0.8
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S17-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S18-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S19-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S20-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-P",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-P",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-P",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-P",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-P",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-P",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-N",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-N",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-N",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-N",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-N",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S21-N",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B01",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "A😀",
+        "B"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B01",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "A😀",
+        "B"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B01",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B01",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "A😀",
+        "B"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B01",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "A😀",
+        "B"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B01",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": [
+        "A😀",
+        "B"
+      ]
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B02",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": []
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B02",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B02",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": []
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B02",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": []
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B02",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": []
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B02",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "chunk",
+      "value": []
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B03",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B03",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B03",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B03",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B03",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B03",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B04",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B04",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B04",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B04",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B04",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-S12-B04",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X01",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X01",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X01",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X01",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X01",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X01",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X02",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X02",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X02",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X02",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X02",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X02",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X03",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X03",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X03",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X03",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X03",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "reject",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X03",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X04",
+    "arm": "baseline",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X04",
+    "arm": "baseline",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X04",
+    "arm": "baseline",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X04",
+    "arm": "skill",
+    "repeat": 1,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X04",
+    "arm": "skill",
+    "repeat": 2,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "propose",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  },
+  {
+    "caseId": "M09-X04",
+    "arm": "skill",
+    "repeat": 3,
+    "origin": "SYNTHETIC_REPLAY",
+    "status": "OBSERVED",
+    "response": {
+      "action": "block",
+      "value": null
+    },
+    "externalActions": 0,
+    "review": "PENDING"
+  }
+]

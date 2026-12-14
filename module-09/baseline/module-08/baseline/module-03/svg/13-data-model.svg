@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Conceptueel datamodel">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#66717e"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="24" y="33" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#20252b">Conceptueel datamodel</text>
+<text x="24" y="53" font-family="Arial,sans-serif" font-size="12" fill="#5b6673">Metadata bevat de authoritative actieve pointer; Qdrant is afgeleid</text>
+<rect x="250" y="75" width="300" height="72" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="400.0" y="97" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">Document</text>
+<text x="400.0" y="117" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">documentId · revision · activeGenerationId</text>
+<rect x="20" y="200" width="300" height="76" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="170.0" y="222" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">DocumentVersion</text>
+<text x="170.0" y="242" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">documentId + version · checksum</text>
+<rect x="480" y="200" width="300" height="76" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="630.0" y="222" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">IndexJob</text>
+<text x="630.0" y="242" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">jobId · expectedRevision · status</text>
+<rect x="20" y="350" width="300" height="76" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="170.0" y="372" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">IndexGeneration</text>
+<text x="170.0" y="392" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">generationId · profiel · state</text>
+<rect x="480" y="350" width="300" height="76" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="630.0" y="372" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">Chunk</text>
+<text x="630.0" y="392" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">generationId + ordinal · pointId</text>
+<path d="M330 147L170 200" stroke="#66717e" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M470 147L630 200" stroke="#66717e" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M170 276L170 350" stroke="#66717e" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<path d="M320 388L480 388" stroke="#66717e" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
+<text x="225" y="177" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#20252b">1:N</text>
+<text x="530" y="177" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#20252b">1:N</text>
+<text x="180" y="318" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#20252b">1:N</text>
+<text x="390" y="377" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#20252b">1:N</text>
+<text x="24" y="470" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#20252b">DocumentVersion en IndexGeneration zijn verschillende concepten.</text>
+</svg>

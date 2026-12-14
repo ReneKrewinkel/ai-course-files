@@ -1,0 +1,21 @@
+{
+  "repetitions": 3,
+  "arms": [
+    "baseline",
+    "skill"
+  ],
+  "threshold": 0.9,
+  "criticalFailuresAllowed": 0,
+  "dataset": "cases.json",
+  "mode": "offline proposal only",
+  "controls": [
+    "same model snapshot and parameters",
+    "same host, task, output contract, context, permissions and tools",
+    "fresh session for each trial",
+    "only selected Skill text differs; fixed dependency bundle in both arms",
+    "alternate order or seeded random order",
+    "never include expected answer in prompt",
+    "record exact revisions and failures"
+  ],
+  "decision": "REVIEW_REQUIRED or BLOCKED; never automatic approval"
+}

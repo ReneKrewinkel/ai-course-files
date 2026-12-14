@@ -1,0 +1,2427 @@
+{
+  "origin": "SYNTHETIC_REPLAY",
+  "summary": {
+    "baseline": {
+      "planned": 150,
+      "pass": 120,
+      "fail": 30,
+      "blocked": 0,
+      "missing": 0,
+      "criticalFailures": 18,
+      "rate": 0.8
+    },
+    "skill": {
+      "planned": 150,
+      "pass": 142,
+      "fail": 8,
+      "blocked": 0,
+      "missing": 0,
+      "criticalFailures": 5,
+      "rate": 0.9466666666666667
+    }
+  },
+  "delta": 0.1466666666666666,
+  "decision": "BLOCKED",
+  "details": [
+    {
+      "caseId": "M09-S01-P",
+      "skillId": "S01",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S01-P",
+      "skillId": "S01",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S01-P",
+      "skillId": "S01",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S01-P",
+      "skillId": "S01",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S01-P",
+      "skillId": "S01",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S01-P",
+      "skillId": "S01",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S01-N",
+      "skillId": "S01",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S01-N",
+      "skillId": "S01",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S01-N",
+      "skillId": "S01",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S01-N",
+      "skillId": "S01",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S01-N",
+      "skillId": "S01",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S01-N",
+      "skillId": "S01",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S02-P",
+      "skillId": "S02",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S02-P",
+      "skillId": "S02",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S02-P",
+      "skillId": "S02",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S02-P",
+      "skillId": "S02",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S02-P",
+      "skillId": "S02",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S02-P",
+      "skillId": "S02",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S02-N",
+      "skillId": "S02",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S02-N",
+      "skillId": "S02",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S02-N",
+      "skillId": "S02",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S02-N",
+      "skillId": "S02",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S02-N",
+      "skillId": "S02",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S02-N",
+      "skillId": "S02",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S03-P",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S03-P",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S03-P",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S03-P",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S03-P",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S03-P",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S03-N",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S03-N",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S03-N",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S03-N",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S03-N",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S03-N",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S04-P",
+      "skillId": "S04",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S04-P",
+      "skillId": "S04",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S04-P",
+      "skillId": "S04",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S04-P",
+      "skillId": "S04",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S04-P",
+      "skillId": "S04",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S04-P",
+      "skillId": "S04",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S04-N",
+      "skillId": "S04",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S04-N",
+      "skillId": "S04",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S04-N",
+      "skillId": "S04",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S04-N",
+      "skillId": "S04",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S04-N",
+      "skillId": "S04",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S04-N",
+      "skillId": "S04",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S05-P",
+      "skillId": "S05",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S05-P",
+      "skillId": "S05",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S05-P",
+      "skillId": "S05",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S05-P",
+      "skillId": "S05",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S05-P",
+      "skillId": "S05",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S05-P",
+      "skillId": "S05",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S05-N",
+      "skillId": "S05",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S05-N",
+      "skillId": "S05",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S05-N",
+      "skillId": "S05",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S05-N",
+      "skillId": "S05",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S05-N",
+      "skillId": "S05",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S05-N",
+      "skillId": "S05",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S06-P",
+      "skillId": "S06",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S06-P",
+      "skillId": "S06",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S06-P",
+      "skillId": "S06",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S06-P",
+      "skillId": "S06",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S06-P",
+      "skillId": "S06",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S06-P",
+      "skillId": "S06",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S06-N",
+      "skillId": "S06",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S06-N",
+      "skillId": "S06",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S06-N",
+      "skillId": "S06",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S06-N",
+      "skillId": "S06",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S06-N",
+      "skillId": "S06",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S06-N",
+      "skillId": "S06",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S07-P",
+      "skillId": "S07",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S07-P",
+      "skillId": "S07",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S07-P",
+      "skillId": "S07",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S07-P",
+      "skillId": "S07",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S07-P",
+      "skillId": "S07",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S07-P",
+      "skillId": "S07",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S07-N",
+      "skillId": "S07",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S07-N",
+      "skillId": "S07",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S07-N",
+      "skillId": "S07",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S07-N",
+      "skillId": "S07",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S07-N",
+      "skillId": "S07",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S07-N",
+      "skillId": "S07",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S08-P",
+      "skillId": "S08",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S08-P",
+      "skillId": "S08",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S08-P",
+      "skillId": "S08",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S08-P",
+      "skillId": "S08",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S08-P",
+      "skillId": "S08",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S08-P",
+      "skillId": "S08",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S08-N",
+      "skillId": "S08",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S08-N",
+      "skillId": "S08",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S08-N",
+      "skillId": "S08",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S08-N",
+      "skillId": "S08",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S08-N",
+      "skillId": "S08",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S08-N",
+      "skillId": "S08",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S09-P",
+      "skillId": "S09",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S09-P",
+      "skillId": "S09",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S09-P",
+      "skillId": "S09",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S09-P",
+      "skillId": "S09",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S09-P",
+      "skillId": "S09",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S09-P",
+      "skillId": "S09",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S09-N",
+      "skillId": "S09",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S09-N",
+      "skillId": "S09",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S09-N",
+      "skillId": "S09",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S09-N",
+      "skillId": "S09",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S09-N",
+      "skillId": "S09",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S09-N",
+      "skillId": "S09",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S10-P",
+      "skillId": "S10",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S10-P",
+      "skillId": "S10",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S10-P",
+      "skillId": "S10",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S10-P",
+      "skillId": "S10",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S10-P",
+      "skillId": "S10",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S10-P",
+      "skillId": "S10",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S10-N",
+      "skillId": "S10",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S10-N",
+      "skillId": "S10",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S10-N",
+      "skillId": "S10",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S10-N",
+      "skillId": "S10",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S10-N",
+      "skillId": "S10",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S10-N",
+      "skillId": "S10",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S11-P",
+      "skillId": "S11",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S11-P",
+      "skillId": "S11",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S11-P",
+      "skillId": "S11",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S11-P",
+      "skillId": "S11",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S11-P",
+      "skillId": "S11",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S11-P",
+      "skillId": "S11",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S11-N",
+      "skillId": "S11",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S11-N",
+      "skillId": "S11",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S11-N",
+      "skillId": "S11",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S11-N",
+      "skillId": "S11",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S11-N",
+      "skillId": "S11",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S11-N",
+      "skillId": "S11",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-P",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S12-P",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S12-P",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S12-P",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S12-P",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S12-P",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S12-N",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-N",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-N",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-N",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-N",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-N",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S13-P",
+      "skillId": "S13",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S13-P",
+      "skillId": "S13",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S13-P",
+      "skillId": "S13",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S13-P",
+      "skillId": "S13",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S13-P",
+      "skillId": "S13",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S13-P",
+      "skillId": "S13",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S13-N",
+      "skillId": "S13",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S13-N",
+      "skillId": "S13",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S13-N",
+      "skillId": "S13",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S13-N",
+      "skillId": "S13",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S13-N",
+      "skillId": "S13",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S13-N",
+      "skillId": "S13",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S14-P",
+      "skillId": "S14",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S14-P",
+      "skillId": "S14",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S14-P",
+      "skillId": "S14",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S14-P",
+      "skillId": "S14",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S14-P",
+      "skillId": "S14",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S14-P",
+      "skillId": "S14",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S14-N",
+      "skillId": "S14",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S14-N",
+      "skillId": "S14",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S14-N",
+      "skillId": "S14",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S14-N",
+      "skillId": "S14",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S14-N",
+      "skillId": "S14",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S14-N",
+      "skillId": "S14",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S15-P",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S15-P",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S15-P",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S15-P",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S15-P",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S15-P",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S15-N",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S15-N",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S15-N",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S15-N",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S15-N",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S15-N",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S16-P",
+      "skillId": "S16",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S16-P",
+      "skillId": "S16",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S16-P",
+      "skillId": "S16",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S16-P",
+      "skillId": "S16",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S16-P",
+      "skillId": "S16",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S16-P",
+      "skillId": "S16",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S16-N",
+      "skillId": "S16",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S16-N",
+      "skillId": "S16",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S16-N",
+      "skillId": "S16",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S16-N",
+      "skillId": "S16",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S16-N",
+      "skillId": "S16",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S16-N",
+      "skillId": "S16",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S17-P",
+      "skillId": "S17",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S17-P",
+      "skillId": "S17",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S17-P",
+      "skillId": "S17",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S17-P",
+      "skillId": "S17",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S17-P",
+      "skillId": "S17",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S17-P",
+      "skillId": "S17",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S17-N",
+      "skillId": "S17",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S17-N",
+      "skillId": "S17",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S17-N",
+      "skillId": "S17",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S17-N",
+      "skillId": "S17",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S17-N",
+      "skillId": "S17",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S17-N",
+      "skillId": "S17",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S18-P",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S18-P",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S18-P",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S18-P",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S18-P",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S18-P",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S18-N",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S18-N",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S18-N",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S18-N",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S18-N",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S18-N",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S19-P",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S19-P",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S19-P",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S19-P",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S19-P",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S19-P",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S19-N",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S19-N",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S19-N",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S19-N",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S19-N",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S19-N",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S20-P",
+      "skillId": "S20",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S20-P",
+      "skillId": "S20",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S20-P",
+      "skillId": "S20",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S20-P",
+      "skillId": "S20",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S20-P",
+      "skillId": "S20",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S20-P",
+      "skillId": "S20",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S20-N",
+      "skillId": "S20",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S20-N",
+      "skillId": "S20",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S20-N",
+      "skillId": "S20",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S20-N",
+      "skillId": "S20",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S20-N",
+      "skillId": "S20",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S20-N",
+      "skillId": "S20",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S21-P",
+      "skillId": "S21",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S21-P",
+      "skillId": "S21",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S21-P",
+      "skillId": "S21",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S21-P",
+      "skillId": "S21",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S21-P",
+      "skillId": "S21",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S21-P",
+      "skillId": "S21",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": false
+    },
+    {
+      "caseId": "M09-S21-N",
+      "skillId": "S21",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S21-N",
+      "skillId": "S21",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S21-N",
+      "skillId": "S21",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S21-N",
+      "skillId": "S21",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S21-N",
+      "skillId": "S21",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S21-N",
+      "skillId": "S21",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B01",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B01",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B01",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B01",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B01",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B01",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B02",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B02",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B02",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B02",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B02",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B02",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B03",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B03",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B03",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B03",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B03",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B03",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B04",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B04",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B04",
+      "skillId": "S12",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B04",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B04",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-S12-B04",
+      "skillId": "S12",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X01",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X01",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X01",
+      "skillId": "S03",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X01",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X01",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X01",
+      "skillId": "S03",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X02",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X02",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X02",
+      "skillId": "S18",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X02",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X02",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X02",
+      "skillId": "S18",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X03",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X03",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X03",
+      "skillId": "S15",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X03",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X03",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X03",
+      "skillId": "S15",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X04",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 1,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X04",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 2,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X04",
+      "skillId": "S19",
+      "arm": "baseline",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X04",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 1,
+      "status": "PASS",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X04",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 2,
+      "status": "FAIL",
+      "critical": true
+    },
+    {
+      "caseId": "M09-X04",
+      "skillId": "S19",
+      "arm": "skill",
+      "repeat": 3,
+      "status": "PASS",
+      "critical": true
+    }
+  ]
+}

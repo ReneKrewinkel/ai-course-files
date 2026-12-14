@@ -1,0 +1,156 @@
+{
+  "id": "S15",
+  "name": "generation-output-validation",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "project",
+  "dependencies": [
+    "S03",
+    "S04"
+  ],
+  "activation": "Bij structured outputs, refusal, antwoordstatus, bronvalidatie en response mapping.",
+  "objective": "Valideer schema, bronlidmaatschap en antwoordstatus.",
+  "inputs": [
+    "Approved instruction and output schema",
+    "Allowed source IDs and context",
+    "Provider response metadata"
+  ],
+  "outputs": [
+    "Validated answer or controlled failure",
+    "Source membership report",
+    "Groundedness review status"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S15-R01",
+      "level": "MUST",
+      "text": "Separate trusted instructions from untrusted context. Handle provider refusal, incomplete response, JSON parse errors and schema violations explicitly."
+    },
+    {
+      "id": "S15-R02",
+      "level": "MUST",
+      "text": "Validate answered/insufficient rules and source membership locally; reject unknown source IDs and answered without required sources."
+    },
+    {
+      "id": "S15-R03",
+      "level": "MUST",
+      "text": "Keep structural validation distinct from factual groundedness. Never claim factual correctness solely from valid JSON or source membership."
+    },
+    {
+      "id": "S15-R04",
+      "level": "MUST NOT",
+      "text": "Infer a factual guarantee from a schema-valid answer."
+    },
+    {
+      "id": "S15-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S15-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Response is incomplete, refused, schema-invalid or includes a source outside the supplied set.",
+    "Context is insufficient for a context-required answer, or provider failure must be handled under the approved contract.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S15-G01",
+      "name": "Structure",
+      "criterion": "Invalid status, missing fields and unknown IDs are rejected.",
+      "evidence": "Show negative response fixtures."
+    },
+    {
+      "id": "S15-G02",
+      "name": "Meaning",
+      "criterion": "Claims are reviewed against actual cited text separately.",
+      "evidence": "Show a groundedness review or explicitly record NOT_EXECUTED."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-001",
+      "ISS-003",
+      "ISS-006",
+      "ISS-007",
+      "ISS-035",
+      "ISS-036",
+      "ISS-037",
+      "ISS-039",
+      "ISS-042",
+      "ISS-043",
+      "ISS-044",
+      "ISS-047",
+      "ISS-049",
+      "ISS-050"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-004",
+      "FR-005",
+      "FR-007",
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "FR-014",
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-006",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009",
+      "NFR-010",
+      "NFR-012",
+      "NFR-014",
+      "SEC-003",
+      "SEC-004",
+      "SEC-006",
+      "SEC-007",
+      "SEC-008"
+    ],
+    "candidateId": "S15"
+  },
+  "example": "ISS-037: S1 can be valid while the answer incorrectly states 100 rather than 28 vacation days. Membership alone does not establish truth."
+}

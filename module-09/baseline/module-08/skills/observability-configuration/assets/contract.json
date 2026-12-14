@@ -1,0 +1,133 @@
+{
+  "id": "S16",
+  "name": "observability-configuration",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [
+    "S03"
+  ],
+  "activation": "Bij omgevingsvariabelen, configuratievalidatie, foutmapping en operationele logging.",
+  "objective": "Gebruik veilige configuratie, correlatie-ID en minimale logs.",
+  "inputs": [
+    "Approved configuration schema",
+    "Log policy and allowed fields",
+    "Request or correlation ID contract"
+  ],
+  "outputs": [
+    "Safe startup check",
+    "Minimal structured events",
+    "Redacted fault evidence"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S16-R01",
+      "level": "MUST",
+      "text": "Validate required configuration at startup; never use secret values as log messages or example data."
+    },
+    {
+      "id": "S16-R02",
+      "level": "MUST",
+      "text": "Record safe correlation identifiers and event/status codes according to policy; omit raw prompts, credentials, document bodies and sensitive personal data."
+    },
+    {
+      "id": "S16-R03",
+      "level": "MUST",
+      "text": "Map provider failures to controlled errors; retain redacted diagnostics and do not invent missing measurements."
+    },
+    {
+      "id": "S16-R04",
+      "level": "MUST NOT",
+      "text": "Log raw prompts, credentials, or document bodies."
+    },
+    {
+      "id": "S16-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S16-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Required config is missing or log destination/data policy is unverified.",
+    "The only available diagnostic would disclose confidential data.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S16-G01",
+      "name": "Config",
+      "criterion": "Missing or invalid settings cause a controlled failure.",
+      "evidence": "Show startup fixture and safe error message."
+    },
+    {
+      "id": "S16-G02",
+      "name": "Logging",
+      "criterion": "Only approved fields appear in logs.",
+      "evidence": "Show redacted event fixtures and correlation ID check."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-009",
+      "ISS-010",
+      "ISS-013",
+      "ISS-036",
+      "ISS-048"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-010",
+      "FR-017",
+      "NFR-004",
+      "NFR-006",
+      "NFR-009",
+      "NFR-011",
+      "NFR-013",
+      "SEC-005",
+      "SEC-006",
+      "SEC-007",
+      "SEC-009",
+      "SEC-010"
+    ],
+    "candidateId": "S16"
+  },
+  "example": "ISS-009 covers provider configuration; ISS-013 covers minimal audit events. Do not log full request payloads."
+}

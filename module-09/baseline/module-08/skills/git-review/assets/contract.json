@@ -1,0 +1,202 @@
+{
+  "id": "S20",
+  "name": "git-review",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [
+    "S02",
+    "S04"
+  ],
+  "activation": "Bij diff, commits, branches, pull requests en reviewvoorstellen.",
+  "objective": "Maak reviewbare wijzigingen met bewijs.",
+  "inputs": [
+    "Approved issue scope",
+    "Repository and base revision",
+    "Explicit write authorization if required"
+  ],
+  "outputs": [
+    "Reviewable diff and proposed PR",
+    "Test/evidence summary",
+    "No unauthorized remote changes"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S20-R01",
+      "level": "MUST",
+      "text": "Inspect working tree and base revision before changing code; preserve unrelated user changes. Keep the diff limited to the issue."
+    },
+    {
+      "id": "S20-R02",
+      "level": "MUST",
+      "text": "Prepare a meaningful commit/PR description tied to requirements and actual tests; mark missing tests honestly."
+    },
+    {
+      "id": "S20-R03",
+      "level": "MUST",
+      "text": "Do not force-push, merge, delete branches, close issues or push remotely without explicit authorization. Human review remains mandatory under the course policy."
+    },
+    {
+      "id": "S20-R04",
+      "level": "MUST NOT",
+      "text": "Force push, merge, or make remote changes without explicit approval."
+    },
+    {
+      "id": "S20-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S20-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Unexpected changes overlap the task, branch scope is unclear, or remote write is not authorized.",
+    "Required tests or review approval are missing.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S20-G01",
+      "name": "Diff",
+      "criterion": "Changed files are scoped and unrelated modifications are preserved.",
+      "evidence": "Show reviewed git status/diff and base revision."
+    },
+    {
+      "id": "S20-G02",
+      "name": "Review",
+      "criterion": "PR proposal links the issue and real test evidence.",
+      "evidence": "Show local proposal and approval status; never fabricate a PR URL."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-008",
+      "ISS-009",
+      "ISS-010",
+      "ISS-011",
+      "ISS-012",
+      "ISS-013",
+      "ISS-014",
+      "ISS-015",
+      "ISS-016",
+      "ISS-017",
+      "ISS-018",
+      "ISS-019",
+      "ISS-020",
+      "ISS-021",
+      "ISS-022",
+      "ISS-023",
+      "ISS-024",
+      "ISS-025",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-029",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032",
+      "ISS-033",
+      "ISS-034",
+      "ISS-035",
+      "ISS-036",
+      "ISS-037",
+      "ISS-038",
+      "ISS-039",
+      "ISS-040",
+      "ISS-041",
+      "ISS-042",
+      "ISS-043",
+      "ISS-044",
+      "ISS-045",
+      "ISS-046",
+      "ISS-047",
+      "ISS-048",
+      "ISS-049",
+      "ISS-050"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-001",
+      "FR-002",
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "FR-017",
+      "FR-018",
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-004",
+      "NFR-005",
+      "NFR-006",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009",
+      "NFR-010",
+      "NFR-011",
+      "NFR-012",
+      "NFR-013",
+      "NFR-014",
+      "SEC-001",
+      "SEC-002",
+      "SEC-003",
+      "SEC-004",
+      "SEC-005",
+      "SEC-006",
+      "SEC-007",
+      "SEC-008",
+      "SEC-009",
+      "SEC-010"
+    ],
+    "candidateId": "S20"
+  },
+  "example": "In module 08 we produce draft Skills and review reports, not remote commits or issue updates."
+}

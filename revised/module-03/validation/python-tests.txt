@@ -1,0 +1,35 @@
+test_admin_delete (test_design.DesignTests.test_admin_delete) ... ok
+test_admin_scope (test_design.DesignTests.test_admin_scope) ... ok
+test_blank (test_design.DesignTests.test_blank) ... ok
+test_coverage (test_design.DesignTests.test_coverage) ... ok
+test_current_hit (test_design.DesignTests.test_current_hit) ... ok
+test_delete_retry (test_design.DesignTests.test_delete_retry) ... ok
+test_duplicate (test_design.DesignTests.test_duplicate) ... ok
+test_employee_delete (test_design.DesignTests.test_employee_delete) ... ok
+test_employee_scope (test_design.DesignTests.test_employee_scope) ... ok
+test_empty (test_design.DesignTests.test_empty) ... ok
+test_extra (test_design.DesignTests.test_extra) ... ok
+test_fence (test_design.DesignTests.test_fence) ... ok
+test_heading (test_design.DesignTests.test_heading) ... ok
+test_negative (test_design.DesignTests.test_negative) ... ok
+test_old_hit (test_design.DesignTests.test_old_hit) ... ok
+test_orphan (test_design.DesignTests.test_orphan) ... ok
+test_p50 (test_design.DesignTests.test_p50) ... ok
+test_p95 (test_design.DesignTests.test_p95) ... ok
+test_percentile_range (test_design.DesignTests.test_percentile_range) ... ok
+test_question (test_design.DesignTests.test_question) ... ok
+test_question_permission (test_design.DesignTests.test_question_permission) ... ok
+test_skip (test_design.DesignTests.test_skip) ... ok
+test_staged_hit (test_design.DesignTests.test_staged_hit) ... ok
+test_terminal (test_design.DesignTests.test_terminal) ... ok
+test_transition (test_design.DesignTests.test_transition) ... ok
+test_unicode (test_design.DesignTests.test_unicode) ... ok
+test_unknown_class (test_design.DesignTests.test_unknown_class) ... ok
+test_unknown_role (test_design.DesignTests.test_unknown_role) ... ok
+test_unknown_state (test_design.DesignTests.test_unknown_state) ... ok
+test_wrong_type (test_design.DesignTests.test_wrong_type) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.001s
+
+OK

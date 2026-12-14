@@ -1,0 +1,145 @@
+{
+  "id": "S13",
+  "name": "qdrant-vector-repository",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "project",
+  "dependencies": [
+    "S03",
+    "S04"
+  ],
+  "activation": "Bij vector points, collecties, payloadfilters, query en generatieisolatie in Qdrant.",
+  "objective": "Beperk vectoroperaties tot juiste collectie en scope.",
+  "inputs": [
+    "Approved collection and vector profile",
+    "Document/version/generation scope",
+    "Stable point ID and repository contract"
+  ],
+  "outputs": [
+    "Repository proposal",
+    "Filtered retrieval or verified staging",
+    "Scope tests"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S13-R01",
+      "level": "MUST",
+      "text": "Use only the configured collection and approved vector dimension/distance; reject mismatch instead of recreating an existing collection."
+    },
+    {
+      "id": "S13-R02",
+      "level": "MUST",
+      "text": "Preserve stable point IDs and document/version/generation metadata; query using approved scope and verify returned payload."
+    },
+    {
+      "id": "S13-R03",
+      "level": "MUST",
+      "text": "Never delete, reset or mutate a production collection in a course exercise; stage writes under explicit permission."
+    },
+    {
+      "id": "S13-R04",
+      "level": "MUST NOT",
+      "text": "Modify a production collection."
+    },
+    {
+      "id": "S13-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S13-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Collection, vector profile or current generation scope cannot be verified.",
+    "A requested destructive operation or cross-tenant access is not authorized.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S13-G01",
+      "name": "Profile",
+      "criterion": "Collection metadata and vector profile agree before use.",
+      "evidence": "Show fixture or actual read-only collection check."
+    },
+    {
+      "id": "S13-G02",
+      "name": "Scope",
+      "criterion": "Stale or unauthorized points are excluded.",
+      "evidence": "Show seeded stale/admin-only points and filtered results."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-007",
+      "ISS-024",
+      "ISS-025",
+      "ISS-027",
+      "ISS-031",
+      "ISS-041",
+      "ISS-043",
+      "ISS-046",
+      "ISS-049"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-008",
+      "FR-014",
+      "FR-018",
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009",
+      "NFR-012",
+      "NFR-013",
+      "NFR-014",
+      "SEC-003",
+      "SEC-008"
+    ],
+    "candidateId": "S13"
+  },
+  "example": "ISS-024 defines vector repository and stable point IDs. ISS-025 queries scoped points; no collection reset is needed."
+}

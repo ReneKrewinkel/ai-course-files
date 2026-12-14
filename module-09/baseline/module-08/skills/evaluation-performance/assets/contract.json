@@ -1,0 +1,151 @@
+{
+  "id": "S17",
+  "name": "evaluation-performance",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [
+    "S04"
+  ],
+  "activation": "Bij retrievalmetingen, groundedness, latency, throughput of capaciteit.",
+  "objective": "Meet retrieval, groundedness, latency en capaciteit afzonderlijk.",
+  "inputs": [
+    "Approved evaluation dataset and expected sources",
+    "Benchmark conditions and limits",
+    "Measurement definitions"
+  ],
+  "outputs": [
+    "Separate retrieval/generation/latency metrics",
+    "Raw observations",
+    "Limitations"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S17-R01",
+      "level": "MUST",
+      "text": "Define dataset, success criteria, K, denominator, timing boundaries, concurrency and environment before measurement."
+    },
+    {
+      "id": "S17-R02",
+      "level": "MUST",
+      "text": "Measure retrieval coverage separately from answer correctness and refusal/insufficient behavior; report sample size and errors."
+    },
+    {
+      "id": "S17-R03",
+      "level": "MUST",
+      "text": "Use measured results only. Do not claim SLA or production capacity from a tiny local fixture or exclude failures silently."
+    },
+    {
+      "id": "S17-R04",
+      "level": "MUST NOT",
+      "text": "Make unsupported benchmark claims."
+    },
+    {
+      "id": "S17-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S17-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Q-004/Q-005 or relevant benchmark criteria remain unresolved.",
+    "Dataset, environment or measurement definitions are missing.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S17-G01",
+      "name": "Evaluation",
+      "criterion": "Metrics have reproducible denominators and case results.",
+      "evidence": "Show labeled dataset and raw run results."
+    },
+    {
+      "id": "S17-G02",
+      "name": "Performance",
+      "criterion": "Latency/capacity claims are limited to measured conditions.",
+      "evidence": "Show hardware, workload, distribution and failure counts."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-007",
+      "ISS-034",
+      "ISS-042",
+      "ISS-043",
+      "ISS-046",
+      "ISS-047",
+      "ISS-049",
+      "ISS-050"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "FR-014",
+      "FR-018",
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-006",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009",
+      "NFR-012",
+      "NFR-014",
+      "SEC-003",
+      "SEC-004",
+      "SEC-006",
+      "SEC-007",
+      "SEC-008"
+    ],
+    "candidateId": "S17"
+  },
+  "example": "ISS-042 evaluates retrieval and generation; ISS-043 benchmarks latency and capacity. Neither follows from one passing answer."
+}

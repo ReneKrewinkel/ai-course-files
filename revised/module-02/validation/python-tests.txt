@@ -1,0 +1,30 @@
+test_context_reference (test_core.CoreTests.test_context_reference) ... ok
+test_cosine_equal (test_core.CoreTests.test_cosine_equal) ... ok
+test_cosine_opposite (test_core.CoreTests.test_cosine_opposite) ... ok
+test_cosine_perpendicular (test_core.CoreTests.test_cosine_perpendicular) ... ok
+test_dimensions (test_core.CoreTests.test_dimensions) ... ok
+test_documents (test_core.CoreTests.test_documents) ... ok
+test_empty_text (test_core.CoreTests.test_empty_text) ... ok
+test_extra_field (test_core.CoreTests.test_extra_field) ... ok
+test_insufficient_context (test_core.CoreTests.test_insufficient_context) ... ok
+test_insufficient_with_source (test_core.CoreTests.test_insufficient_with_source) ... ok
+test_invalid_answer (test_core.CoreTests.test_invalid_answer) ... ok
+test_invalid_overlap (test_core.CoreTests.test_invalid_overlap) ... ok
+test_invalid_question (test_core.CoreTests.test_invalid_question) ... ok
+test_missing_reference (test_core.CoreTests.test_missing_reference) ... ok
+test_offline_chain (test_core.CoreTests.test_offline_chain) ... ok
+test_overlap (test_core.CoreTests.test_overlap) ... ok
+test_short_document (test_core.CoreTests.test_short_document) ... ok
+test_skip_generation (test_core.CoreTests.test_skip_generation) ... ok
+test_stop_before_retrieval (test_core.CoreTests.test_stop_before_retrieval) ... ok
+test_unicode (test_core.CoreTests.test_unicode) ... ok
+test_unknown_reference (test_core.CoreTests.test_unknown_reference) ... ok
+test_valid_question (test_core.CoreTests.test_valid_question) ... ok
+test_valid_response (test_core.CoreTests.test_valid_response) ... ok
+test_whitespace_chunks (test_core.CoreTests.test_whitespace_chunks) ... ok
+test_zero_vector (test_core.CoreTests.test_zero_vector) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.001s
+
+OK
