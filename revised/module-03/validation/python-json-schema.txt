@@ -1,5 +1,0 @@
-{'question': 'Wat is een API?'} True
-{'question': 42} False
-{'question': '   '} False
-{'message': 'AI?'} False
-{'question': 'AI?', 'role': 'admin'} False

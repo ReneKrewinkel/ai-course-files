@@ -1,2 +1,0 @@
-Synthetic p95: 1900 ms
-Local calculation: 49995000; 0.083 ms

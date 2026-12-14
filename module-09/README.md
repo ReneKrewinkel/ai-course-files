@@ -1,14 +1,12 @@
-# Module 09 — Skill Testing & Validation
+# Module 09 — Voorbeelden
 
-Open [MODULE-09.md](MODULE-09.md). Het pakket bevat de volledige 15 lessen, 15 SVG’s, de oorspronkelijke Skill-baseline, 50 testcases, 300 synthetische observaties, JavaScript- en Python-evaluators, toetsing en templates.
-
-Start lokaal zonder dependencies:
+Voer opdrachten uit vanuit deze map. Gebruik de bijbehorende cursuslessen voor de volledige instructies. Installeer eventuele dependencies volgens de meegeleverde package.json of requirements.txt.
 
 ```bash
 node examples/javascript/run.mjs
-python examples/python/run.py
 node --test examples/javascript/evaluate.test.mjs
-cd examples/python && python -m unittest -v
+python examples/python/run.py
+(cd examples/python && python -B -m unittest -v)
 ```
 
-Zie [VALIDATION.md](VALIDATION.md) voor de werkelijk uitgevoerde controles. De replay demonstreert de meetmethode en is geen live AI-evaluatie.
+De map `templates/` bevat invulbare oefentemplates; eventuele `baseline/` en `reference/` bevatten ondersteunende oefenbestanden. Geen echte API-keys opnemen.

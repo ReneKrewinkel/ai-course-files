@@ -1,3 +1,0 @@
-# Knowledge Assistant v0.2 — uitvoerbare voorbeelden
-
-Lees [module 02](../MODULE-02.md). Start alle voorbeelden vanuit `javascript/` of `python/`. Voor de offline tests zijn geen API-key, Qdrant of externe packages nodig: `node --test core.test.js` of `python -m unittest -v test_core`. Voor live code: `npm install` of een Python virtual environment en `python -m pip install -r requirements.txt`. Kopieer `.env.example` naar `.env`, vul eigen key in. Start een lokale Qdrant zoals in les 2.6. Indexeer de zes Markdown-documenten en start de app. Beide implementaties gebruiken een aparte collectie. Deel geen echte persoonsgegevens. De versie in de dataset is 28 vakantiedagen; les 2.10 wijzigt dit bewust naar 30. Zie [SECURITY.md](SECURITY.md).

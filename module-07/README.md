@@ -1,17 +1,11 @@
-# AI & Agentic Software Development — Module 07
+# Module 07 — Voorbeelden
 
-Start bij [MODULE-07.md](MODULE-07.md). Dit is een zelfstandig Markdown-pakket met lokale SVG's, de oorspronkelijke baseline uit modules 03, 04 en 06, kandidaatcatalogus en matrix, twee offline selectoren, templates en docentenmateriaal.
-
-## Uitvoeren
-
-Vanuit de pakketroot:
+Voer opdrachten uit vanuit deze map. Gebruik de bijbehorende cursuslessen voor de volledige instructies. Installeer eventuele dependencies volgens de meegeleverde package.json of requirements.txt.
 
 ```bash
-node examples/javascript/demo.mjs ISS-022 javascript
-python examples/python/demo.py ISS-022 javascript
+node examples/javascript/demo.mjs
 node --test examples/javascript/selector.test.mjs
-cd examples/python
-python -m unittest -v
+(cd examples/python && python -B -m unittest -v test_selector)
 ```
 
-Geen externe packages nodig. De selectoren voeren geen Skills of productissues uit. De tokenbegroting is een fictieve oefenwaarde. De matrix bevat voorstellen, geen goedgekeurde Skills. Zie [VALIDATION.md](VALIDATION.md) voor de uitgevoerde controles.
+De map `templates/` bevat invulbare oefentemplates; eventuele `baseline/` en `reference/` bevatten ondersteunende oefenbestanden. Geen echte API-keys opnemen.

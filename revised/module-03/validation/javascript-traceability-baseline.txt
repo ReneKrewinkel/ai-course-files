@@ -1,7 +1,0 @@
-{
-  "missing": [],
-  "orphan": [],
-  "duplicateRequirements": 0,
-  "duplicateTests": 0,
-  "coverage": 100
-}
