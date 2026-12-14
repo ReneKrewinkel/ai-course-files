@@ -1,0 +1,774 @@
+[
+  {
+    "requirement": "FR-001",
+    "component": "CMP-001",
+    "stories": [
+      "US-01"
+    ],
+    "implementation": [
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-001",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-002",
+    "component": "CMP-001",
+    "stories": [
+      "US-01"
+    ],
+    "implementation": [
+      "ISS-008",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-002",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-003",
+    "component": "CMP-004",
+    "stories": [
+      "US-03"
+    ],
+    "implementation": [
+      "ISS-014",
+      "ISS-015",
+      "ISS-017",
+      "ISS-029",
+      "ISS-033"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-003",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-004",
+    "component": "CMP-004",
+    "stories": [
+      "US-04"
+    ],
+    "implementation": [
+      "ISS-014",
+      "ISS-015",
+      "ISS-018",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-033"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-004",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-005",
+    "component": "CMP-004",
+    "stories": [
+      "US-05"
+    ],
+    "implementation": [
+      "ISS-019",
+      "ISS-031",
+      "ISS-033"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-005",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-006",
+    "component": "CMP-008",
+    "stories": [
+      "US-03"
+    ],
+    "implementation": [
+      "ISS-022",
+      "ISS-029"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-006",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-007",
+    "component": "CMP-009",
+    "stories": [
+      "US-02",
+      "US-03"
+    ],
+    "implementation": [
+      "ISS-023",
+      "ISS-027",
+      "ISS-029"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-007",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-008",
+    "component": "CMP-011",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-021",
+      "ISS-025",
+      "ISS-034"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-008",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-009",
+    "component": "CMP-012",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-035"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-009",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-010",
+    "component": "CMP-013",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-036",
+      "ISS-039"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-010",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-011",
+    "component": "CMP-017",
+    "stories": [
+      "US-02",
+      "US-07"
+    ],
+    "implementation": [
+      "ISS-038",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-011",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-012",
+    "component": "CMP-015",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-039"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-012",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-013",
+    "component": "CMP-014",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-037",
+      "ISS-039"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-013",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-014",
+    "component": "CMP-007",
+    "stories": [
+      "US-04"
+    ],
+    "implementation": [
+      "ISS-016",
+      "ISS-024",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-030",
+      "ISS-033"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-014",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-015",
+    "component": "CMP-001",
+    "stories": [
+      "US-01",
+      "US-06",
+      "US-07"
+    ],
+    "implementation": [
+      "ISS-008",
+      "ISS-020",
+      "ISS-033",
+      "ISS-038",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-015",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-016",
+    "component": "CMP-003",
+    "stories": [
+      "US-01",
+      "US-06",
+      "US-07"
+    ],
+    "implementation": [
+      "ISS-011",
+      "ISS-012",
+      "ISS-020",
+      "ISS-021",
+      "ISS-033",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-016",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-017",
+    "component": "CMP-016",
+    "stories": [
+      "US-08"
+    ],
+    "implementation": [
+      "ISS-013"
+    ],
+    "verification": [
+      "ISS-048"
+    ],
+    "test": "TC-017",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "FR-018",
+    "component": "CMP-007",
+    "stories": [
+      "US-03",
+      "US-04",
+      "US-06"
+    ],
+    "implementation": [
+      "ISS-016",
+      "ISS-029",
+      "ISS-030",
+      "ISS-032"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-018",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-001",
+    "component": "CMP-011",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-034",
+      "ISS-043"
+    ],
+    "verification": [
+      "ISS-049"
+    ],
+    "test": "TC-NFR-001",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-002",
+    "component": "CMP-015",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-043"
+    ],
+    "verification": [
+      "ISS-049"
+    ],
+    "test": "TC-NFR-002",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-003",
+    "component": "CMP-010",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-024",
+      "ISS-027",
+      "ISS-043"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-NFR-003",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-004",
+    "component": "CMP-016",
+    "stories": [
+      "US-08"
+    ],
+    "implementation": [
+      "ISS-009"
+    ],
+    "verification": [
+      "ISS-048"
+    ],
+    "test": "TC-NFR-004",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-005",
+    "component": "CMP-003",
+    "stories": [
+      "US-03",
+      "US-05"
+    ],
+    "implementation": [
+      "ISS-012",
+      "ISS-017",
+      "ISS-018",
+      "ISS-019"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-NFR-005",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-006",
+    "component": "CMP-003",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-012",
+      "ISS-023",
+      "ISS-036"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-NFR-006",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-007",
+    "component": "CMP-015",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-022",
+      "ISS-039",
+      "ISS-044"
+    ],
+    "verification": [
+      "ISS-049",
+      "ISS-050"
+    ],
+    "test": "TC-NFR-007",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-008",
+    "component": "CMP-014",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-037",
+      "ISS-042",
+      "ISS-044"
+    ],
+    "verification": [
+      "ISS-049"
+    ],
+    "test": "TC-NFR-008",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-009",
+    "component": "CMP-015",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-023",
+      "ISS-029",
+      "ISS-036",
+      "ISS-039",
+      "ISS-041"
+    ],
+    "verification": [
+      "ISS-049"
+    ],
+    "test": "TC-NFR-009",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-010",
+    "component": "CMP-001",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-008",
+      "ISS-044"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-NFR-010",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-011",
+    "component": "CMP-016",
+    "stories": [
+      "US-08"
+    ],
+    "implementation": [
+      "ISS-010"
+    ],
+    "verification": [
+      "ISS-048"
+    ],
+    "test": "TC-NFR-011",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-012",
+    "component": "CMP-007",
+    "stories": [
+      "US-03",
+      "US-04"
+    ],
+    "implementation": [
+      "ISS-014",
+      "ISS-016",
+      "ISS-018",
+      "ISS-024",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-030"
+    ],
+    "verification": [
+      "ISS-046"
+    ],
+    "test": "TC-NFR-012",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-013",
+    "component": "CMP-006",
+    "stories": [
+      "US-08"
+    ],
+    "implementation": [
+      "ISS-014",
+      "ISS-031",
+      "ISS-041"
+    ],
+    "verification": [
+      "ISS-048"
+    ],
+    "test": "TC-NFR-013",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "NFR-014",
+    "component": "CMP-015",
+    "stories": [
+      "US-09"
+    ],
+    "implementation": [
+      "ISS-042"
+    ],
+    "verification": [
+      "ISS-047",
+      "ISS-050"
+    ],
+    "test": "TC-NFR-014",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-001",
+    "component": "CMP-002",
+    "stories": [
+      "US-01"
+    ],
+    "implementation": [
+      "ISS-011",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-SEC-001",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-002",
+    "component": "CMP-003",
+    "stories": [
+      "US-01",
+      "US-06"
+    ],
+    "implementation": [
+      "ISS-012",
+      "ISS-033",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-SEC-002",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-003",
+    "component": "CMP-011",
+    "stories": [
+      "US-02",
+      "US-05",
+      "US-07"
+    ],
+    "implementation": [
+      "ISS-019",
+      "ISS-021",
+      "ISS-025",
+      "ISS-028",
+      "ISS-031",
+      "ISS-034",
+      "ISS-038",
+      "ISS-039"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-SEC-003",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-004",
+    "component": "CMP-012",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-035"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-SEC-004",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-005",
+    "component": "CMP-016",
+    "stories": [
+      "US-08"
+    ],
+    "implementation": [
+      "ISS-009",
+      "ISS-013"
+    ],
+    "verification": [
+      "ISS-048"
+    ],
+    "test": "TC-SEC-005",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-006",
+    "component": "CMP-015",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-036",
+      "ISS-039"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-SEC-006",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-007",
+    "component": "CMP-003",
+    "stories": [
+      "US-02"
+    ],
+    "implementation": [
+      "ISS-012",
+      "ISS-023",
+      "ISS-036",
+      "ISS-039"
+    ],
+    "verification": [
+      "ISS-047"
+    ],
+    "test": "TC-SEC-007",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-008",
+    "component": "CMP-001",
+    "stories": [
+      "US-01"
+    ],
+    "implementation": [
+      "ISS-033",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-SEC-008",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-009",
+    "component": "CMP-016",
+    "stories": [
+      "US-08"
+    ],
+    "implementation": [
+      "ISS-013"
+    ],
+    "verification": [
+      "ISS-048"
+    ],
+    "test": "TC-SEC-009",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  },
+  {
+    "requirement": "SEC-010",
+    "component": "CMP-001",
+    "stories": [
+      "US-01",
+      "US-08"
+    ],
+    "implementation": [
+      "ISS-008",
+      "ISS-010",
+      "ISS-033",
+      "ISS-040"
+    ],
+    "verification": [
+      "ISS-045"
+    ],
+    "test": "TC-SEC-010",
+    "status": "NOT_EXECUTED",
+    "evidence": null
+  }
+]

@@ -1,0 +1,5 @@
+erDiagram
+    DOCUMENT ||--o{ DOCUMENT_VERSION : contains
+    DOCUMENT_VERSION ||--o{ CHUNK : contains
+    DOCUMENT ||--o{ INDEX_JOB : processed_by
+    CHUNK ||--o{ SOURCE_REFERENCE : cited_by

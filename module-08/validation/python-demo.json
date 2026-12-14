@@ -1,0 +1,34 @@
+{
+  "mode": "SYNTHETIC_EXERCISE",
+  "selection": {
+    "issueId": "ISS-022",
+    "ordered": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S12",
+      "S20",
+      "S06"
+    ],
+    "total": 8450,
+    "budget": 16000,
+    "reasons": [
+      "PREREQUISITES_UNVERIFIED"
+    ],
+    "status": "BLOCKED"
+  },
+  "chunks": [
+    "ABCD",
+    "DEFG",
+    "GHIJ"
+  ],
+  "evidencePreview": {
+    "status": "READY_FOR_HUMAN_REVIEW",
+    "reasons": []
+  },
+  "toolPreview": {
+    "status": "PREVIEW_ONLY",
+    "reasons": []
+  }
+}

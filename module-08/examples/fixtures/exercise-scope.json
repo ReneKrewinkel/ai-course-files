@@ -1,0 +1,10 @@
+{
+  "skillId": "S12",
+  "revision": "EXERCISE-001",
+  "requiredGates": [
+    "S12-G01"
+  ],
+  "excludedGates": {
+    "S12-G02": "Pure chunking only; no embedding operation in this exercise."
+  }
+}

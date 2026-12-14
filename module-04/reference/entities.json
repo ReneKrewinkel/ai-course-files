@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PRN",
+    "name": "Principal",
+    "responsibility": "Geverifieerde identiteit en toegestane acties",
+    "storage": "Identity provider; vertrouwd requestobject (geen lokale gebruikersdatabase)"
+  },
+  {
+    "id": "DOC",
+    "name": "Document",
+    "responsibility": "Documentmetadata, zichtbaarheid en actieve pointer",
+    "storage": "SQLite Document; authoritative scope"
+  },
+  {
+    "id": "VER",
+    "name": "DocumentVersion",
+    "responsibility": "Immutable inhoudsversies en opslag",
+    "storage": "SQLite DocumentVersion + server-side bestanden"
+  },
+  {
+    "id": "JOB",
+    "name": "IndexJob",
+    "responsibility": "Duurzame jobstatus, claims en herstart",
+    "storage": "SQLite IndexJob"
+  },
+  {
+    "id": "GEN",
+    "name": "IndexGeneration",
+    "responsibility": "Staging, verificatie, activatie en retired index",
+    "storage": "SQLite IndexGeneration; pointer in Document"
+  },
+  {
+    "id": "CHK",
+    "name": "Chunk",
+    "responsibility": "Geordende fragmenten en afgeleide vectoren",
+    "storage": "Qdrant; geen tweede SQL-opslag voor tekstfragmenten"
+  },
+  {
+    "id": "QST",
+    "name": "Question",
+    "responsibility": "Vraag, retrieval en coördinatie van vraagafhandeling",
+    "storage": "Request-scoped object; geen persistente historie"
+  },
+  {
+    "id": "ANS",
+    "name": "Answer",
+    "responsibility": "Kandidaatantwoord, status en presentatie",
+    "storage": "Request-scoped object; geen persistente historie"
+  },
+  {
+    "id": "SRC",
+    "name": "SourceReference",
+    "responsibility": "Tijdelijke S-ID mapping en publieke brongegevens",
+    "storage": "Request-scoped mapping; versie-inhoud via DocumentVersion"
+  },
+  {
+    "id": "AUD",
+    "name": "AuditEvent",
+    "responsibility": "Minimale audit- en operationele gebeurtenissen",
+    "storage": "Beschermde logopslag; voorgestelde aanvullende logische entiteit"
+  }
+]

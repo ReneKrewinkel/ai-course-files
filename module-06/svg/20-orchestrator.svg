@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="467pt" height="438pt"
+ viewBox="0.00 0.00 466.96 437.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 413.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-413.48 442.48,-413.48 442.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="180.5" y="-369" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">WF&#45;08 / Agentic development gate</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M346,-359C346,-359 228,-359 228,-359 222,-359 216,-353 216,-347 216,-347 216,-327 216,-327 216,-321 222,-315 228,-315 228,-315 346,-315 346,-315 352,-315 358,-321 358,-327 358,-327 358,-347 358,-347 358,-353 352,-359 346,-359"/>
+<text text-anchor="middle" x="287" y="-340.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Issue + voorstel&#45;ID</text>
+<text text-anchor="middle" x="287" y="-327.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">+ digest</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M275.62,-274.18C275.62,-274.18 167.38,-237.82 167.38,-237.82 161.69,-235.91 161.69,-232.09 167.38,-230.18 167.38,-230.18 275.62,-193.82 275.62,-193.82 281.31,-191.91 292.69,-191.91 298.38,-193.82 298.38,-193.82 406.62,-230.18 406.62,-230.18 412.31,-232.09 412.31,-235.91 406.62,-237.82 406.62,-237.82 298.38,-274.18 298.38,-274.18 292.69,-276.09 281.31,-276.09 275.62,-274.18"/>
+<text text-anchor="middle" x="287" y="-237.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Controleer scope</text>
+<text text-anchor="middle" x="287" y="-224.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">en reviewstatus</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M287,-314.58C287,-305.76 287,-295.14 287,-284.57"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="289.28,-284.52 287,-278.02 284.73,-284.52 289.28,-284.52"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M251.5,-143C251.5,-143 78.5,-143 78.5,-143 72.5,-143 66.5,-137 66.5,-131 66.5,-131 66.5,-111 66.5,-111 66.5,-105 72.5,-99 78.5,-99 78.5,-99 251.5,-99 251.5,-99 257.5,-99 263.5,-105 263.5,-111 263.5,-111 263.5,-131 263.5,-131 263.5,-137 257.5,-143 251.5,-143"/>
+<text text-anchor="middle" x="165" y="-124.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">DEMO_PLAN_ONLY</text>
+<text text-anchor="middle" x="165" y="-111.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Geen productstatus wijzigen</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M252.37,-201.49C233.56,-184.38 210.62,-163.51 192.97,-147.45"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="194.47,-145.74 188.14,-143.05 191.41,-149.11 194.47,-145.74"/>
+<text text-anchor="middle" x="242.5" y="-164" font-family="DejaVu Sans" font-size="10.00">Approved</text>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M358.5,-143C358.5,-143 297.5,-143 297.5,-143 291.5,-143 285.5,-137 285.5,-131 285.5,-131 285.5,-111 285.5,-111 285.5,-105 291.5,-99 297.5,-99 297.5,-99 358.5,-99 358.5,-99 364.5,-99 370.5,-105 370.5,-111 370.5,-111 370.5,-131 370.5,-131 370.5,-137 364.5,-143 358.5,-143"/>
+<text text-anchor="middle" x="328" y="-124.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">BLOCKED</text>
+<text text-anchor="middle" x="328" y="-111.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">STOP</text>
+</g>
+<!-- b&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>b&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M301.22,-194.49C306.67,-179.74 312.77,-163.23 317.77,-149.69"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="320.01,-150.19 320.13,-143.31 315.74,-148.62 320.01,-150.19"/>
+<text text-anchor="middle" x="330" y="-164" font-family="DejaVu Sans" font-size="10.00">Anders</text>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M153.21,-59.78C153.21,-59.78 11.79,-33.22 11.79,-33.22 5.9,-32.11 5.9,-29.89 11.79,-28.78 11.79,-28.78 153.21,-2.22 153.21,-2.22 159.1,-1.11 170.9,-1.11 176.79,-2.22 176.79,-2.22 318.21,-28.78 318.21,-28.78 324.1,-29.89 324.1,-32.11 318.21,-33.22 318.21,-33.22 176.79,-59.78 176.79,-59.78 170.9,-60.89 159.1,-60.89 153.21,-59.78"/>
+<text text-anchor="middle" x="165" y="-27.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">HUMAN_REVIEW_ONLY</text>
+</g>
+<!-- c&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>c&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M165,-98.7C165,-89.68 165,-78.92 165,-68.7"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="167.28,-68.58 165,-62.08 162.73,-68.58 167.28,-68.58"/>
+</g>
+</g>
+</svg>

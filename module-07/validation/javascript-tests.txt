@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: dependency first
+ok 1 - dependency first
+  ---
+  duration_ms: 1.310966
+  type: 'test'
+  ...
+# Subtest: deduplicate
+ok 2 - deduplicate
+  ---
+  duration_ms: 0.164117
+  type: 'test'
+  ...
+# Subtest: unknown
+ok 3 - unknown
+  ---
+  duration_ms: 0.351289
+  type: 'test'
+  ...
+# Subtest: cycle
+ok 4 - cycle
+  ---
+  duration_ms: 0.201473
+  type: 'test'
+  ...
+# Subtest: duplicate catalog
+ok 5 - duplicate catalog
+  ---
+  duration_ms: 0.119671
+  type: 'test'
+  ...
+# Subtest: js only
+ok 6 - js only
+  ---
+  duration_ms: 0.308796
+  type: 'test'
+  ...
+# Subtest: python only
+ok 7 - python only
+  ---
+  duration_ms: 0.15864
+  type: 'test'
+  ...
+# Subtest: both explicit
+ok 8 - both explicit
+  ---
+  duration_ms: 0.124227
+  type: 'test'
+  ...
+# Subtest: unresolved language
+ok 9 - unresolved language
+  ---
+  duration_ms: 0.896801
+  type: 'test'
+  ...
+# Subtest: invalid language
+ok 10 - invalid language
+  ---
+  duration_ms: 0.332591
+  type: 'test'
+  ...
+# Subtest: unknown issue
+ok 11 - unknown issue
+  ---
+  duration_ms: 0.1456
+  type: 'test'
+  ...
+# Subtest: design without language
+ok 12 - design without language
+  ---
+  duration_ms: 0.115444
+  type: 'test'
+  ...
+# Subtest: design wrong language
+ok 13 - design wrong language
+  ---
+  duration_ms: 0.075864
+  type: 'test'
+  ...
+# Subtest: budget exceeded
+ok 14 - budget exceeded
+  ---
+  duration_ms: 0.06625
+  type: 'test'
+  ...
+# Subtest: exact budget
+ok 15 - exact budget
+  ---
+  duration_ms: 0.06608
+  type: 'test'
+  ...
+# Subtest: invalid estimate
+ok 16 - invalid estimate
+  ---
+  duration_ms: 0.089866
+  type: 'test'
+  ...
+# Subtest: negative budget
+ok 17 - negative budget
+  ---
+  duration_ms: 0.092179
+  type: 'test'
+  ...
+# Subtest: open questions
+ok 18 - open questions
+  ---
+  duration_ms: 0.063836
+  type: 'test'
+  ...
+# Subtest: dependencies unverified
+ok 19 - dependencies unverified
+  ---
+  duration_ms: 0.061493
+  type: 'test'
+  ...
+# Subtest: all matrix rows resolve
+ok 20 - all matrix rows resolve
+  ---
+  duration_ms: 0.401885
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 79.863928

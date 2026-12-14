@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="530" viewBox="0 0 1040 530" role="img" aria-labelledby="t d"><title id="t">PSD — FN-CHK-01 chunkText</title><desc id="d">Een lokale pure functie voor het uitvoeren van een toetsbare Skill-regel.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="530" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 17</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">PSD — FN-CHK-01 chunkText</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Een lokale pure functie voor het uitvoeren van een toetsbare Skill-regel.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="147" width="968" height="306" rx="0" fill="#fff" stroke="#182635" stroke-width="1.5"/>
+<rect x="36" y="147" width="968" height="48" rx="0" fill="#e8f0fa" stroke="#182635" stroke-width="1.5"/>
+<text x="520" y="176" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#182635" text-anchor="middle">Valideer tekst, grootte en overlap; bij fout: gecontroleerde exception</text>
+<rect x="36" y="195" width="968" height="43" rx="0" fill="#f7f9fc" stroke="#182635" stroke-width="1.5"/>
+<text x="520" y="222" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#182635" text-anchor="middle">Tekst leeg / uitsluitend White_Space? retourneer []</text>
+<rect x="36" y="238" width="968" height="40" rx="0" fill="#e8f0fa" stroke="#182635" stroke-width="1.5"/>
+<text x="52" y="263" font-family="DejaVu Sans Mono, sans-serif" font-size="16" font-weight="400" fill="#182635" text-anchor="start">start = 0; points = codepoints(text); chunks = []</text>
+<rect x="36" y="278" width="968" height="175" rx="0" fill="#fff" stroke="#182635" stroke-width="1.5"/>
+<rect x="36" y="278" width="168" height="175" rx="0" fill="#fff2e1" stroke="#182635" stroke-width="1.5"/>
+<text x="53" y="308" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#9a612b" text-anchor="start">WHILE</text>
+<text x="53" y="332" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#9a612b" text-anchor="start">start &lt; length</text>
+<text x="53" y="356" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#9a612b" text-anchor="start">(herhaal)</text>
+<rect x="204" y="278.0" width="800" height="43.75" rx="0" fill="white" stroke="#182635" stroke-width="1.5"/>
+<text x="220" y="305.0" font-family="DejaVu Sans Mono, sans-serif" font-size="16" font-weight="400" fill="#182635" text-anchor="start">end = min(start + size, length)</text>
+<rect x="204" y="321.75" width="800" height="43.75" rx="0" fill="white" stroke="#182635" stroke-width="1.5"/>
+<text x="220" y="348.75" font-family="DejaVu Sans Mono, sans-serif" font-size="16" font-weight="400" fill="#182635" text-anchor="start">fragment = points[start:end]</text>
+<rect x="204" y="365.5" width="800" height="43.75" rx="0" fill="white" stroke="#182635" stroke-width="1.5"/>
+<text x="220" y="392.5" font-family="DejaVu Sans Mono, sans-serif" font-size="16" font-weight="400" fill="#182635" text-anchor="start">Als fragment niet blank: voeg toe</text>
+<rect x="204" y="409.25" width="800" height="43.75" rx="0" fill="white" stroke="#182635" stroke-width="1.5"/>
+<text x="220" y="436.25" font-family="DejaVu Sans Mono, sans-serif" font-size="16" font-weight="400" fill="#182635" text-anchor="start">Als end == length: stop; anders start = end - overlap</text>
+<text x="36" y="475" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#386c53" text-anchor="start">Uitvoer: geordende chunks, zonder provider- of filesystemaanroepen.</text>
+<line x1="36" y1="485" x2="1004" y2="485" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="510" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">Contractvoorbeeld uit module 04: bewaar Unicode-codepoints en sla all-whitespace chunks over.</text>
+</svg>

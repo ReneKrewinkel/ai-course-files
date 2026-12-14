@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-labelledby="t d"><title id="t">Procedure en stopcondities</title><desc id="d">Een agent voert nooit onbeperkt een opdracht opnieuw uit.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="520" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 06</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">Procedure en stopcondities</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Een agent voert nooit onbeperkt een opdracht opnieuw uit.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="148" width="490" height="65" rx="7" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="51" y="177" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">01  Preflight</text>
+<text x="51" y="205" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Scope, versie, rechten en dependencies</text>
+<rect x="36" y="229" width="490" height="65" rx="7" fill="#f7f9fc" stroke="#526477" stroke-width="1.5"/>
+<text x="51" y="258" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">02  Uitvoeren</text>
+<text x="51" y="286" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Kleine lokale wijziging of voorstel</text>
+<rect x="36" y="310" width="490" height="65" rx="7" fill="#e9f4ed" stroke="#386c53" stroke-width="1.5"/>
+<text x="51" y="339" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">03  Valideren</text>
+<text x="51" y="367" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Verplichte gates + werkelijk bewijs</text>
+<line x1="281" y1="213" x2="281" y2="229" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<line x1="281" y1="294" x2="281" y2="310" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="686" y="148" width="318" height="117" rx="7" fill="#faeded" stroke="#985052" stroke-width="1.5"/>
+<text x="701" y="177" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">BLOCKED</text>
+<text x="701" y="205" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Ontbrekende input</text>
+<text x="701" y="227" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Open besluit</text>
+<text x="701" y="249" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Geen rechten</text>
+<rect x="686" y="310" width="318" height="65" rx="7" fill="#fff2e1" stroke="#9a612b" stroke-width="1.5"/>
+<text x="701" y="339" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Review</text>
+<text x="701" y="367" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Geen automatische approval</text>
+<line x1="526" y1="181" x2="686" y2="181" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<line x1="526" y1="343" x2="686" y2="343" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M845 265V287H552V343H526" stroke="#526477" stroke-width="2" fill="none" stroke-dasharray="6 5" />
+<text x="571" y="282" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#985052" text-anchor="start">Stop / escalatie</text>
+<rect x="36" y="410" width="968" height="43" rx="5" fill="#fff2e1" stroke="#9a612b" stroke-width="1.5"/>
+<text x="520" y="438" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#9a612b" text-anchor="middle">Bij fout: herstel alleen binnen expliciete grenzen, anders STOP</text>
+<line x1="36" y1="475" x2="1004" y2="475" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="500" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">Een mislukte gate blijft een blokkade, ook als het model beweert klaar te zijn.</text>
+</svg>

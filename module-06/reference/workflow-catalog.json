@@ -1,0 +1,212 @@
+[
+  {
+    "id": "WF-00",
+    "title": "Eerste workflow",
+    "file": "wf-00.json",
+    "mode": "fixture",
+    "description": "Manual Trigger, Code node en items zonder netwerk.",
+    "setup": "Geen; start de fixture-containers.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-01",
+    "title": "Branching en Merge",
+    "file": "wf-01.json",
+    "mode": "fixture",
+    "description": "Valideer twee vaste items, routeer ze en voeg beide takken samen.",
+    "setup": "Gebruik de twee meegeleverde items zodat beide takken data krijgen.",
+    "nodes": 7,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-01B",
+    "title": "Loop Over Items",
+    "file": "wf-01b.json",
+    "mode": "fixture",
+    "description": "Batches van één: demonstratie gecontroleerde serie van read-only calls.",
+    "setup": "Laat Reset uit. Loop-uitgang 1 voert de request uit; Done-uitgang 0 levert alle resultaten.",
+    "nodes": 5,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-02",
+    "title": "Documentindexering fixture",
+    "file": "wf-02.json",
+    "mode": "fixture",
+    "description": "Vervang een fictieve documentversie via idempotente oefenservice.",
+    "setup": "Geen; start de fixture-containers.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-03",
+    "title": "RAG fixture",
+    "file": "wf-03.json",
+    "mode": "fixture",
+    "description": "Retrieval op lokale tekstwoorden en gecontroleerde bronverwijzingen.",
+    "setup": "Geen; start de fixture-containers.",
+    "nodes": 4,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-04",
+    "title": "MCP tool preview",
+    "file": "wf-04.json",
+    "mode": "fixture",
+    "description": "Gebruik rechtstreeks de module-05 toolcore; geen MCP-protocol.",
+    "setup": "Geen; start de fixture-containers.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-05",
+    "title": "GitHub issue analyse fixture",
+    "file": "wf-05.json",
+    "mode": "fixture",
+    "description": "Lees de voorgestelde issue-baseline uit module 04 zonder wijzigingen.",
+    "setup": "Geen; start de fixture-containers.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-06A",
+    "title": "Maak reviewvoorstel",
+    "file": "wf-06a.json",
+    "mode": "fixture",
+    "description": "Maak een voorstel met digest en vervaltijd; geen productbesluit.",
+    "setup": "Geen; start de fixture-containers.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-06B",
+    "title": "Menselijke beslissing",
+    "file": "wf-06b.json",
+    "mode": "fixture",
+    "description": "Docent kiest expliciet een bestaand voorstel en approve/reject.",
+    "setup": "Docent: vul proposalId en digest in uit WF-06A; selecteer een Header Auth credential met naam X-Review-Token en de lokale LAB_REVIEW_TOKEN. Gebruik dezelfde labservice. Pas decision bewust aan.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-07",
+    "title": "Documentatieconcept",
+    "file": "wf-07.json",
+    "mode": "fixture",
+    "description": "Genereer Markdown uit werkelijk aanwezige requirement- en test-ID’s, zonder succesclaims.",
+    "setup": "Geen; start de fixture-containers.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-08",
+    "title": "Agentic development orchestrator",
+    "file": "wf-08.json",
+    "mode": "fixture",
+    "description": "Beslis op een gecontroleerde approval gate; voer nooit codewijzigingen uit.",
+    "setup": "Vul proposalId en digest uit WF-06A in, test vóór en na WF-06B. Productissues blijven PROPOSED.",
+    "nodes": 6,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-09",
+    "title": "Webhook REST oefening",
+    "file": "wf-09.json",
+    "mode": "fixture",
+    "description": "Ontvang JSON en geef het gecontroleerde fixtureantwoord terug.",
+    "setup": "Gebruik Listen for test event; POST naar http://localhost:5678/webhook-test/m06-rag. Alleen lokaal, geen productiepublicatie.",
+    "nodes": 4,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-10",
+    "title": "Error workflow",
+    "file": "wf-10.json",
+    "mode": "fixture",
+    "description": "Maak een minimale foutmelding zonder payload of credentials.",
+    "setup": "Selecteer deze workflow als Error workflow in de instellingen van WF-11. Een handmatig gestarte fout triggert doorgaans geen Error Trigger; test met de webhooktrigger in WF-11.",
+    "nodes": 2,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-11",
+    "title": "Gesimuleerde 503",
+    "file": "wf-11.json",
+    "mode": "fixture",
+    "description": "Faal doelbewust, inspecteer executions en koppel WF-10.",
+    "setup": "Stel WF-10 als Error workflow in. Publiceer/activeer uitsluitend lokaal voor de test van een automatische execution; POST naar /webhook/m06-failure. Zet daarna weer uit. De test-URL kan gebruikt worden voor debugging.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-12",
+    "title": "Subworkflow normalize",
+    "file": "wf-12.json",
+    "mode": "fixture",
+    "description": "Normalisatie als herbruikbaar workflowcontract.",
+    "setup": "Importeer eerst; controleer trigger Input data mode: Accept all data; pas caller WF-12B aan.",
+    "nodes": 2,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-12B",
+    "title": "Subworkflow caller",
+    "file": "wf-12b.json",
+    "mode": "fixture",
+    "description": "Roept de geïmporteerde WF-12 aan en wacht op het resultaat.",
+    "setup": "Selecteer WF-12 in de Execute Sub-workflow node na import; ververs de inputs; voer alle inkomende data door.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-13",
+    "title": "GitHub read-only HTTP",
+    "file": "wf-13.json",
+    "mode": "optional-github",
+    "description": "Lees maximaal vijf openbare GitHub issues; geen schrijfoperatie.",
+    "setup": "Optioneel: internet vereist; gebruik alleen openbare issues of goedgekeurde repo. Koppel een read-only credential als je een eigen private repo gebruikt.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-L01",
+    "title": "Live Qdrant indexering",
+    "file": "wf-l01.json",
+    "mode": "optional-live",
+    "description": "Indexeer zes vaste openbare NovaTech-fixtures met echte embeddings.",
+    "setup": "Start docker compose --profile live-py up -d --build. Stel OpenAI key en embeddingmodel in. Gebruik live-javascript voor de JS-variant. Geen automatische retries.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-L02",
+    "title": "Live RAG",
+    "file": "wf-l02.json",
+    "mode": "optional-live",
+    "description": "Gebruik de echte module-02 retrieval, generation en bronvalidatie.",
+    "setup": "Voer WF-L01 eerst uit op dezelfde service. Gebruik live-javascript voor JS; betaalde API-aanroepen.",
+    "nodes": 4,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-L03",
+    "title": "Live MCP stdio bridge",
+    "file": "wf-l03.json",
+    "mode": "optional-live",
+    "description": "HTTP naar de adapter; echte SDK-sessie via stdio naar module 05.",
+    "setup": "Start live-py of live-js profiel (voor MCP fixture geen OpenAI-key vereist). De bridge is een HTTP-adapter, geen MCP HTTP-server.",
+    "nodes": 3,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  },
+  {
+    "id": "WF-L04",
+    "title": "Begrensde AI-agent met MCP",
+    "file": "wf-l04.json",
+    "mode": "optional-live",
+    "description": "Model kiest één read-only tool; n8n voert plan, policy, MCP-aanroep en generatie in vaste volgorde uit.",
+    "setup": "Start live-py of live-js profiel met OpenAI API-key. Maximaal twee modelaanroepen, één toolcall; geen retry. De toolserver bevat vaste originele module-05-fixtures.",
+    "nodes": 6,
+    "status": "STATIC_VALIDATED_PENDING_N8N"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "module-2-js",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "openai": "^5.0.0",
+    "dotenv": "^16.5.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

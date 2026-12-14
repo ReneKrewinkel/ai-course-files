@@ -1,0 +1,103 @@
+@base = http://127.0.0.1:6333
+
+# Uitsluitend je eigen lokale oefencollectie. Voer requests één voor één uit.
+
+### Request 1
+PUT {{base}}/collections/playground
+Content-Type: application/json
+
+{
+  "vectors": {
+    "size": 3,
+    "distance": "Cosine"
+  }
+}
+
+### Request 2
+GET {{base}}/collections/playground
+
+### Request 3
+PUT {{base}}/collections/playground/points?wait=true
+Content-Type: application/json
+
+{
+  "points": [
+    {
+      "id": 1,
+      "vector": [1, 0.1, 0],
+      "payload": { "text": "JavaScript", "category": "programming" }
+    },
+    {
+      "id": 2,
+      "vector": [0.9, 0.2, 0.1],
+      "payload": { "text": "Python", "category": "programming" }
+    },
+    {
+      "id": 3,
+      "vector": [0, 1, 0.1],
+      "payload": { "text": "Gitaar", "category": "music" }
+    },
+    {
+      "id": 4,
+      "vector": [0.1, 0.9, 0.2],
+      "payload": { "text": "Piano", "category": "music" }
+    },
+    {
+      "id": 5,
+      "vector": [0.1, 0, 1],
+      "payload": { "text": "Voetbal", "category": "sports" }
+    }
+  ]
+}
+
+### Request 4
+GET {{base}}/collections/playground/points/1
+
+### Request 5
+POST {{base}}/collections/playground/points/scroll
+Content-Type: application/json
+
+{
+  "limit": 10,
+  "with_payload": true,
+  "with_vector": true
+}
+
+### Request 6
+POST {{base}}/collections/playground/points/query
+Content-Type: application/json
+
+{
+  "query": [1, 0, 0],
+  "limit": 3,
+  "with_payload": true
+}
+
+### Request 7
+POST {{base}}/collections/playground/points/query
+Content-Type: application/json
+
+{
+  "query": [1, 0, 0],
+  "limit": 3,
+  "score_threshold": 0.7,
+  "with_payload": true
+}
+
+### Request 8
+POST {{base}}/collections/playground/points/query
+Content-Type: application/json
+
+{
+  "query": [1, 0, 0],
+  "limit": 5,
+  "with_payload": true,
+  "filter": {
+    "must": [
+      {
+        "key": "category",
+        "match": { "value": "programming" }
+      }
+    ]
+  }
+}

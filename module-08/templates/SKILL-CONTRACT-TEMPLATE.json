@@ -1,0 +1,96 @@
+{
+  "id": "SXX",
+  "name": "replace-with-slug",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "project",
+  "dependencies": [],
+  "activation": "Replace with concrete activation conditions.",
+  "objective": "Replace with objective.",
+  "inputs": [
+    "Replace with required inputs."
+  ],
+  "outputs": [
+    "Replace with expected outputs."
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "SXX-R01",
+      "level": "MUST",
+      "text": "Replace with a required action."
+    },
+    {
+      "id": "SXX-R02",
+      "level": "MUST NOT",
+      "text": "Replace with a prohibited action."
+    },
+    {
+      "id": "SXX-R03",
+      "level": "SHOULD",
+      "text": "Replace with a reasoned preference."
+    },
+    {
+      "id": "SXX-R04",
+      "level": "MAY",
+      "text": "Replace with a bounded optional action."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Replace with missing prerequisite or failure.",
+    "Unresolved mandatory conflict or missing authorization."
+  ],
+  "qualityGates": [
+    {
+      "id": "SXX-G01",
+      "name": "Gate name",
+      "criterion": "Replace with criterion.",
+      "evidence": "Replace with required observed evidence."
+    },
+    {
+      "id": "SXX-G02",
+      "name": "Gate name",
+      "criterion": "Replace with criterion.",
+      "evidence": "Replace with required observed evidence."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [],
+    "languageConditional": false,
+    "requirementIds": [],
+    "candidateId": "SXX"
+  },
+  "example": "Replace with in-scope example."
+}

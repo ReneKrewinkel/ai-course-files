@@ -1,0 +1,113 @@
+{
+  "name": "WF-09 — Webhook REST oefening",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "m06-rag",
+        "responseMode": "lastNode",
+        "responseData": "firstEntryJson",
+        "options": {}
+      },
+      "webhookId": "e789b94c-7f51-5cb6-8b23-a9ae25a114e1",
+      "id": "b7d9179a-a23c-5c9c-b395-a72315ef3dab",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Map body",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const b=$input.first().json.body;\nif (!b || typeof b!=='object' || Array.isArray(b) || typeof b.question!=='string' || Object.keys(b).some(k=>!['question','limit'].includes(k))) throw new Error('INVALID_BODY');\nreturn [{json:b}];"
+      },
+      "id": "aa4542db-9875-5a05-a93f-b1467a8dd8ba",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "RAG service",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/rag",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "ce4674bd-578e-5495-b024-33c07d0c2979",
+      "position": [
+        520,
+        300
+      ]
+    },
+    {
+      "name": "Valideer RAG output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const output = [];\nfor (const item of $input.all()) {\n    const { result, sources, mode, tokens } = item.json;\n    if (!result || !Array.isArray(sources) || !Array.isArray(result.sources) || typeof result.answer !== 'string' || !result.answer.trim()) throw new Error('INVALID_RAG_RESULT');\n    const allowed = new Set(sources.map(s => s.reference));\n    if (new Set(result.sources).size !== result.sources.length || !result.sources.every(id => allowed.has(id))) throw new Error('INVALID_SOURCE_REFERENCE');\n    if (result.status === 'answered' && !result.sources.length) throw new Error('MISSING_SOURCE');\n    if (result.status === 'insufficient_context' && result.sources.length) throw new Error('UNEXPECTED_SOURCE');\n    if (!['answered','insufficient_context'].includes(result.status)) throw new Error('INVALID_STATUS');\n    output.push({json:{status:result.status,answer:result.answer,sourceReferences:result.sources,sourceDetails:sources.filter(s=>result.sources.includes(s.reference)),tokens,mode,structureValidated:true,factualReview:'REQUIRED'}});\n}\nreturn output;"
+      },
+      "id": "46b1cc7e-a62e-5f0b-8f09-7bacea3b0fcb",
+      "position": [
+        780,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Map body",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Map body": {
+      "main": [
+        [
+          {
+            "node": "RAG service",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RAG service": {
+      "main": [
+        [
+          {
+            "node": "Valideer RAG output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

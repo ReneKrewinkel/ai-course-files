@@ -1,0 +1,15 @@
+flowchart TD
+    N0["Admin / API: Authenticatie, permission, formaat en grootte"]
+    N1["Document Manager: Schrijf immutable versie en checksum"]
+    N2["Metadata Repository: Duurzame transactie: versie + queued job"]
+    N3["HTTP 202: Job-ID; verwerking nog niet voltooid"]
+    N4["Indexing Service: Claim job; chunk; embed; upsert generation"]
+    N5["Verification: Controleer count, profiel en ID’s"]
+    N6["Activation: CAS-transactie: pointer + status succeeded"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N5 -->|fout| F[failed; geen actieve pointer]

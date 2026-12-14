@@ -1,0 +1,52 @@
+test_429 (test_service_core.LabTests.test_429) ... ok
+test_503 (test_service_core.LabTests.test_503) ... ok
+test_approved (test_service_core.LabTests.test_approved) ... ok
+test_docs (test_service_core.LabTests.test_docs) ... ok
+test_expired (test_service_core.LabTests.test_expired) ... ok
+test_idempotency_conflict (test_service_core.LabTests.test_idempotency_conflict) ... ok
+test_index_invalid_00 (test_service_core.LabTests.test_index_invalid_00) ... ok
+test_index_invalid_01 (test_service_core.LabTests.test_index_invalid_01) ... ok
+test_index_invalid_02 (test_service_core.LabTests.test_index_invalid_02) ... ok
+test_index_invalid_03 (test_service_core.LabTests.test_index_invalid_03) ... ok
+test_index_invalid_04 (test_service_core.LabTests.test_index_invalid_04) ... ok
+test_index_invalid_05 (test_service_core.LabTests.test_index_invalid_05) ... ok
+test_invalid_upstream (test_service_core.LabTests.test_invalid_upstream) ... ok
+test_issue (test_service_core.LabTests.test_issue) ... ok
+test_issue_injection (test_service_core.LabTests.test_issue_injection) ... ok
+test_known_source (test_service_core.LabTests.test_known_source) ... ok
+test_mcp_extra (test_service_core.LabTests.test_mcp_extra) ... ok
+test_mcp_preview (test_service_core.LabTests.test_mcp_preview) ... ok
+test_mcp_unknown (test_service_core.LabTests.test_mcp_unknown) ... ok
+test_normalize (test_service_core.LabTests.test_normalize) ... ok
+test_normalize_invalid_00 (test_service_core.LabTests.test_normalize_invalid_00) ... ok
+test_normalize_invalid_01 (test_service_core.LabTests.test_normalize_invalid_01) ... ok
+test_normalize_invalid_02 (test_service_core.LabTests.test_normalize_invalid_02) ... ok
+test_normalize_invalid_03 (test_service_core.LabTests.test_normalize_invalid_03) ... ok
+test_normalize_invalid_04 (test_service_core.LabTests.test_normalize_invalid_04) ... ok
+test_normalize_invalid_05 (test_service_core.LabTests.test_normalize_invalid_05) ... ok
+test_normalize_invalid_06 (test_service_core.LabTests.test_normalize_invalid_06) ... ok
+test_normalize_invalid_07 (test_service_core.LabTests.test_normalize_invalid_07) ... ok
+test_normalize_invalid_08 (test_service_core.LabTests.test_normalize_invalid_08) ... ok
+test_normalize_invalid_09 (test_service_core.LabTests.test_normalize_invalid_09) ... ok
+test_pending (test_service_core.LabTests.test_pending) ... ok
+test_proposal (test_service_core.LabTests.test_proposal) ... ok
+test_rejected (test_service_core.LabTests.test_rejected) ... ok
+test_replay (test_service_core.LabTests.test_replay) ... ok
+test_review_replay (test_service_core.LabTests.test_review_replay) ... ok
+test_review_reverse (test_service_core.LabTests.test_review_reverse) ... ok
+test_revision (test_service_core.LabTests.test_revision) ... ok
+test_revision_conflict (test_service_core.LabTests.test_revision_conflict) ... ok
+test_scope (test_service_core.LabTests.test_scope) ... ok
+test_stale (test_service_core.LabTests.test_stale) ... ok
+test_stopwords (test_service_core.LabTests.test_stopwords) ... ok
+test_unknown_document (test_service_core.LabTests.test_unknown_document) ... ok
+test_unknown_issue (test_service_core.LabTests.test_unknown_issue) ... ok
+test_unknown_route (test_service_core.LabTests.test_unknown_route) ... ok
+test_unknown_source (test_service_core.LabTests.test_unknown_source) ... ok
+test_wrong_digest (test_service_core.LabTests.test_wrong_digest) ... ok
+test_wrong_token (test_service_core.LabTests.test_wrong_token) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.002s
+
+OK

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="440" viewBox="0 0 1040 440" role="img" aria-labelledby="t d"><title id="t">Skill-lint: structuur en consistentie</title><desc id="d">Controleer bestanden met traditionele code vóór modelgedrag wordt getest.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="440" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 13</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">Skill-lint: structuur en consistentie</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Controleer bestanden met traditionele code vóór modelgedrag wordt getest.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="150" width="300" height="152" rx="7" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="51" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Invoer</text>
+<text x="51" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">SKILL.md</text>
+<text x="51" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">contract.json</text>
+<text x="51" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Skill Catalog</text>
+<text x="51" y="273" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">JSON Schema</text>
+<rect x="372" y="150" width="300" height="152" rx="7" fill="#f7f9fc" stroke="#526477" stroke-width="1.5"/>
+<text x="387" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Checks</text>
+<text x="387" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Metadata + naam</text>
+<text x="387" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Regel-ID’s / gates</text>
+<text x="387" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Dependencies + digest</text>
+<text x="387" y="273" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Relatieve resources</text>
+<rect x="708" y="150" width="296" height="152" rx="7" fill="#e9f4ed" stroke="#386c53" stroke-width="1.5"/>
+<text x="723" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Resultaat</text>
+<text x="723" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">STRUCTURE_VALID</text>
+<text x="723" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">of BLOCKED</text>
+<text x="723" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Met concrete foutcodes</text>
+<text x="723" y="273" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Geen AI-beoordeling</text>
+<line x1="336" y1="224" x2="372" y2="224" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<line x1="672" y1="224" x2="708" y2="224" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="36" y="324" width="968" height="43" rx="5" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="520" y="352" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#345e91" text-anchor="middle">Zelfde gedeelde fixtures in JavaScript en Python</text>
+<line x1="36" y1="395" x2="1004" y2="395" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="420" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">De oefenparser ondersteunt een beperkte YAML/JSON Schema-variant, niet de volledige standaarden.</text>
+</svg>

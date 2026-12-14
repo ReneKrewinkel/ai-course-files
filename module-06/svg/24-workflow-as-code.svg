@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="299pt" height="633pt"
+ viewBox="0.00 0.00 298.96 632.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 608.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-608.48 274.48,-608.48 274.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="97" y="-564" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">Workflow as Code</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M180,-554C180,-554 70,-554 70,-554 64,-554 58,-548 58,-542 58,-542 58,-522 58,-522 58,-516 64,-510 70,-510 70,-510 180,-510 180,-510 186,-510 192,-516 192,-522 192,-522 192,-542 192,-542 192,-548 186,-554 180,-554"/>
+<text text-anchor="middle" x="125" y="-535.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Ontwerp contract</text>
+<text text-anchor="middle" x="125" y="-522.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">WF&#45;ID + versie</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M165.5,-475C165.5,-475 84.5,-475 84.5,-475 78.5,-475 72.5,-469 72.5,-463 72.5,-463 72.5,-443 72.5,-443 72.5,-437 78.5,-431 84.5,-431 84.5,-431 165.5,-431 165.5,-431 171.5,-431 177.5,-437 177.5,-443 177.5,-443 177.5,-463 177.5,-463 177.5,-469 171.5,-475 165.5,-475"/>
+<text text-anchor="middle" x="125" y="-456.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Bouw / wijzig</text>
+<text text-anchor="middle" x="125" y="-443.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">in n8n editor</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M125,-509.96C125,-501.22 125,-490.95 125,-481.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="127.28,-481.52 125,-475.02 122.73,-481.52 127.28,-481.52"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M166.5,-396C166.5,-396 83.5,-396 83.5,-396 77.5,-396 71.5,-390 71.5,-384 71.5,-384 71.5,-364 71.5,-364 71.5,-358 77.5,-352 83.5,-352 83.5,-352 166.5,-352 166.5,-352 172.5,-352 178.5,-358 178.5,-364 178.5,-364 178.5,-384 178.5,-384 178.5,-390 172.5,-396 166.5,-396"/>
+<text text-anchor="middle" x="125" y="-377.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Export JSON</text>
+<text text-anchor="middle" x="125" y="-364.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Geen secrets</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M125,-430.96C125,-422.22 125,-411.95 125,-402.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="127.28,-402.52 125,-396.02 122.73,-402.52 127.28,-402.52"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M165.5,-317C165.5,-317 84.5,-317 84.5,-317 78.5,-317 72.5,-311 72.5,-305 72.5,-305 72.5,-285 72.5,-285 72.5,-279 78.5,-273 84.5,-273 84.5,-273 165.5,-273 165.5,-273 171.5,-273 177.5,-279 177.5,-285 177.5,-285 177.5,-305 177.5,-305 177.5,-311 171.5,-317 165.5,-317"/>
+<text text-anchor="middle" x="125" y="-298.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Diff + review</text>
+<text text-anchor="middle" x="125" y="-285.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">GitHub</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M125,-351.96C125,-343.22 125,-332.95 125,-323.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="127.28,-323.52 125,-317.02 122.73,-323.52 127.28,-323.52"/>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M197.5,-238C197.5,-238 52.5,-238 52.5,-238 46.5,-238 40.5,-232 40.5,-226 40.5,-226 40.5,-206 40.5,-206 40.5,-200 46.5,-194 52.5,-194 52.5,-194 197.5,-194 197.5,-194 203.5,-194 209.5,-200 209.5,-206 209.5,-206 209.5,-226 209.5,-226 209.5,-232 203.5,-238 197.5,-238"/>
+<text text-anchor="middle" x="125" y="-219.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Import in testomgeving</text>
+<text text-anchor="middle" x="125" y="-206.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Credentials koppelen</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M125,-272.96C125,-264.22 125,-253.95 125,-244.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="127.28,-244.52 125,-238.02 122.73,-244.52 127.28,-244.52"/>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M199.5,-159C199.5,-159 50.5,-159 50.5,-159 44.5,-159 38.5,-153 38.5,-147 38.5,-147 38.5,-135 38.5,-135 38.5,-129 44.5,-123 50.5,-123 50.5,-123 199.5,-123 199.5,-123 205.5,-123 211.5,-129 211.5,-135 211.5,-135 211.5,-147 211.5,-147 211.5,-153 205.5,-159 199.5,-159"/>
+<text text-anchor="middle" x="125" y="-137.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Smoke tests + evidence</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="edge5" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M125,-193.89C125,-185.16 125,-175 125,-166"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="127.28,-165.88 125,-159.38 122.73,-165.88 127.28,-165.88"/>
+</g>
+<!-- g -->
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M113.68,-84.02C113.68,-84.02 11.32,-47.98 11.32,-47.98 5.66,-45.99 5.66,-42.01 11.32,-40.02 11.32,-40.02 113.68,-3.98 113.68,-3.98 119.34,-1.99 130.66,-1.99 136.32,-3.98 136.32,-3.98 238.68,-40.02 238.68,-40.02 244.34,-42.01 244.34,-45.99 238.68,-47.98 238.68,-47.98 136.32,-84.02 136.32,-84.02 130.66,-86.01 119.34,-86.01 113.68,-84.02"/>
+<text text-anchor="middle" x="125" y="-47.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Publicatiebesluit</text>
+<text text-anchor="middle" x="125" y="-34.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Module 14</text>
+</g>
+<!-- f&#45;&gt;g -->
+<g id="edge6" class="edge">
+<title>f&#45;&gt;g</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M125,-122.58C125,-114.67 125,-104.87 125,-94.93"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="127.28,-94.89 125,-88.39 122.73,-94.89 127.28,-94.89"/>
+</g>
+</g>
+</svg>

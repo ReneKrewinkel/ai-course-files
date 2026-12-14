@@ -1,0 +1,270 @@
+[
+  {
+    "path": "skills/architecture-boundaries/SKILL.md",
+    "sha256": "97ce1fb0a0cd169d7cc6f8795b710df64d27e282e1d7b55741d4f0288c668286"
+  },
+  {
+    "path": "skills/architecture-boundaries/assets/contract.json",
+    "sha256": "b6e91a6fe22a1eea59c154197c53f72ad138ff55997cd65a600680accda32949"
+  },
+  {
+    "path": "skills/architecture-boundaries/references/REFERENCE.md",
+    "sha256": "8a6fe5470573cd11498e427114314063ab107b8c48d47ebba508c7bbf4442d3c"
+  },
+  {
+    "path": "skills/chunking-embeddings/SKILL.md",
+    "sha256": "24a8752230f98d3c65aef5101ee27ae183c1dbce7bb713d444686566b8e7d918"
+  },
+  {
+    "path": "skills/chunking-embeddings/assets/contract.json",
+    "sha256": "4bda69217b3ec1477fe613c37c3579174c96df9a9fab2f73dfc7a86f0f43afcf"
+  },
+  {
+    "path": "skills/chunking-embeddings/references/REFERENCE.md",
+    "sha256": "bec77ef3ace13f57295dc3a97238ab9d1722f034c3f8e792fe2925814723128b"
+  },
+  {
+    "path": "skills/chunking-embeddings/scripts/check-chunks.mjs",
+    "sha256": "45366b74850dbbc1e5ac9010edca53b46ef03292d39ea2c339f8f580450e6ce1"
+  },
+  {
+    "path": "skills/chunking-embeddings/scripts/check-chunks.py",
+    "sha256": "66501c216a59def26a43561bf3e7b57c02c0642379ce4a6f71071b2db8ca6e25"
+  },
+  {
+    "path": "skills/concurrency-idempotency/SKILL.md",
+    "sha256": "e2dd9c26016fa243dfe8f2655e04676d0e6a9672a8089439cc0b8c795e9cb10a"
+  },
+  {
+    "path": "skills/concurrency-idempotency/assets/contract.json",
+    "sha256": "fac2c8a61b9f17e4696ecb4c7151ef36193a2e4cd51892b40f117721ba9c51af"
+  },
+  {
+    "path": "skills/concurrency-idempotency/references/REFERENCE.md",
+    "sha256": "eb2383f863694c96ebc55b2a2655e8331d82d6418ee62c7425f38787e1902e85"
+  },
+  {
+    "path": "skills/document-lifecycle/SKILL.md",
+    "sha256": "ec89cf8f4f52bc950ddf55f477df4fe68273976a84b77e104dc2f8183fa11f05"
+  },
+  {
+    "path": "skills/document-lifecycle/assets/contract.json",
+    "sha256": "59b9d500f10e9b786c8b00e096d8ad086a026949da91de639b82bfbd8e0c6fe2"
+  },
+  {
+    "path": "skills/document-lifecycle/references/REFERENCE.md",
+    "sha256": "9d28a43a6b9efabb04fcf7a186ae6d0e3589ffa02eda9ba1713741b851c115e3"
+  },
+  {
+    "path": "skills/documentation-as-code/SKILL.md",
+    "sha256": "489bed2b69bba153be3e4c0657d8b153c0160ee97516a7eb6a84df3ada1ffe10"
+  },
+  {
+    "path": "skills/documentation-as-code/assets/contract.json",
+    "sha256": "458a49a85ab6bb2d680e2ba8acad3b71760c08a0a4bc72c477b44003c446dce5"
+  },
+  {
+    "path": "skills/documentation-as-code/references/REFERENCE.md",
+    "sha256": "a56d4e1ce9c8a7bdcb67bbea1f8abef415c9a50b6908af13b5fac61660f9ccce"
+  },
+  {
+    "path": "skills/evaluation-performance/SKILL.md",
+    "sha256": "bbc474559e7ba52867e9b658110e1f4ad586ae59f06ab7b628b43c819c6ae517"
+  },
+  {
+    "path": "skills/evaluation-performance/assets/contract.json",
+    "sha256": "094a8844d69afd838d253b9b7cbe04c0c035aa124fd432192f393047d1a40e50"
+  },
+  {
+    "path": "skills/evaluation-performance/references/REFERENCE.md",
+    "sha256": "d76e32af9b28e7c3d376e404fc11301ae47deba2c2c83b16728c3bc456c69485"
+  },
+  {
+    "path": "skills/generation-output-validation/SKILL.md",
+    "sha256": "e5da3b33694b6c07a950c6eef54b57926e8a2e87badd0f1e0332fbee5b606e59"
+  },
+  {
+    "path": "skills/generation-output-validation/assets/contract.json",
+    "sha256": "c744f7d91322e54266459b70265f3e6213900d01616f361843e368014935168d"
+  },
+  {
+    "path": "skills/generation-output-validation/references/REFERENCE.md",
+    "sha256": "a129b2af784ac2efcbde3705259a79be4968fa8404a51e5500ec97ef3abc2141"
+  },
+  {
+    "path": "skills/git-review/SKILL.md",
+    "sha256": "639d778b0671af23ba06307831e504d0b20e6d82322ea46be4d9238139a073e8"
+  },
+  {
+    "path": "skills/git-review/assets/contract.json",
+    "sha256": "c9c2879786c4db6073a7777f55d4d2d5055c8b3849e81ba2e1a020bd6ffa03fb"
+  },
+  {
+    "path": "skills/git-review/references/REFERENCE.md",
+    "sha256": "17bbba1eb41b27b4ca8f8645013037cc6a9701890be4d188ece67887434a334c"
+  },
+  {
+    "path": "skills/identity-authorization/SKILL.md",
+    "sha256": "cfa4644be47a56aa3da893e5eaf36f6b418444eb9ff9176d69ae5a75ca67c50f"
+  },
+  {
+    "path": "skills/identity-authorization/assets/contract.json",
+    "sha256": "668c26f936e7551aa1a278f381db39652822a1332c3bd310ba3c1f1e6185a0be"
+  },
+  {
+    "path": "skills/identity-authorization/references/REFERENCE.md",
+    "sha256": "dfd5dd9a5520ad906bf2780668ddde6449eb94bac83719d07787f815bcfb357c"
+  },
+  {
+    "path": "skills/issue-execution-traceability/SKILL.md",
+    "sha256": "c21b2d55f426966038d32d8dc9cc28b223cebb2f7784b39f582eccb9f958c32d"
+  },
+  {
+    "path": "skills/issue-execution-traceability/assets/contract.json",
+    "sha256": "1454363d3e815e90e13ece2742a4d1384f5e28d40b0a785c10e565336764fa5d"
+  },
+  {
+    "path": "skills/issue-execution-traceability/references/REFERENCE.md",
+    "sha256": "08771197ea17a104da46e6e63eff3312a5fef5caa1dc9c88d6ac636edc7dc318"
+  },
+  {
+    "path": "skills/javascript-engineering/SKILL.md",
+    "sha256": "cb84e83e4f89fdf149a3dcfc0b7512e1e2632976810abf49c9ce23de894484f7"
+  },
+  {
+    "path": "skills/javascript-engineering/assets/contract.json",
+    "sha256": "6bfd7eb5e561216f97a2d5dfc6c17c7726bb33c130f2ee23ee532dabf625db44"
+  },
+  {
+    "path": "skills/javascript-engineering/references/REFERENCE.md",
+    "sha256": "f34d9a6562be9bd948d8fb943ddbf7943c7ab473010d6f1d0ea499c746ec3908"
+  },
+  {
+    "path": "skills/mcp-integration/SKILL.md",
+    "sha256": "296d88d999e779c8d770e01a52577a82643c2c017e70d80ee1738930319e8126"
+  },
+  {
+    "path": "skills/mcp-integration/assets/contract.json",
+    "sha256": "15be34d4a407ce21a3e8b709f720530caa79871b3f9d89ab7a11416e9987d676"
+  },
+  {
+    "path": "skills/mcp-integration/references/REFERENCE.md",
+    "sha256": "d7f87a35240b21ff40aa55549edc607c3b85f75a890009210483bb0f6df475ab"
+  },
+  {
+    "path": "skills/mcp-integration/references/tool-contracts.json",
+    "sha256": "b91cb81c5bb5502c04a184454da8e255a67569f6adcbb0dfdc3a64808b176b96"
+  },
+  {
+    "path": "skills/n8n-orchestration/SKILL.md",
+    "sha256": "dd6924b5c93739115d4a0e1a2a5550ee0f824f2221e92ef874c39b78c0d20257"
+  },
+  {
+    "path": "skills/n8n-orchestration/assets/contract.json",
+    "sha256": "ce239570d02b38a9cfa64c3650f0f0073e62fe3f263230dce20ac4170172fe3f"
+  },
+  {
+    "path": "skills/n8n-orchestration/references/REFERENCE.md",
+    "sha256": "9012ad537dbc5f38dbdaa97a48adf273e5b062d1d904a278b720813ba670c859"
+  },
+  {
+    "path": "skills/n8n-orchestration/references/workflow-contracts.json",
+    "sha256": "35d2c7ea00b1d20a9e6df0b991e557731713e112ba4803ea0c0f09c40ed3be9d"
+  },
+  {
+    "path": "skills/observability-configuration/SKILL.md",
+    "sha256": "30f9b4a5a6e5e28b20410f3b092881aef0b8f4c37d96a6749c70a7a734bd05f1"
+  },
+  {
+    "path": "skills/observability-configuration/assets/contract.json",
+    "sha256": "0c00aff28dd2f0eae75d8c1f1da28406b56571aa5a9b3bd336ba0c1998124bc7"
+  },
+  {
+    "path": "skills/observability-configuration/references/REFERENCE.md",
+    "sha256": "f2606bb745f0aff9041f761299480e7ae4a6491989e06c88d34128be840793ba"
+  },
+  {
+    "path": "skills/persistence-recovery/SKILL.md",
+    "sha256": "31eca9ad0183d2acedc562fbf01c50103cc352494b14e32d72d5dac2f0561a8e"
+  },
+  {
+    "path": "skills/persistence-recovery/assets/contract.json",
+    "sha256": "669ccfc8bce9ad478c0d9dac88d1f4ca3dae15d188157437520ce7e7d572e776"
+  },
+  {
+    "path": "skills/persistence-recovery/references/REFERENCE.md",
+    "sha256": "f563374ef3461a1593807313d8dba831f3040e3ab395c437f9d91c6852faf1a6"
+  },
+  {
+    "path": "skills/python-engineering/SKILL.md",
+    "sha256": "a5a64dc3657e48b327c36d56f4af47773753268e72bd7a37dd9bdaf09000d71d"
+  },
+  {
+    "path": "skills/python-engineering/assets/contract.json",
+    "sha256": "80715f7a736419405be2a7417c04846a698ed07e09f75c9e6ee061219623d55e"
+  },
+  {
+    "path": "skills/python-engineering/references/REFERENCE.md",
+    "sha256": "07c11e23b7bafcbae850ae960dae9a0d500b638e611e67eae706244501f3e78d"
+  },
+  {
+    "path": "skills/qdrant-vector-repository/SKILL.md",
+    "sha256": "a363e54ee1d0f75f80ebe420b99de7c87b0df0ba1a893855d10ff231d53c3259"
+  },
+  {
+    "path": "skills/qdrant-vector-repository/assets/contract.json",
+    "sha256": "ec56ee1230a4aca7088f6458a0adcac92be14569f91cb8b76919ea751d1749b2"
+  },
+  {
+    "path": "skills/qdrant-vector-repository/references/REFERENCE.md",
+    "sha256": "02606fb9403efcdc2bc8e6f388a3552996aaa6946a09bf84ce4528a6e152aecb"
+  },
+  {
+    "path": "skills/rag-retrieval-context/SKILL.md",
+    "sha256": "a3feb5253284e61b8c54f7bb6e563590eaaaffd32413a38a6e0e07032043a2f3"
+  },
+  {
+    "path": "skills/rag-retrieval-context/assets/contract.json",
+    "sha256": "4ec0c503a11dd8da41ea0fbaeb889be2d83bc5664ec6d7cde8b10f0f05d923e8"
+  },
+  {
+    "path": "skills/rag-retrieval-context/references/REFERENCE.md",
+    "sha256": "b03defedb8ea7133e9351025f930ebd3b64179040c1bfb3ad4ba7d9d02e7237b"
+  },
+  {
+    "path": "skills/rest-schema-contracts/SKILL.md",
+    "sha256": "3250168f8e2d232809edf0b448841263120bb990be3d6bec5d51f06b092ca2ec"
+  },
+  {
+    "path": "skills/rest-schema-contracts/assets/contract.json",
+    "sha256": "6b09c90d1cbb4dbd5ddc596427472903b96d14ccfb7101b84c267dc72807b8c2"
+  },
+  {
+    "path": "skills/rest-schema-contracts/references/REFERENCE.md",
+    "sha256": "308eb5138d5b1355f00680dd2dbc0083908753c3023dc993c2762318c26b31c0"
+  },
+  {
+    "path": "skills/security-data-handling/SKILL.md",
+    "sha256": "5c1aad7c417f2fb9f593c5e6af599cf618acc779d3422aed7c905e48e3a740d0"
+  },
+  {
+    "path": "skills/security-data-handling/assets/contract.json",
+    "sha256": "3b0e8bd434a21468b4ad332e42d6c3b03dad10b42f9db8886d743e9659cb0d89"
+  },
+  {
+    "path": "skills/security-data-handling/references/REFERENCE.md",
+    "sha256": "0ed4e3e7b5b303474fb6c0ec9a17846f437957950f11a279ca9a5f4088023a26"
+  },
+  {
+    "path": "skills/testing-evidence/SKILL.md",
+    "sha256": "c386e641e8ef5c8b9674a9dd13a8342af708ba8d8091b97a76ef547fe3dc6563"
+  },
+  {
+    "path": "skills/testing-evidence/assets/contract.json",
+    "sha256": "b8df328233627ac2b89be931a058583381e94daa7b6cd34bc887f4d93ba1ca60"
+  },
+  {
+    "path": "skills/testing-evidence/references/REFERENCE.md",
+    "sha256": "21012fcd51be7c9720bf537d78ef1057db1381a8162c7d7bcdbbf3f945a2c0f5"
+  }
+]

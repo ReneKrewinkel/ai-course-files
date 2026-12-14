@@ -1,0 +1,70 @@
+[
+  {
+    "id": "CMP-001",
+    "name": "REST API"
+  },
+  {
+    "id": "CMP-002",
+    "name": "Authentication Service"
+  },
+  {
+    "id": "CMP-003",
+    "name": "Authorization Service"
+  },
+  {
+    "id": "CMP-004",
+    "name": "Document Manager"
+  },
+  {
+    "id": "CMP-005",
+    "name": "Document Storage"
+  },
+  {
+    "id": "CMP-006",
+    "name": "Metadata Repository"
+  },
+  {
+    "id": "CMP-007",
+    "name": "Indexing Service"
+  },
+  {
+    "id": "CMP-008",
+    "name": "Chunker"
+  },
+  {
+    "id": "CMP-009",
+    "name": "Embedding Adapter"
+  },
+  {
+    "id": "CMP-010",
+    "name": "Vector Repository"
+  },
+  {
+    "id": "CMP-011",
+    "name": "Retrieval Service"
+  },
+  {
+    "id": "CMP-012",
+    "name": "Context Builder"
+  },
+  {
+    "id": "CMP-013",
+    "name": "Generation Adapter"
+  },
+  {
+    "id": "CMP-014",
+    "name": "Response Validator"
+  },
+  {
+    "id": "CMP-015",
+    "name": "RAG Orchestrator"
+  },
+  {
+    "id": "CMP-016",
+    "name": "Logging Service"
+  },
+  {
+    "id": "CMP-017",
+    "name": "Source Resolver"
+  }
+]

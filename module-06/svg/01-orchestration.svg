@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="685pt" height="448pt"
+ viewBox="0.00 0.00 685.46 447.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 423.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-423.48 660.98,-423.48 660.98,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="126" y="-379" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">06 / Eén orkestratielaag</text>
+<!-- human -->
+<g id="node1" class="node">
+<title>human</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M435.5,-369C435.5,-369 325.5,-369 325.5,-369 319.5,-369 313.5,-363 313.5,-357 313.5,-357 313.5,-337 313.5,-337 313.5,-331 319.5,-325 325.5,-325 325.5,-325 435.5,-325 435.5,-325 441.5,-325 447.5,-331 447.5,-337 447.5,-337 447.5,-357 447.5,-357 447.5,-363 441.5,-369 435.5,-369"/>
+<text text-anchor="middle" x="380.5" y="-350.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Ontwikkelaar</text>
+<text text-anchor="middle" x="380.5" y="-337.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Ontwerp + beleid</text>
+</g>
+<!-- n8n -->
+<g id="node2" class="node">
+<title>n8n</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M410.5,-288C410.5,-288 350.5,-288 350.5,-288 344.5,-288 338.5,-282 338.5,-276 338.5,-276 338.5,-256 338.5,-256 338.5,-250 344.5,-244 350.5,-244 350.5,-244 410.5,-244 410.5,-244 416.5,-244 422.5,-250 422.5,-256 422.5,-256 422.5,-276 422.5,-276 422.5,-282 416.5,-288 410.5,-288"/>
+<text text-anchor="middle" x="380.5" y="-269.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">n8n</text>
+<text text-anchor="middle" x="380.5" y="-256.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Workflow</text>
+</g>
+<!-- human&#45;&gt;n8n -->
+<g id="edge1" class="edge">
+<title>human&#45;&gt;n8n</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M380.5,-324.83C380.5,-315.62 380.5,-304.7 380.5,-294.85"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="382.78,-294.73 380.5,-288.23 378.23,-294.73 382.78,-294.73"/>
+</g>
+<!-- svc -->
+<g id="node3" class="node">
+<title>svc</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M376,-207C376,-207 259,-207 259,-207 253,-207 247,-201 247,-195 247,-195 247,-175 247,-175 247,-169 253,-163 259,-163 259,-163 376,-163 376,-163 382,-163 388,-169 388,-175 388,-175 388,-195 388,-195 388,-201 382,-207 376,-207"/>
+<text text-anchor="middle" x="317.5" y="-188.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">JavaScript / Python</text>
+<text text-anchor="middle" x="317.5" y="-175.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Services</text>
+</g>
+<!-- n8n&#45;&gt;svc -->
+<g id="edge2" class="edge">
+<title>n8n&#45;&gt;svc</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M363.62,-243.83C355.92,-234.18 346.73,-222.65 338.58,-212.43"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="340.26,-210.89 334.43,-207.23 336.7,-213.73 340.26,-210.89"/>
+</g>
+<!-- git -->
+<g id="node6" class="node">
+<title>git</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M467,-207C467,-207 422,-207 422,-207 416,-207 410,-201 410,-195 410,-195 410,-175 410,-175 410,-169 416,-163 422,-163 422,-163 467,-163 467,-163 473,-163 479,-169 479,-175 479,-175 479,-195 479,-195 479,-201 473,-207 467,-207"/>
+<text text-anchor="middle" x="444.5" y="-188.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">GitHub</text>
+<text text-anchor="middle" x="444.5" y="-175.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Issues</text>
+</g>
+<!-- n8n&#45;&gt;git -->
+<g id="edge5" class="edge">
+<title>n8n&#45;&gt;git</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M397.65,-243.83C405.47,-234.18 414.81,-222.65 423.09,-212.43"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="424.98,-213.71 427.3,-207.23 421.44,-210.85 424.98,-213.71"/>
+</g>
+<!-- rag -->
+<g id="node4" class="node">
+<title>rag</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M254,-107C254,-107 171,-107 171,-107 165,-107 159,-101 159,-95 159,-95 159,-75 159,-75 159,-69 165,-63 171,-63 171,-63 254,-63 254,-63 260,-63 266,-69 266,-75 266,-75 266,-95 266,-95 266,-101 260,-107 254,-107"/>
+<text text-anchor="middle" x="212.5" y="-88.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">RAG / Qdrant</text>
+<text text-anchor="middle" x="212.5" y="-75.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Kennis</text>
+</g>
+<!-- svc&#45;&gt;rag -->
+<g id="edge3" class="edge">
+<title>svc&#45;&gt;rag</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M294.97,-162.98C279.03,-148.09 257.53,-128.03 240.49,-112.12"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="241.65,-110.1 235.35,-107.33 238.55,-113.43 241.65,-110.1"/>
+</g>
+<!-- mcp -->
+<g id="node5" class="node">
+<title>mcp</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M334.5,-107C334.5,-107 300.5,-107 300.5,-107 294.5,-107 288.5,-101 288.5,-95 288.5,-95 288.5,-75 288.5,-75 288.5,-69 294.5,-63 300.5,-63 300.5,-63 334.5,-63 334.5,-63 340.5,-63 346.5,-69 346.5,-75 346.5,-75 346.5,-95 346.5,-95 346.5,-101 340.5,-107 334.5,-107"/>
+<text text-anchor="middle" x="317.5" y="-88.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">MCP</text>
+<text text-anchor="middle" x="317.5" y="-75.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Tools</text>
+</g>
+<!-- svc&#45;&gt;mcp -->
+<g id="edge4" class="edge">
+<title>svc&#45;&gt;mcp</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M317.5,-162.74C317.5,-148.48 317.5,-129.56 317.5,-114.07"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="319.78,-113.72 317.5,-107.22 315.23,-113.72 319.78,-113.72"/>
+</g>
+<!-- review -->
+<g id="node7" class="node">
+<title>review</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M490.81,-113.3C490.81,-113.3 380.19,-87.7 380.19,-87.7 374.35,-86.35 374.35,-83.65 380.19,-82.3 380.19,-82.3 490.81,-56.7 490.81,-56.7 496.65,-55.35 508.35,-55.35 514.19,-56.7 514.19,-56.7 624.81,-82.3 624.81,-82.3 630.65,-83.65 630.65,-86.35 624.81,-87.7 624.81,-87.7 514.19,-113.3 514.19,-113.3 508.35,-114.65 496.65,-114.65 490.81,-113.3"/>
+<text text-anchor="middle" x="502.5" y="-81.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Menselijke review</text>
+</g>
+<!-- svc&#45;&gt;review -->
+<g id="edge6" class="edge">
+<title>svc&#45;&gt;review</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M357.19,-162.98C386.45,-147.47 426.32,-126.36 456.89,-110.16"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="458.2,-112.04 462.88,-106.99 456.07,-108.02 458.2,-112.04"/>
+<text text-anchor="middle" x="433" y="-137" font-family="DejaVu Sans" font-size="10.00">Resultaat</text>
+</g>
+<!-- note -->
+<g id="node8" class="node">
+<title>note</title>
+<path fill="lightgrey" stroke="transparent" stroke-width="1.1" d="M413,-36C413,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 413,0 413,0 419,0 425,-6 425,-12 425,-12 425,-24 425,-24 425,-30 419,-36 413,-36"/>
+<text text-anchor="middle" x="212.5" y="-15.5" font-family="DejaVu Sans" font-size="10.00" fill="#59616a">n8n coördineert. Services blijven verantwoordelijk voor hun eigen business rules.</text>
+</g>
+</g>
+</svg>

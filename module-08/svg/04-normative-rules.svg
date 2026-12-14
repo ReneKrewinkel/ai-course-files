@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="395" viewBox="0 0 1040 395" role="img" aria-labelledby="t d"><title id="t">Normatieve instructies</title><desc id="d">Maak de gewenste uitkomst expliciet, inclusief uitzonderingen en toetsing.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="395" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 04</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">Normatieve instructies</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Maak de gewenste uitkomst expliciet, inclusief uitzonderingen en toetsing.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="150" width="474" height="86" rx="7" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="51" y="174" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#345e91" text-anchor="start">MUST</text>
+<text x="51" y="199" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Verplicht</text>
+<text x="51" y="227" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Valideer Unicode-codepoints.</text>
+<rect x="530" y="150" width="474" height="86" rx="7" fill="#faeded" stroke="#985052" stroke-width="1.5"/>
+<text x="545" y="174" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#985052" text-anchor="start">MUST NOT</text>
+<text x="545" y="199" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Verboden</text>
+<text x="545" y="227" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Voer geen I/O uit in de chunker.</text>
+<rect x="36" y="253" width="474" height="86" rx="7" fill="#e9f4ed" stroke="#386c53" stroke-width="1.5"/>
+<text x="51" y="277" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#386c53" text-anchor="start">SHOULD</text>
+<text x="51" y="302" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Aanbevolen</text>
+<text x="51" y="330" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Gebruik heldere functienamen.</text>
+<rect x="530" y="253" width="474" height="86" rx="7" fill="#f7f9fc" stroke="#526477" stroke-width="1.5"/>
+<text x="545" y="277" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#526477" text-anchor="start">MAY</text>
+<text x="545" y="302" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Optioneel</text>
+<text x="545" y="330" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Stel een alternatief voor.</text>
+<line x1="36" y1="350" x2="1004" y2="350" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="375" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">SHOULD mag alleen gemotiveerd afwijken; MAY verleent geen runtime-rechten.</text>
+</svg>

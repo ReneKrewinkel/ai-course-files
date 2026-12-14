@@ -1,0 +1,2 @@
+PLAN STRUCTURE OK: 42 requirements, 50 issues, 64 functions
+Coverage is planned; no product test or human approval is implied.

@@ -1,0 +1,80 @@
+{
+  "name": "WF-07 — Documentatieconcept",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "272ffc02-cd13-5a97-bfaf-66c8e725f011",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"issueId\": \"ISS-002\"\n    }\n  }\n];"
+      },
+      "id": "d55df3d2-23a6-5893-aef0-73c6685d0e96",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Maak Markdown",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/docs",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "68235ed4-a39c-5e8f-8bce-ba8553253ecb",
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "Maak Markdown",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

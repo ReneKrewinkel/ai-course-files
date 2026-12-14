@@ -1,0 +1,10 @@
+digraph G { graph [rankdir=LR, bgcolor="white", pad=.22, nodesep=.48, ranksep=.9, fontname="Arial", fontsize=18, labeljust=l, labelloc=t]; node [shape=record, fontname="Arial", fontsize=12, color="#7b929c", style="filled", fillcolor="#f2f5f6", margin=".12,.08"]; edge [fontname="Arial", fontsize=10, color="#315b75", arrowsize=.7];label="ERD — tijdelijke requestcontext (geen persistente chathistorie)";
+ p [label="{Principal|subject\lverified role\l}"];
+ q [label="{Question|requestId\lquestion\l}"];
+ a [label="{Answer|requestId\lstatus, answer\l}"];
+ s [label="{SourceReference|requestId + S-ID\ldocumentId + version\lgenerationId + ordinal\l}"];
+ p -> q [label="1 → 0..* requests"];
+ q -> a [label="1 → 0..1 answer"];
+ q -> s [label="1 → 0..* mapped references"];
+ a -> s [label="0..1 → 0..* used references",style=dashed];
+ }

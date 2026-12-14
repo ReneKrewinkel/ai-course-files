@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="393pt" height="523pt"
+ viewBox="0.00 0.00 392.96 522.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 498.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-498.48 368.48,-498.48 368.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="157.5" y="-454" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">WF&#45;L03 / MCP via stdio&#45;bridge</text>
+<!-- n -->
+<g id="node1" class="node">
+<title>n</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M215.5,-444C215.5,-444 128.5,-444 128.5,-444 122.5,-444 116.5,-438 116.5,-432 116.5,-432 116.5,-412 116.5,-412 116.5,-406 122.5,-400 128.5,-400 128.5,-400 215.5,-400 215.5,-400 221.5,-400 227.5,-406 227.5,-412 227.5,-412 227.5,-432 227.5,-432 227.5,-438 221.5,-444 215.5,-444"/>
+<text text-anchor="middle" x="172" y="-425.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">n8n</text>
+<text text-anchor="middle" x="172" y="-412.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">HTTP Request</text>
+</g>
+<!-- h -->
+<g id="node2" class="node">
+<title>h</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M215,-353C215,-353 129,-353 129,-353 123,-353 117,-347 117,-341 117,-341 117,-321 117,-321 117,-315 123,-309 129,-309 129,-309 215,-309 215,-309 221,-309 227,-315 227,-321 227,-321 227,-341 227,-341 227,-347 221,-353 215,-353"/>
+<text text-anchor="middle" x="172" y="-334.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">HTTP adapter</text>
+<text text-anchor="middle" x="172" y="-321.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">POST /mcp</text>
+</g>
+<!-- n&#45;&gt;h -->
+<g id="edge1" class="edge">
+<title>n&#45;&gt;h</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M172,-399.91C172,-387.91 172,-372.75 172,-359.79"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="174.28,-359.75 172,-353.25 169.73,-359.75 174.28,-359.75"/>
+<text text-anchor="middle" x="185" y="-374" font-family="DejaVu Sans" font-size="10.00">HTTP</text>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M220,-262C220,-262 124,-262 124,-262 118,-262 112,-256 112,-250 112,-250 112,-230 112,-230 112,-224 118,-218 124,-218 124,-218 220,-218 220,-218 226,-218 232,-224 232,-230 232,-230 232,-250 232,-250 232,-256 226,-262 220,-262"/>
+<text text-anchor="middle" x="172" y="-243.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">MCP Client SDK</text>
+<text text-anchor="middle" x="172" y="-230.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Stdio transport</text>
+</g>
+<!-- h&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>h&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M172,-308.91C172,-296.91 172,-281.75 172,-268.79"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="174.28,-268.75 172,-262.25 169.73,-268.75 174.28,-268.75"/>
+<text text-anchor="middle" x="205" y="-283" font-family="DejaVu Sans" font-size="10.00">Child process</text>
+</g>
+<!-- m -->
+<g id="node4" class="node">
+<title>m</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M242.5,-171C242.5,-171 101.5,-171 101.5,-171 95.5,-171 89.5,-165 89.5,-159 89.5,-159 89.5,-139 89.5,-139 89.5,-133 95.5,-127 101.5,-127 101.5,-127 242.5,-127 242.5,-127 248.5,-127 254.5,-133 254.5,-139 254.5,-139 254.5,-159 254.5,-159 254.5,-165 248.5,-171 242.5,-171"/>
+<text text-anchor="middle" x="172" y="-152.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Module&#45;05 MCP Server</text>
+<text text-anchor="middle" x="172" y="-139.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">6 read&#45;only tools</text>
+</g>
+<!-- c&#45;&gt;m -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;m</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M172,-217.91C172,-205.91 172,-190.75 172,-177.79"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="174.28,-177.75 172,-171.25 169.73,-177.75 174.28,-177.75"/>
+<text text-anchor="middle" x="218.5" y="-192" font-family="DejaVu Sans" font-size="10.00">JSON&#45;RPC via stdio</text>
+</g>
+<!-- d -->
+<g id="node5" class="node">
+<title>d</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M242,-90C242,-90 102,-90 102,-90 96,-90 90,-84 90,-78 90,-78 90,-66 90,-66 90,-60 96,-54 102,-54 102,-54 242,-54 242,-54 248,-54 254,-60 254,-66 254,-66 254,-78 254,-78 254,-84 248,-90 242,-90"/>
+<text text-anchor="middle" x="172" y="-68.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Vaste publieke fixtures</text>
+</g>
+<!-- m&#45;&gt;d -->
+<g id="edge4" class="edge">
+<title>m&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M172,-126.71C172,-117.37 172,-106.37 172,-96.76"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="174.28,-96.56 172,-90.06 169.73,-96.56 174.28,-96.56"/>
+</g>
+<!-- note -->
+<g id="node6" class="node">
+<title>note</title>
+<path fill="lightgrey" stroke="transparent" stroke-width="1.1" d="M332,-36C332,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 332,0 332,0 338,0 344,-6 344,-12 344,-12 344,-24 344,-24 344,-30 338,-36 332,-36"/>
+<text text-anchor="middle" x="172" y="-15.5" font-family="DejaVu Sans" font-size="10.00" fill="#59616a">De HTTP adapter is geen native MCP Streamable HTTP endpoint.</text>
+</g>
+</g>
+</svg>

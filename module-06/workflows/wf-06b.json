@@ -1,0 +1,82 @@
+{
+  "name": "WF-06B — Menselijke beslissing",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "781656e5-5036-5c25-b3e1-714b94f93058",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Reviewer input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"proposalId\": \"REPLACE\",\n      \"digest\": \"REPLACE\",\n      \"decision\": \"reject\"\n    }\n  }\n];"
+      },
+      "id": "d4236a32-c712-59ee-8112-3d0e3a9205a8",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Besluit vastleggen",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/approval",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "id": "1f96d14a-6628-533a-b6b4-b69da6c3a6fd",
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Reviewer input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reviewer input": {
+      "main": [
+        [
+          {
+            "node": "Besluit vastleggen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

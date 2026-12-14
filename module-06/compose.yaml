@@ -1,0 +1,72 @@
+name: ai-course-m06
+services:
+  n8n:
+    image: ${N8N_IMAGE:-docker.n8n.io/n8nio/n8n:2.49.9}
+    ports: ["127.0.0.1:5678:5678"]
+    environment:
+      TZ: Europe/Amsterdam
+      GENERIC_TIMEZONE: Europe/Amsterdam
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_ENCRYPTION_KEY: ${N8N_ENCRYPTION_KEY:?Set a local encryption key in .env}
+      EXECUTIONS_DATA_PRUNE: "true"
+      EXECUTIONS_DATA_MAX_AGE: "24"
+    volumes:
+      - n8n_data:/home/node/.n8n
+    depends_on: [javascript-lab, python-lab]
+  javascript-lab:
+    image: node:22-bookworm-slim
+    working_dir: /course/examples/javascript
+    command: ["node", "server.mjs"]
+    environment:
+      HOST: 0.0.0.0
+      PORT: "8080"
+      LAB_REVIEW_TOKEN: ${LAB_REVIEW_TOKEN:?Set a local review token in .env}
+    volumes: ["./:/course:ro"]
+    ports: ["127.0.0.1:8081:8080"]
+  python-lab:
+    image: python:3.12-slim
+    working_dir: /course/examples/python
+    command: ["python", "-B", "server.py"]
+    environment:
+      HOST: 0.0.0.0
+      PORT: "8080"
+      LAB_REVIEW_TOKEN: ${LAB_REVIEW_TOKEN:?Set a local review token in .env}
+    volumes: ["./:/course:ro"]
+    ports: ["127.0.0.1:8082:8080"]
+  qdrant:
+    image: ${QDRANT_IMAGE:-qdrant/qdrant:v1.20.2}
+    profiles: ["live-js", "live-py"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+    # Geen gepubliceerde hostpoort: alleen labnetwerk.
+  live-javascript:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.live-js
+    profiles: ["live-js"]
+    environment:
+      HOST: 0.0.0.0
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-text-embedding-3-small}
+      EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-1536}
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: n8n_m06_js
+    depends_on: [qdrant]
+  live-python:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.live-py
+    profiles: ["live-py"]
+    environment:
+      HOST: 0.0.0.0
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-text-embedding-3-small}
+      EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-1536}
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: n8n_m06_py
+    depends_on: [qdrant]
+volumes:
+  n8n_data:
+  qdrant_data:

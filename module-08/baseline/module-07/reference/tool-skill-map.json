@@ -1,0 +1,62 @@
+[
+  {
+    "tool": "search_knowledge",
+    "skills": [
+      "S18",
+      "S03",
+      "S04",
+      "S14"
+    ],
+    "status": "PROPOSED"
+  },
+  {
+    "tool": "get_document",
+    "skills": [
+      "S18",
+      "S03",
+      "S04",
+      "S09"
+    ],
+    "status": "PROPOSED"
+  },
+  {
+    "tool": "get_document_sources",
+    "skills": [
+      "S18",
+      "S03",
+      "S04",
+      "S14"
+    ],
+    "status": "PROPOSED"
+  },
+  {
+    "tool": "get_index_status",
+    "skills": [
+      "S18",
+      "S03",
+      "S04",
+      "S09"
+    ],
+    "status": "PROPOSED"
+  },
+  {
+    "tool": "validate_response",
+    "skills": [
+      "S18",
+      "S03",
+      "S04",
+      "S15"
+    ],
+    "status": "PROPOSED"
+  },
+  {
+    "tool": "get_collection_info",
+    "skills": [
+      "S18",
+      "S03",
+      "S04",
+      "S13"
+    ],
+    "status": "PROPOSED"
+  }
+]

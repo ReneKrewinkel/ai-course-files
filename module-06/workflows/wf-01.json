@@ -1,0 +1,204 @@
+{
+  "name": "WF-01 — Branching en Merge",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "d9e7a7ec-a92d-50f7-9de8-a6fd488e1bb2",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"question\": \"vakantiedagen\",\n      \"limit\": 2\n    }\n  },\n  {\n    \"json\": {\n      \"question\": \"   \",\n      \"limit\": 3\n    }\n  }\n];"
+      },
+      "id": "6939e32a-0cd0-5a86-816d-4a2b227ed9c9",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Normaliseer items",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(item => {\n    const q = item.json.question;\n    const limit = item.json.limit === undefined ? 3 : item.json.limit;\n    const valid = typeof q === 'string' && q.trim().length > 0 && [...q].length <= 1000 && Number.isInteger(limit) && limit >= 1 && limit <= 6;\n    return {json:{question:valid?q.trim():null,limit:valid?limit:null,valid}};\n});"
+      },
+      "id": "34bab9bb-3d69-5c71-8026-27dbe9399799",
+      "position": [
+        520,
+        300
+      ]
+    },
+    {
+      "name": "Geldige vraag?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "f2236d24-c157-5cad-af88-4db044d32dcc",
+              "leftValue": "={{ $json.valid }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "position": [
+        780,
+        300
+      ],
+      "id": "493039b7-a3c9-585b-9db8-6c9f30bbd589"
+    },
+    {
+      "name": "Accepted",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(item=>({json:{...item.json,route:\"ACCEPTED\"}}));"
+      },
+      "position": [
+        1040,
+        150
+      ],
+      "id": "4134a47d-145b-5faf-84c2-1261bd1d20b3"
+    },
+    {
+      "name": "Rejected",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(item=>({json:{...item.json,route:\"REJECTED\"}}));"
+      },
+      "position": [
+        1040,
+        450
+      ],
+      "id": "542d7f3d-30b4-5e1f-b964-0a71f7583f02"
+    },
+    {
+      "name": "Merge branches",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1300,
+        300
+      ],
+      "parameters": {
+        "mode": "append",
+        "numberInputs": 2
+      },
+      "id": "9a0eeff8-08f6-5d90-a644-d3ea59ae1d58"
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "Normaliseer items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normaliseer items": {
+      "main": [
+        [
+          {
+            "node": "Geldige vraag?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Geldige vraag?": {
+      "main": [
+        [
+          {
+            "node": "Accepted",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Rejected",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Accepted": {
+      "main": [
+        [
+          {
+            "node": "Merge branches",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rejected": {
+      "main": [
+        [
+          {
+            "node": "Merge branches",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

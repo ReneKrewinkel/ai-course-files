@@ -1,0 +1,232 @@
+[
+  {
+    "workflowId": "WF-00",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-01",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-01B",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-02",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S09",
+      "S12",
+      "S13"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-03",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S14",
+      "S15"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-04",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S18"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-05",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S02",
+      "S20"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-06A",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-06B",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-07",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S21"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-08",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S02",
+      "S20"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-09",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-10",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-11",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-12",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-12B",
+    "skills": [
+      "S19",
+      "S04",
+      "S03"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-13",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S02",
+      "S20"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-L01",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S09",
+      "S12",
+      "S13"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-L02",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S14",
+      "S15"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-L03",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S18"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  },
+  {
+    "workflowId": "WF-L04",
+    "skills": [
+      "S19",
+      "S04",
+      "S03",
+      "S18"
+    ],
+    "sourceStatus": "PROPOSED_STATIC_VALIDATED",
+    "status": "PROPOSED"
+  }
+]

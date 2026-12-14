@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="348pt" height="469pt"
+ viewBox="0.00 0.00 347.96 468.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 444.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-444.48 323.48,-444.48 323.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="149.5" y="-400" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">WF&#45;01 / Branching en Merge</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M226,-390C226,-390 73,-390 73,-390 67,-390 61,-384 61,-378 61,-378 61,-366 61,-366 61,-360 67,-354 73,-354 73,-354 226,-354 226,-354 232,-354 238,-360 238,-366 238,-366 238,-378 238,-378 238,-384 232,-390 226,-390"/>
+<text text-anchor="middle" x="149.5" y="-368.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">2 genormaliseerde items</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M137.89,-313.95C137.89,-313.95 43.11,-289.05 43.11,-289.05 37.3,-287.52 37.3,-284.48 43.11,-282.95 43.11,-282.95 137.89,-258.05 137.89,-258.05 143.7,-256.52 155.3,-256.52 161.11,-258.05 161.11,-258.05 255.89,-282.95 255.89,-282.95 261.7,-284.48 261.7,-287.52 255.89,-289.05 255.89,-289.05 161.11,-313.95 161.11,-313.95 155.3,-315.48 143.7,-315.48 137.89,-313.95"/>
+<text text-anchor="middle" x="149.5" y="-282.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Geldige vraag?</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M149.5,-353.6C149.5,-345 149.5,-334.29 149.5,-323.98"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="151.78,-323.79 149.5,-317.29 147.23,-323.79 151.78,-323.79"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M127.5,-208C127.5,-208 59.5,-208 59.5,-208 53.5,-208 47.5,-202 47.5,-196 47.5,-196 47.5,-176 47.5,-176 47.5,-170 53.5,-164 59.5,-164 59.5,-164 127.5,-164 127.5,-164 133.5,-164 139.5,-170 139.5,-176 139.5,-176 139.5,-196 139.5,-196 139.5,-202 133.5,-208 127.5,-208"/>
+<text text-anchor="middle" x="93.5" y="-189.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Accepted</text>
+<text text-anchor="middle" x="93.5" y="-176.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">ACCEPTED</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M134.49,-258.74C126.56,-244.85 116.83,-227.82 108.84,-213.85"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="110.74,-212.58 105.53,-208.06 106.78,-214.83 110.74,-212.58"/>
+<text text-anchor="middle" x="132" y="-229" font-family="DejaVu Sans" font-size="10.00">True</text>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M237.5,-208C237.5,-208 173.5,-208 173.5,-208 167.5,-208 161.5,-202 161.5,-196 161.5,-196 161.5,-176 161.5,-176 161.5,-170 167.5,-164 173.5,-164 173.5,-164 237.5,-164 237.5,-164 243.5,-164 249.5,-170 249.5,-176 249.5,-176 249.5,-196 249.5,-196 249.5,-202 243.5,-208 237.5,-208"/>
+<text text-anchor="middle" x="205.5" y="-189.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Rejected</text>
+<text text-anchor="middle" x="205.5" y="-176.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">REJECTED</text>
+</g>
+<!-- b&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>b&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M164.51,-258.74C172.44,-244.85 182.17,-227.82 190.16,-213.85"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="192.22,-214.83 193.47,-208.06 188.26,-212.58 192.22,-214.83"/>
+<text text-anchor="middle" x="195" y="-229" font-family="DejaVu Sans" font-size="10.00">False</text>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M173.5,-117C173.5,-117 123.5,-117 123.5,-117 117.5,-117 111.5,-111 111.5,-105 111.5,-105 111.5,-85 111.5,-85 111.5,-79 117.5,-73 123.5,-73 123.5,-73 173.5,-73 173.5,-73 179.5,-73 185.5,-79 185.5,-85 185.5,-85 185.5,-105 185.5,-105 185.5,-111 179.5,-117 173.5,-117"/>
+<text text-anchor="middle" x="148.5" y="-98.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Merge</text>
+<text text-anchor="middle" x="148.5" y="-85.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Append</text>
+</g>
+<!-- c&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>c&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M106.53,-163.91C114.08,-151.69 123.66,-136.19 131.76,-123.08"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="133.89,-123.97 135.37,-117.25 130.02,-121.58 133.89,-123.97"/>
+<text text-anchor="middle" x="141.5" y="-138" font-family="DejaVu Sans" font-size="10.00">Input 1</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge5" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M191.99,-163.91C184.1,-151.58 174.06,-135.91 165.62,-122.73"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="167.53,-121.5 162.11,-117.25 163.7,-123.95 167.53,-121.5"/>
+<text text-anchor="middle" x="196.5" y="-138" font-family="DejaVu Sans" font-size="10.00">Input 2</text>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M204.5,-36C204.5,-36 92.5,-36 92.5,-36 86.5,-36 80.5,-30 80.5,-24 80.5,-24 80.5,-12 80.5,-12 80.5,-6 86.5,0 92.5,0 92.5,0 204.5,0 204.5,0 210.5,0 216.5,-6 216.5,-12 216.5,-12 216.5,-24 216.5,-24 216.5,-30 210.5,-36 204.5,-36"/>
+<text text-anchor="middle" x="148.5" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">2 items met route</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="edge6" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M148.5,-72.71C148.5,-63.37 148.5,-52.37 148.5,-42.76"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="150.78,-42.56 148.5,-36.06 146.23,-42.56 150.78,-42.56"/>
+</g>
+</g>
+</svg>

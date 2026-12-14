@@ -1,0 +1,67 @@
+test_complete_sequence (__main__.TestHTTP.test_complete_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.786s
+
+OK
+=== javascript ===
+01 /health: HTTP 200 PASS
+02 /normalize: HTTP 200 PASS
+03 /normalize: HTTP 400 PASS
+04 /normalize: HTTP 400 PASS
+05 /normalize: HTTP 415 PASS
+06 /rag: HTTP 200 PASS
+07 /rag: HTTP 200 PASS
+08 /index: HTTP 200 PASS
+09 /index: HTTP 200 PASS
+10 /index: HTTP 409 PASS
+11 /index: HTTP 409 PASS
+12 /rag: HTTP 200 PASS
+13 /mcp-preview: HTTP 200 PASS
+14 /mcp-preview: HTTP 400 PASS
+15 /issue: HTTP 200 PASS
+16 /issue: HTTP 404 PASS
+17 /propose: HTTP 200 PASS
+18 /orchestrate: HTTP 200 PASS
+19 /approval: HTTP 403 PASS
+20 /approval: HTTP 409 PASS
+21 /approval: HTTP 200 PASS
+22 /approval: HTTP 200 PASS
+23 /approval: HTTP 409 PASS
+24 /orchestrate: HTTP 200 PASS
+25 /orchestrate: HTTP 409 PASS
+26 /docs: HTTP 200 PASS
+27 /fail: HTTP 503 PASS
+28 /fail: HTTP 429 PASS
+29 /arbitrary-command: HTTP 404 PASS
+=== python ===
+01 /health: HTTP 200 PASS
+02 /normalize: HTTP 200 PASS
+03 /normalize: HTTP 400 PASS
+04 /normalize: HTTP 400 PASS
+05 /normalize: HTTP 415 PASS
+06 /rag: HTTP 200 PASS
+07 /rag: HTTP 200 PASS
+08 /index: HTTP 200 PASS
+09 /index: HTTP 200 PASS
+10 /index: HTTP 409 PASS
+11 /index: HTTP 409 PASS
+12 /rag: HTTP 200 PASS
+13 /mcp-preview: HTTP 200 PASS
+14 /mcp-preview: HTTP 400 PASS
+15 /issue: HTTP 200 PASS
+16 /issue: HTTP 404 PASS
+17 /propose: HTTP 200 PASS
+18 /orchestrate: HTTP 200 PASS
+19 /approval: HTTP 403 PASS
+20 /approval: HTTP 409 PASS
+21 /approval: HTTP 200 PASS
+22 /approval: HTTP 200 PASS
+23 /approval: HTTP 409 PASS
+24 /orchestrate: HTTP 200 PASS
+25 /orchestrate: HTTP 409 PASS
+26 /docs: HTTP 200 PASS
+27 /fail: HTTP 503 PASS
+28 /fail: HTTP 429 PASS
+29 /arbitrary-command: HTTP 404 PASS
+HTTP scenario checks: 29 per language; full output parity (excluding expiresAt): PASS

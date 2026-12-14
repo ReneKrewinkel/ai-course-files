@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="376pt" height="519pt"
+ viewBox="0.00 0.00 375.96 518.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 494.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-494.48 351.48,-494.48 351.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="137.5" y="-450" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">WF&#45;02 / Indexering fixture</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M260,-440C260,-440 130,-440 130,-440 124,-440 118,-434 118,-428 118,-428 118,-408 118,-408 118,-402 124,-396 130,-396 130,-396 260,-396 260,-396 266,-396 272,-402 272,-408 272,-408 272,-428 272,-428 272,-434 266,-440 260,-440"/>
+<text text-anchor="middle" x="195" y="-421.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">documentId, revision</text>
+<text text-anchor="middle" x="195" y="-408.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">text, requestId</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M183.32,-356.24C183.32,-356.24 75.68,-330.76 75.68,-330.76 69.84,-329.38 69.84,-326.62 75.68,-325.24 75.68,-325.24 183.32,-299.76 183.32,-299.76 189.16,-298.38 200.84,-298.38 206.68,-299.76 206.68,-299.76 314.32,-325.24 314.32,-325.24 320.16,-326.62 320.16,-329.38 314.32,-330.76 314.32,-330.76 206.68,-356.24 206.68,-356.24 200.84,-357.62 189.16,-357.62 183.32,-356.24"/>
+<text text-anchor="middle" x="195" y="-324.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Valideer contract</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M195,-395.7C195,-386.68 195,-375.92 195,-365.7"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="197.28,-365.58 195,-359.08 192.73,-365.58 197.28,-365.58"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M183.62,-256.21C183.62,-256.21 74.38,-219.79 74.38,-219.79 68.69,-217.9 68.69,-214.1 74.38,-212.21 74.38,-212.21 183.62,-175.79 183.62,-175.79 189.31,-173.9 200.69,-173.9 206.38,-175.79 206.38,-175.79 315.62,-212.21 315.62,-212.21 321.31,-214.1 321.31,-217.9 315.62,-219.79 315.62,-219.79 206.38,-256.21 206.38,-256.21 200.69,-258.1 189.31,-258.1 183.62,-256.21"/>
+<text text-anchor="middle" x="195" y="-219.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Controleer replay</text>
+<text text-anchor="middle" x="195" y="-206.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">en versie</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M195,-296.94C195,-287.65 195,-277.16 195,-266.91"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="197.28,-266.72 195,-260.22 192.73,-266.72 197.28,-266.72"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M132,-121C132,-121 12,-121 12,-121 6,-121 0,-115 0,-109 0,-109 0,-97 0,-97 0,-91 6,-85 12,-85 12,-85 132,-85 132,-85 138,-85 144,-91 144,-97 144,-97 144,-109 144,-109 144,-115 138,-121 132,-121"/>
+<text text-anchor="middle" x="72" y="-99.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Chunking 500 / 100</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M160.08,-183.49C139.57,-164.98 114.17,-142.05 95.92,-125.59"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="97.32,-123.79 90.97,-121.12 94.28,-127.17 97.32,-123.79"/>
+<text text-anchor="middle" x="142.5" y="-146" font-family="DejaVu Sans" font-size="10.00">Nieuw</text>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M294,-125C294,-125 178,-125 178,-125 172,-125 166,-119 166,-113 166,-113 166,-93 166,-93 166,-87 172,-81 178,-81 178,-81 294,-81 294,-81 300,-81 306,-87 306,-93 306,-93 306,-113 306,-113 306,-119 300,-125 294,-125"/>
+<text text-anchor="middle" x="236" y="-106.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Historische receipt</text>
+<text text-anchor="middle" x="236" y="-93.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">of conflict</text>
+</g>
+<!-- c&#45;&gt;f -->
+<g id="edge4" class="edge">
+<title>c&#45;&gt;f</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M209.22,-176.49C214.67,-161.74 220.77,-145.23 225.77,-131.69"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="228.01,-132.19 228.13,-125.31 223.74,-130.62 228.01,-132.19"/>
+<text text-anchor="middle" x="260.5" y="-146" font-family="DejaVu Sans" font-size="10.00">Replay / conflict</text>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M131.5,-44C131.5,-44 12.5,-44 12.5,-44 6.5,-44 0.5,-38 0.5,-32 0.5,-32 0.5,-12 0.5,-12 0.5,-6 6.5,0 12.5,0 12.5,0 131.5,0 131.5,0 137.5,0 143.5,-6 143.5,-12 143.5,-12 143.5,-32 143.5,-32 143.5,-38 137.5,-44 131.5,-44"/>
+<text text-anchor="middle" x="72" y="-25.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Vervang actieve</text>
+<text text-anchor="middle" x="72" y="-12.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">versie in geheugen</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge5" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M72,-84.86C72,-74.84 72,-61.97 72,-50.56"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="74.28,-50.55 72,-44.05 69.73,-50.55 74.28,-50.55"/>
+</g>
+</g>
+</svg>

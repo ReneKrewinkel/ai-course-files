@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="425" viewBox="0 0 1040 425" role="img" aria-labelledby="t d"><title id="t">Activeren op basis van taak en scope</title><desc id="d">Een geschikte description helpt discovery; de selectie is nog geen uitvoeringsbesluit.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="425" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 03</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">Activeren op basis van taak en scope</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Een geschikte description helpt discovery; de selectie is nog geen uitvoeringsbesluit.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="150" width="260" height="134" rx="7" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="51" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Issue ISS-022</text>
+<text x="51" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Pure chunking</text>
+<text x="51" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">CMP-008 · FR-006</text>
+<text x="51" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Geen vectorprovider</text>
+<rect x="390" y="150" width="260" height="134" rx="7" fill="#e9f4ed" stroke="#386c53" stroke-width="1.5"/>
+<text x="405" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">S12 match</text>
+<text x="405" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Unicode / overlap</text>
+<text x="405" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Chunkcontract</text>
+<text x="405" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">S04 dependency</text>
+<rect x="744" y="150" width="260" height="134" rx="7" fill="#faeded" stroke="#985052" stroke-width="1.5"/>
+<text x="759" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">S13 niet nodig</text>
+<text x="759" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Vectorrepository</text>
+<text x="759" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Collectie / point-ID</text>
+<text x="759" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Buiten dit issue</text>
+<line x1="296" y1="215" x2="390" y2="215" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<line x1="650" y1="215" x2="744" y2="215" stroke="#526477" stroke-width="2" stroke-dasharray="6 5" />
+<rect x="36" y="306" width="968" height="43" rx="5" fill="#fff2e1" stroke="#9a612b" stroke-width="1.5"/>
+<text x="520" y="334" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#9a612b" text-anchor="middle">Scope, taal, dependencies en goedkeuring controleren vóór uitvoering</text>
+<line x1="36" y1="380" x2="1004" y2="380" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="405" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">Selecteer niet op een naam alleen. S12 mag geen Qdrant-collectie wijzigen.</text>
+</svg>

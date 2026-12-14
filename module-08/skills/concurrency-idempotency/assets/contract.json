@@ -1,0 +1,163 @@
+{
+  "id": "S11",
+  "name": "concurrency-idempotency",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [
+    "S04"
+  ],
+  "activation": "Bij jobs, retries, locks, compare-and-swap, duplicate requests of parallelle workers.",
+  "objective": "Voorkom dubbel werk en races.",
+  "inputs": [
+    "Approved coordination contract",
+    "Idempotency key semantics",
+    "Retry limits and current state"
+  ],
+  "outputs": [
+    "Concurrency-safe proposal",
+    "Replay and stale-update tests",
+    "Conflict evidence"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S11-R01",
+      "level": "MUST",
+      "text": "Distinguish repeated identical request from same-key/different-payload conflict. Store an idempotency decision atomically where required by the approved design."
+    },
+    {
+      "id": "S11-R02",
+      "level": "MUST",
+      "text": "Use an approved lease/CAS or transaction protocol for concurrent claims; never rely only on an in-memory check for distributed safety."
+    },
+    {
+      "id": "S11-R03",
+      "level": "MUST",
+      "text": "Bound retries and verify whether an operation already succeeded after timeout; stale workers must not overwrite newer state."
+    },
+    {
+      "id": "S11-R04",
+      "level": "MUST NOT",
+      "text": "Invent lock or lease details."
+    },
+    {
+      "id": "S11-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S11-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Q-008 or required concurrency policy is unresolved.",
+    "Retry safety, lease owner or current version cannot be verified.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S11-G01",
+      "name": "Replay",
+      "criterion": "Identical replay is safe; conflicting replay is refused.",
+      "evidence": "Show fixtures for same key and differing payloads."
+    },
+    {
+      "id": "S11-G02",
+      "name": "Race",
+      "criterion": "Concurrent claims and stale update cases obey the contract.",
+      "evidence": "Show controlled concurrency tests; simulation is not distributed proof."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-004",
+      "ISS-006",
+      "ISS-014",
+      "ISS-016",
+      "ISS-017",
+      "ISS-018",
+      "ISS-019",
+      "ISS-020",
+      "ISS-021",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-029",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032",
+      "ISS-039",
+      "ISS-041",
+      "ISS-046",
+      "ISS-048"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-008",
+      "FR-010",
+      "FR-012",
+      "FR-013",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "FR-017",
+      "FR-018",
+      "NFR-003",
+      "NFR-004",
+      "NFR-005",
+      "NFR-007",
+      "NFR-009",
+      "NFR-011",
+      "NFR-012",
+      "NFR-013",
+      "SEC-003",
+      "SEC-005",
+      "SEC-006",
+      "SEC-007",
+      "SEC-009"
+    ],
+    "candidateId": "S11"
+  },
+  "example": "ISS-006 defines leases and CAS. Do not invent expiry duration or lock granularity."
+}

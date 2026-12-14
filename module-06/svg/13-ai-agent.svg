@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="471pt" height="729pt"
+ viewBox="0.00 0.00 470.96 728.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 704.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-704.48 446.48,-704.48 446.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="139.5" y="-660" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">WF&#45;L04 / Begrensde agent</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M302.5,-650C302.5,-650 261.5,-650 261.5,-650 255.5,-650 249.5,-644 249.5,-638 249.5,-638 249.5,-626 249.5,-626 249.5,-620 255.5,-614 261.5,-614 261.5,-614 302.5,-614 302.5,-614 308.5,-614 314.5,-620 314.5,-626 314.5,-626 314.5,-638 314.5,-638 314.5,-644 308.5,-650 302.5,-650"/>
+<text text-anchor="middle" x="282" y="-628.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Vraag</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#e9eef8" stroke="#47699c" stroke-width="1.1" d="M332.5,-577C332.5,-577 231.5,-577 231.5,-577 225.5,-577 219.5,-571 219.5,-565 219.5,-565 219.5,-545 219.5,-545 219.5,-539 225.5,-533 231.5,-533 231.5,-533 332.5,-533 332.5,-533 338.5,-533 344.5,-539 344.5,-545 344.5,-545 344.5,-565 344.5,-565 344.5,-571 338.5,-577 332.5,-577"/>
+<text text-anchor="middle" x="282" y="-558.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">AI tool plan</text>
+<text text-anchor="middle" x="282" y="-545.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Modelaanroep 1</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M282,-613.98C282,-605.13 282,-594.09 282,-584.02"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="284.28,-583.74 282,-577.24 279.73,-583.74 284.28,-583.74"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M270.55,-492.4C270.55,-492.4 153.45,-455.6 153.45,-455.6 147.72,-453.8 147.72,-450.2 153.45,-448.4 153.45,-448.4 270.55,-411.6 270.55,-411.6 276.28,-409.8 287.72,-409.8 293.45,-411.6 293.45,-411.6 410.55,-448.4 410.55,-448.4 416.28,-450.2 416.28,-453.8 410.55,-455.6 410.55,-455.6 293.45,-492.4 293.45,-492.4 287.72,-494.2 276.28,-494.2 270.55,-492.4"/>
+<text text-anchor="middle" x="282" y="-455.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Tool policy</text>
+<text text-anchor="middle" x="282" y="-442.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">2 tools toegestaan</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M282,-532.58C282,-523.76 282,-513.14 282,-502.57"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="284.28,-502.52 282,-496.02 279.73,-502.52 284.28,-502.52"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M278,-361C278,-361 182,-361 182,-361 176,-361 170,-355 170,-349 170,-349 170,-329 170,-329 170,-323 176,-317 182,-317 182,-317 278,-317 278,-317 284,-317 290,-323 290,-329 290,-329 290,-349 290,-349 290,-355 284,-361 278,-361"/>
+<text text-anchor="middle" x="230" y="-342.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">MCP call</text>
+<text text-anchor="middle" x="230" y="-329.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">1 read&#45;only call</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M264.4,-413.42C257.29,-398.26 249.25,-381.1 242.73,-367.18"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="244.67,-365.95 239.85,-361.03 240.55,-367.88 244.67,-365.95"/>
+<text text-anchor="middle" x="259.5" y="-382" font-family="DejaVu Sans" font-size="10.00">OK</text>
+</g>
+<!-- h -->
+<g id="node8" class="node">
+<title>h</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M370,-90C370,-90 298,-90 298,-90 292,-90 286,-84 286,-78 286,-78 286,-66 286,-66 286,-60 292,-54 298,-54 298,-54 370,-54 370,-54 376,-54 382,-60 382,-66 382,-66 382,-78 382,-78 382,-84 376,-90 370,-90"/>
+<text text-anchor="middle" x="334" y="-68.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">STOP / fout</text>
+</g>
+<!-- c&#45;&gt;h -->
+<g id="edge4" class="edge">
+<title>c&#45;&gt;h</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M308,-415.93C321,-394.99 334,-367.24 334,-340 334,-340 334,-340 334,-167 334,-143.16 334,-115.93 334,-96.93"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="336.28,-96.82 334,-90.32 331.73,-96.83 336.28,-96.82"/>
+<text text-anchor="middle" x="361.5" y="-255.5" font-family="DejaVu Sans" font-size="10.00">Afgewezen</text>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#e9eef8" stroke="#47699c" stroke-width="1.1" d="M275.5,-280C275.5,-280 124.5,-280 124.5,-280 118.5,-280 112.5,-274 112.5,-268 112.5,-268 112.5,-248 112.5,-248 112.5,-242 118.5,-236 124.5,-236 124.5,-236 275.5,-236 275.5,-236 281.5,-236 287.5,-242 287.5,-248 287.5,-248 287.5,-268 287.5,-268 287.5,-274 281.5,-280 275.5,-280"/>
+<text text-anchor="middle" x="200" y="-261.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Generate answer</text>
+<text text-anchor="middle" x="200" y="-248.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Modelaanroep 2 of geen</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge5" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M221.96,-316.83C218.43,-307.53 214.24,-296.49 210.47,-286.56"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="212.5,-285.5 208.06,-280.23 208.24,-287.11 212.5,-285.5"/>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M181.47,-195.66C181.47,-195.66 97.53,-171.34 97.53,-171.34 91.76,-169.67 91.76,-166.33 97.53,-164.66 97.53,-164.66 181.47,-140.34 181.47,-140.34 187.24,-138.67 198.76,-138.67 204.53,-140.34 204.53,-140.34 288.47,-164.66 288.47,-164.66 294.24,-166.33 294.24,-169.67 288.47,-171.34 288.47,-171.34 204.53,-195.66 204.53,-195.66 198.76,-197.33 187.24,-197.33 181.47,-195.66"/>
+<text text-anchor="middle" x="193" y="-164.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Bronvalidatie</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="edge6" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M198.31,-235.7C197.58,-226.52 196.7,-215.52 195.87,-205.13"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="198.12,-204.72 195.34,-198.42 193.59,-205.08 198.12,-204.72"/>
+</g>
+<!-- g -->
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M252,-90C252,-90 124,-90 124,-90 118,-90 112,-84 112,-78 112,-78 112,-66 112,-66 112,-60 118,-54 124,-54 124,-54 252,-54 252,-54 258,-54 264,-60 264,-66 264,-66 264,-78 264,-78 264,-84 258,-90 252,-90"/>
+<text text-anchor="middle" x="188" y="-68.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Antwoord + bronnen</text>
+</g>
+<!-- f&#45;&gt;g -->
+<g id="edge7" class="edge">
+<title>f&#45;&gt;g</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M191.42,-137.26C190.72,-124.19 189.92,-109.05 189.26,-96.75"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="191.53,-96.61 188.92,-90.24 186.99,-96.85 191.53,-96.61"/>
+<text text-anchor="middle" x="197.5" y="-111" font-family="DejaVu Sans" font-size="10.00">OK</text>
+</g>
+<!-- f&#45;&gt;h -->
+<g id="edge8" class="edge">
+<title>f&#45;&gt;h</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M221.32,-144.88C236.37,-133.45 255.37,-119.51 273,-108 280.5,-103.11 288.7,-98.15 296.6,-93.56"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="298.06,-95.34 302.55,-90.13 295.79,-91.4 298.06,-95.34"/>
+<text text-anchor="middle" x="295" y="-111" font-family="DejaVu Sans" font-size="10.00">Ongeldig</text>
+</g>
+<!-- note -->
+<g id="node9" class="node">
+<title>note</title>
+<path fill="lightgrey" stroke="transparent" stroke-width="1.1" d="M364,-36C364,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 364,0 364,0 370,0 376,-6 376,-12 376,-12 376,-24 376,-24 376,-30 370,-36 364,-36"/>
+<text text-anchor="middle" x="188" y="-15.5" font-family="DejaVu Sans" font-size="10.00" fill="#59616a">Geen loop, geen shell, geen write&#45;tools, geen ongecontroleerde retries.</text>
+</g>
+</g>
+</svg>

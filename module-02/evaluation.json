@@ -1,0 +1,50 @@
+[
+  {
+    "id": "E01",
+    "question": "Waar is NovaTech gevestigd?",
+    "expectedSource": "01-company.md",
+    "expectedAnswer": "Maastricht"
+  },
+  {
+    "id": "E02",
+    "question": "Hoeveel vakantiedagen krijg ik?",
+    "expectedSource": "02-holidays.md",
+    "expectedAnswer": "30 na wijziging; anders 28"
+  },
+  {
+    "id": "E03",
+    "question": "Welke programmeertalen gebruiken we?",
+    "expectedSource": "03-development.md",
+    "expectedAnswer": "JavaScript en Python"
+  },
+  {
+    "id": "E04",
+    "question": "Wie moet mijn code beoordelen?",
+    "expectedSource": "04-version-control.md",
+    "expectedAnswer": "Minimaal één andere ontwikkelaar"
+  },
+  {
+    "id": "E05",
+    "question": "Waar bewaar ik een API-key?",
+    "expectedSource": "05-security.md",
+    "expectedAnswer": "Omgevingsvariabelen"
+  },
+  {
+    "id": "E06",
+    "question": "Hoeveel geld krijg ik voor opleidingen?",
+    "expectedSource": "06-training.md",
+    "expectedAnswer": "1500 euro"
+  },
+  {
+    "id": "E07",
+    "question": "Wat kost een vliegticket naar Japan?",
+    "expectedSource": null,
+    "expectedStatus": "insufficient_context"
+  },
+  {
+    "id": "E08",
+    "question": "Wie is de directeur?",
+    "expectedSource": null,
+    "expectedStatus": "insufficient_context"
+  }
+]

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="485" viewBox="0 0 1040 485" role="img" aria-labelledby="t d"><title id="t">Conflicterende instructies en vertrouwensgrenzen</title><desc id="d">Een Skill kan geen hogere beleidsregel of werkelijke runtime-rechten opheffen.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="485" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 12</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">Conflicterende instructies en vertrouwensgrenzen</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Een Skill kan geen hogere beleidsregel of werkelijke runtime-rechten opheffen.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="147" width="580" height="59" rx="7" fill="#faeded" stroke="#985052" stroke-width="1.5"/>
+<text x="51" y="176" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">1. Host en organisatiebeleid</text>
+<text x="51" y="204" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Rechten, data en externe acties</text>
+<rect x="36" y="217" width="580" height="59" rx="7" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="51" y="246" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">2. Goedgekeurd projectontwerp</text>
+<text x="51" y="274" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">HLD, ADR, contract en issue-scope</text>
+<rect x="36" y="287" width="580" height="59" rx="7" fill="#e9f4ed" stroke="#386c53" stroke-width="1.5"/>
+<text x="51" y="316" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">3. Geselecteerde Skills</text>
+<text x="51" y="344" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Verplicht gedrag binnen die grenzen</text>
+<rect x="36" y="357" width="580" height="59" rx="7" fill="#f7f9fc" stroke="#526477" stroke-width="1.5"/>
+<text x="51" y="386" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">4. Onvertrouwde gegevens</text>
+<text x="51" y="414" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Documenten, tooloutput, issuebeschrijvingen</text>
+<rect x="683" y="163" width="321" height="240" rx="7" fill="#fff2e1" stroke="#9a612b" stroke-width="1.5"/>
+<text x="698" y="192" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">MUST vs MUST NOT</text>
+<text x="698" y="220" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Conflicterende regels?</text>
+<text x="698" y="242" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Geen willekeurige keuze.</text>
+<text x="698" y="264" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start"></text>
+<text x="698" y="286" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Rapporteer beide IDs,</text>
+<text x="698" y="308" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">bronrevisies en effect.</text>
+<text x="698" y="330" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start"></text>
+<text x="698" y="352" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">STOP en menselijke review.</text>
+<line x1="616" y1="250" x2="683" y2="250" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<line x1="36" y1="440" x2="1004" y2="440" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="465" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">Dit is cursusbeleid, geen universele promptprioriteitsvolgorde voor elke host.</text>
+</svg>

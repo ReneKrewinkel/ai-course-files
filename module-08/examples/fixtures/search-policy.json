@@ -1,0 +1,7 @@
+{
+  "server": "knowledge-fixture",
+  "mode": "fixture-read-only",
+  "allowedTools": [
+    "search_knowledge"
+  ]
+}

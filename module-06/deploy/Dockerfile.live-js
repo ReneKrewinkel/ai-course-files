@@ -1,0 +1,10 @@
+FROM node:22-bookworm-slim
+WORKDIR /course
+COPY baseline/module-02/examples/javascript/package.json /course/baseline/module-02/examples/javascript/
+COPY baseline/module-05/examples/javascript/package.json /course/baseline/module-05/examples/javascript/
+RUN cd /course/baseline/module-02/examples/javascript && npm install --omit=dev --ignore-scripts && cd /course/baseline/module-05/examples/javascript && npm install --omit=dev --ignore-scripts
+COPY baseline /course/baseline
+COPY examples/fixtures/documents.json /course/examples/fixtures/documents.json
+USER node
+WORKDIR /course/baseline/module-02/examples/javascript
+CMD ["node","m06-live-server.mjs"]

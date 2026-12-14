@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1202" height="823" viewBox="0 0 1202 823" role="img"><title>ASD-GEN · IndexGeneration</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#315b75"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="24" y="33" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#20272d" text-anchor="start">ASD-GEN · IndexGeneration</text>
+<text x="24" y="55" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52616b" text-anchor="start">Staging, verificatie, activatie en retired index · PROPOSED · vier verticale lanes</text>
+<rect x="18" y="76" width="278" height="697" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="18" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="157.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">View</text>
+<text x="32" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">Niet van toepassing — deze entiteit</text>
+<text x="32" y="156.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">heeft geen verantwoordelijkheid in deze</text>
+<text x="32" y="172.4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">lane.</text>
+<rect x="314" y="76" width="278" height="697" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="314" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="453.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Controller</text>
+<text x="328" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">Niet van toepassing — deze entiteit</text>
+<text x="328" y="156.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">heeft geen verantwoordelijkheid in deze</text>
+<text x="328" y="172.4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">lane.</text>
+<rect x="610" y="76" width="278" height="697" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="610" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="749.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Business Logic</text>
+<rect x="906" y="76" width="278" height="697" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="906" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="1045.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Model</text>
+<path d="M880 151 H889 V151 H912" stroke="#315b75" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M880 288 H889 V151 H912" stroke="#315b75" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M880 425 H889 V151 H912" stroke="#315b75" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M880 562 H889 V151 H912" stroke="#315b75" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M880 684 H889 V151 H912" stroke="#315b75" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="618" y="124" width="262" height="125" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-GEN-01 · CMP-007</text>
+<text x="628" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">prepareGeneration</text>
+<text x="628" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Version, embeddingprofiel, stabiele</text>
+<text x="628" y="193" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">generation-ID</text>
+<text x="628" y="211" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Staging descriptor</text>
+<text x="628" y="229" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-GEN-05</text>
+<rect x="618" y="261" width="262" height="125" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="278" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-GEN-02 · CMP-007</text>
+<text x="628" y="296" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">verifyGeneration</text>
+<text x="628" y="315" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Verwacht profiel, aantal, persistente</text>
+<text x="628" y="330" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">points</text>
+<text x="628" y="348" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Verified descriptor of fout</text>
+<text x="628" y="366" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-CHK-09, FN-GEN-05</text>
+<rect x="618" y="398" width="262" height="125" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="415" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-GEN-03 · CMP-007</text>
+<text x="628" y="433" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">activateVerifiedGeneration</text>
+<text x="628" y="452" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Verified descriptor,</text>
+<text x="628" y="467" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">documentrevision, geldig claim token</text>
+<text x="628" y="485" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Activatievoorstel of conflict</text>
+<text x="628" y="503" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-DOC-11, FN-GEN-05, FN-JOB-09</text>
+<rect x="618" y="535" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="552" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-GEN-04 · CMP-007</text>
+<text x="628" y="570" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">retireEligibleGeneration</text>
+<text x="628" y="589" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Niet-actieve generatie, cleanup</text>
+<text x="628" y="604" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">policy</text>
+<text x="628" y="622" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Cleanup-selectie</text>
+<text x="628" y="640" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-DOC-08, FN-CHK-10, FN-GEN-05</text>
+<rect x="914" y="124" width="262" height="125" rx="4" fill="#edf4f0" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="924" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-GEN-05 · CMP-006</text>
+<text x="924" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">recordGenerationMetadata</text>
+<text x="924" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Generation-ID, status, profiel,</text>
+<text x="924" y="193" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">versie</text>
+<text x="924" y="211" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Staging/verified/active/retired</text>
+<text x="924" y="226" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">metadata</text>
+<text x="924" y="244" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: —</text>
+<rect x="618" y="657" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="674" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-GEN-06 · CMP-007</text>
+<text x="628" y="692" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">commitGenerationMetadata</text>
+<text x="628" y="711" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Generation intent, transaction</text>
+<text x="628" y="726" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">context</text>
+<text x="628" y="744" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Updated metadata or conflict</text>
+<text x="628" y="762" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-GEN-05</text>
+<text x="24" y="791" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS = functionele relaties, geen uitvoeringsvolgorde. ID’s uit andere ASD’s zijn expliciete delegaties. Gestippelde pijlen illustreren enkele relaties tussen aangrenzende lanes; de volledige</text>
+<text x="24" y="805" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">relatie staat per blok.</text>
+</svg>

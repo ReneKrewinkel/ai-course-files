@@ -1,0 +1,840 @@
+[
+  {
+    "id": "FN-PRN-01",
+    "entity": "PRN",
+    "lane": "Controller",
+    "name": "resolvePrincipal",
+    "component": "CMP-002",
+    "input": "Credentials uit HTTP-laag",
+    "output": "VerifiedPrincipal of 401",
+    "constraints": "Nooit rol uit requestbody gebruiken.",
+    "calls": [
+      "FN-PRN-04"
+    ]
+  },
+  {
+    "id": "FN-PRN-02",
+    "entity": "PRN",
+    "lane": "Business Logic",
+    "name": "authorizeAction",
+    "component": "CMP-003",
+    "input": "VerifiedPrincipal, permission, scope",
+    "output": "Allow/deny",
+    "constraints": "Deny by default; 403 of afgeschermde 404.",
+    "calls": []
+  },
+  {
+    "id": "FN-PRN-03",
+    "entity": "PRN",
+    "lane": "Business Logic",
+    "name": "authorizeExternalProcessing",
+    "component": "CMP-003",
+    "input": "VerifiedPrincipal/service actor, gegevensklasse, providerprofiel, policy",
+    "output": "Goedgekeurde egress of deny",
+    "constraints": "Onbekend of niet-goedgekeurd beleid blokkeert verzending.",
+    "calls": []
+  },
+  {
+    "id": "FN-PRN-04",
+    "entity": "PRN",
+    "lane": "Model",
+    "name": "verifyCredentials",
+    "component": "CMP-002",
+    "input": "Credentials",
+    "output": "Geverifieerde claims",
+    "constraints": "Goedgekeurde identity provider; geen zelf verzonnen claims.",
+    "calls": []
+  },
+  {
+    "id": "FN-DOC-01",
+    "entity": "DOC",
+    "lane": "View",
+    "name": "documentOverview",
+    "component": "CMP-001",
+    "input": "Geautoriseerde metadata",
+    "output": "Representatie overzicht/detail",
+    "constraints": "Alleen velden uit goedgekeurd contract; wireframe is analyse, geen UI-verplichting.",
+    "calls": []
+  },
+  {
+    "id": "FN-DOC-02",
+    "entity": "DOC",
+    "lane": "Controller",
+    "name": "handleDocumentCommand",
+    "component": "CMP-001",
+    "input": "Request, principal, If-Match indien nodig",
+    "output": "202/4xx/5xx",
+    "constraints": "Route coördineert; geen database- of providerlogica.",
+    "calls": [
+      "FN-PRN-01",
+      "FN-PRN-02",
+      "FN-DOC-04",
+      "FN-DOC-05",
+      "FN-DOC-06",
+      "FN-AUD-01"
+    ]
+  },
+  {
+    "id": "FN-DOC-03",
+    "entity": "DOC",
+    "lane": "Controller",
+    "name": "handleDocumentRead",
+    "component": "CMP-001",
+    "input": "Request, principal, query/pad",
+    "output": "200 of veilige fout",
+    "constraints": "Autorisatie vóór lezen; paginering begrensd.",
+    "calls": [
+      "FN-PRN-01",
+      "FN-PRN-02",
+      "FN-DOC-07",
+      "FN-DOC-01"
+    ]
+  },
+  {
+    "id": "FN-DOC-04",
+    "entity": "DOC",
+    "lane": "Business Logic",
+    "name": "registerDocument",
+    "component": "CMP-004",
+    "input": "Geautoriseerde invoer, version en job intent",
+    "output": "Duurzaam document en job-ID",
+    "constraints": "Geen 202 voordat bestand én metadata/job duurzaam zijn; orphan herstel.",
+    "calls": [
+      "FN-VER-01",
+      "FN-JOB-04",
+      "FN-DOC-09"
+    ]
+  },
+  {
+    "id": "FN-DOC-05",
+    "entity": "DOC",
+    "lane": "Business Logic",
+    "name": "registerUpdate",
+    "component": "CMP-004",
+    "input": "Document-ID, nieuwe inhoud, revision",
+    "output": "Nieuwe immutable versie en queued job",
+    "constraints": "Actieve pointer blijft behouden; stale revision 412, conflict 409.",
+    "calls": [
+      "FN-VER-01",
+      "FN-JOB-04",
+      "FN-DOC-09"
+    ]
+  },
+  {
+    "id": "FN-DOC-06",
+    "entity": "DOC",
+    "lane": "Business Logic",
+    "name": "deactivateDocument",
+    "component": "CMP-004",
+    "input": "Document-ID, expected revision",
+    "output": "Tombstone en duurzame delete-job",
+    "constraints": "Logische deactivatie en job in dezelfde transactie; cleanup kan later falen.",
+    "calls": [
+      "FN-JOB-04",
+      "FN-DOC-09"
+    ]
+  },
+  {
+    "id": "FN-DOC-07",
+    "entity": "DOC",
+    "lane": "Business Logic",
+    "name": "getAuthorizedMetadata",
+    "component": "CMP-004",
+    "input": "Principal, filters/pad",
+    "output": "Toegestane metadata",
+    "constraints": "Geen bestaanslek; scope en rechten gelden per item.",
+    "calls": [
+      "FN-DOC-10"
+    ]
+  },
+  {
+    "id": "FN-DOC-08",
+    "entity": "DOC",
+    "lane": "Business Logic",
+    "name": "getActiveScope",
+    "component": "CMP-003",
+    "input": "Principal",
+    "output": "Toegestane actieve document/versie/generatie tuples en revision",
+    "constraints": "Metadata is authoritative; nooit alleen Qdrant payload vertrouwen.",
+    "calls": [
+      "FN-PRN-02",
+      "FN-DOC-10"
+    ]
+  },
+  {
+    "id": "FN-DOC-09",
+    "entity": "DOC",
+    "lane": "Model",
+    "name": "commitDocumentTransaction",
+    "component": "CMP-006",
+    "input": "Transactievoorstel, expected revision",
+    "output": "Commit of conflict",
+    "constraints": "SQLite-transactie; geen verborgen cross-database transactie; gezamenlijke metadata-commit expliciet toegestaan via coördinatie.",
+    "calls": []
+  },
+  {
+    "id": "FN-DOC-10",
+    "entity": "DOC",
+    "lane": "Model",
+    "name": "readDocumentMetadata",
+    "component": "CMP-006",
+    "input": "Document-ID/filter",
+    "output": "Metadata of afgeschermde fout",
+    "constraints": "Geen directe SQL vanuit andere ASD’s; scope via eigenaar.",
+    "calls": []
+  },
+  {
+    "id": "FN-VER-01",
+    "entity": "VER",
+    "lane": "Business Logic",
+    "name": "prepareImmutableVersion",
+    "component": "CMP-005",
+    "input": "Server-ID, inhoud, filename",
+    "output": "Version descriptor en checksum",
+    "constraints": "Valideer filename/inhoud, genereer opslagpad server-side; bestaande inhoud niet overschrijven.",
+    "calls": [
+      "FN-VER-03"
+    ]
+  },
+  {
+    "id": "FN-VER-02",
+    "entity": "VER",
+    "lane": "Business Logic",
+    "name": "readAuthorizedVersion",
+    "component": "CMP-017",
+    "input": "Principal, document-ID, version",
+    "output": "Toegestane versie-inhoud of fout",
+    "constraints": "Employee alleen actieve versie, admin alleen toegestane bewaarde bron; tombstone blokkeert toegang.",
+    "calls": [
+      "FN-PRN-02",
+      "FN-DOC-08",
+      "FN-VER-04"
+    ]
+  },
+  {
+    "id": "FN-VER-03",
+    "entity": "VER",
+    "lane": "Model",
+    "name": "writeImmutableFile",
+    "component": "CMP-005",
+    "input": "Interne storage key, bytes",
+    "output": "Duurzaam bestand/checksum",
+    "constraints": "Atomische write waar ondersteund; geen clientpad.",
+    "calls": []
+  },
+  {
+    "id": "FN-VER-04",
+    "entity": "VER",
+    "lane": "Model",
+    "name": "readVersionFile",
+    "component": "CMP-005",
+    "input": "Interne storage key",
+    "output": "Bytes of gecontroleerde fout",
+    "constraints": "Check integriteit; geen raw pad in publieke response.",
+    "calls": []
+  },
+  {
+    "id": "FN-VER-05",
+    "entity": "VER",
+    "lane": "Model",
+    "name": "deleteEligibleVersionFile",
+    "component": "CMP-005",
+    "input": "Goedgekeurde cleanup-selectie",
+    "output": "Verwijderd/al afwezig of fout",
+    "constraints": "Alleen volgens goedgekeurde retentie en na logische deactivatie.",
+    "calls": []
+  },
+  {
+    "id": "FN-JOB-01",
+    "entity": "JOB",
+    "lane": "View",
+    "name": "presentJobStatus",
+    "component": "CMP-001",
+    "input": "Geautoriseerde jobstatus",
+    "output": "Publieke job-status response",
+    "constraints": "Geen interne stack trace, lease token of secret.",
+    "calls": []
+  },
+  {
+    "id": "FN-JOB-02",
+    "entity": "JOB",
+    "lane": "Controller",
+    "name": "handleStatusRequest",
+    "component": "CMP-001",
+    "input": "Principal, job-ID",
+    "output": "200 of veilige fout",
+    "constraints": "Alleen indexing:manage.",
+    "calls": [
+      "FN-PRN-01",
+      "FN-PRN-02",
+      "FN-JOB-06",
+      "FN-JOB-01"
+    ]
+  },
+  {
+    "id": "FN-JOB-03",
+    "entity": "JOB",
+    "lane": "Controller",
+    "name": "handleReindexRequest",
+    "component": "CMP-001",
+    "input": "Principal, document-ID, expected revision",
+    "output": "202 of conflict/fout",
+    "constraints": "Geen nieuwe inhoudsversie; alleen nieuwe generatie.",
+    "calls": [
+      "FN-PRN-01",
+      "FN-PRN-02",
+      "FN-DOC-12",
+      "FN-JOB-04",
+      "FN-DOC-11"
+    ]
+  },
+  {
+    "id": "FN-JOB-04",
+    "entity": "JOB",
+    "lane": "Business Logic",
+    "name": "enqueueIndexJob",
+    "component": "CMP-007",
+    "input": "Job intent en transaction context",
+    "output": "Duurzame jobdescriptor",
+    "constraints": "Document mutatie en job registratie in één metadata-transactie waar vereist.",
+    "calls": []
+  },
+  {
+    "id": "FN-JOB-05",
+    "entity": "JOB",
+    "lane": "Business Logic",
+    "name": "executeIndexJob",
+    "component": "CMP-007",
+    "input": "Geclaimde job",
+    "output": "Succeeded/failed of begrensde retry",
+    "constraints": "Policy, lease, expected revision; delegateer generatie en cleanup; nooit pointer wijzigen na verlies claim.",
+    "calls": [
+      "FN-VER-06",
+      "FN-PRN-03",
+      "FN-GEN-01",
+      "FN-CHK-01",
+      "FN-CHK-02",
+      "FN-CHK-03",
+      "FN-CHK-08",
+      "FN-GEN-02",
+      "FN-GEN-03",
+      "FN-GEN-04",
+      "FN-VER-07",
+      "FN-JOB-07",
+      "FN-AUD-01",
+      "FN-CHK-10"
+    ]
+  },
+  {
+    "id": "FN-JOB-06",
+    "entity": "JOB",
+    "lane": "Business Logic",
+    "name": "getJobStatus",
+    "component": "CMP-007",
+    "input": "Principal, job-ID",
+    "output": "Queued/running/succeeded/failed",
+    "constraints": "Onbekende ID 404; employee 403.",
+    "calls": [
+      "FN-JOB-08"
+    ]
+  },
+  {
+    "id": "FN-JOB-07",
+    "entity": "JOB",
+    "lane": "Model",
+    "name": "claimOrRecordJob",
+    "component": "CMP-006",
+    "input": "Job-ID, claim token, lease, verwacht status/revision",
+    "output": "Duurzame toestand of conflict",
+    "constraints": "CAS en transactionele status; geen onbeperkte retry.",
+    "calls": []
+  },
+  {
+    "id": "FN-GEN-01",
+    "entity": "GEN",
+    "lane": "Business Logic",
+    "name": "prepareGeneration",
+    "component": "CMP-007",
+    "input": "Version, embeddingprofiel, stabiele generation-ID",
+    "output": "Staging descriptor",
+    "constraints": "Retry hergebruikt generatie; geen actieve pointer.",
+    "calls": [
+      "FN-GEN-05"
+    ]
+  },
+  {
+    "id": "FN-GEN-02",
+    "entity": "GEN",
+    "lane": "Business Logic",
+    "name": "verifyGeneration",
+    "component": "CMP-007",
+    "input": "Verwacht profiel, aantal, persistente points",
+    "output": "Verified descriptor of fout",
+    "constraints": "Volledigheid en profiel controleren; gedeeltelijke write is niet verified.",
+    "calls": [
+      "FN-CHK-09",
+      "FN-GEN-05"
+    ]
+  },
+  {
+    "id": "FN-GEN-03",
+    "entity": "GEN",
+    "lane": "Business Logic",
+    "name": "activateVerifiedGeneration",
+    "component": "CMP-007",
+    "input": "Verified descriptor, documentrevision, geldig claim token",
+    "output": "Activatievoorstel of conflict",
+    "constraints": "CAS op document en job; oude generatie pas retired in succesvolle transactie.",
+    "calls": [
+      "FN-DOC-11",
+      "FN-GEN-05",
+      "FN-JOB-09"
+    ]
+  },
+  {
+    "id": "FN-GEN-04",
+    "entity": "GEN",
+    "lane": "Business Logic",
+    "name": "retireEligibleGeneration",
+    "component": "CMP-007",
+    "input": "Niet-actieve generatie, cleanup policy",
+    "output": "Cleanup-selectie",
+    "constraints": "Actieve generatie nooit verwijderen; beleid en scope opnieuw controleren.",
+    "calls": [
+      "FN-DOC-08",
+      "FN-CHK-10",
+      "FN-GEN-05"
+    ]
+  },
+  {
+    "id": "FN-GEN-05",
+    "entity": "GEN",
+    "lane": "Model",
+    "name": "recordGenerationMetadata",
+    "component": "CMP-006",
+    "input": "Generation-ID, status, profiel, versie",
+    "output": "Staging/verified/active/retired metadata",
+    "constraints": "Mutatie via transactiecoördinatie van metadatarepository.",
+    "calls": []
+  },
+  {
+    "id": "FN-CHK-01",
+    "entity": "CHK",
+    "lane": "Business Logic",
+    "name": "chunkText",
+    "component": "CMP-008",
+    "input": "Tekst, chunkSize, overlap",
+    "output": "Geordende chunks",
+    "constraints": "Unicode-codepoints; lege input []; ongeldige grootte/overlap afwijzen.",
+    "calls": []
+  },
+  {
+    "id": "FN-CHK-02",
+    "entity": "CHK",
+    "lane": "Business Logic",
+    "name": "embedApprovedText",
+    "component": "CMP-009",
+    "input": "Goedgekeurde tekst, profiel",
+    "output": "Eindige vector",
+    "constraints": "Egress vooraf geautoriseerd; timeout, dimensie/profielcheck.",
+    "calls": [
+      "FN-PRN-03"
+    ]
+  },
+  {
+    "id": "FN-CHK-03",
+    "entity": "CHK",
+    "lane": "Business Logic",
+    "name": "buildStablePoints",
+    "component": "CMP-010",
+    "input": "Generation-ID, ordinal, vector, metadata",
+    "output": "Deterministische point records",
+    "constraints": "Generation-ID + ordinal stabiele sleutel; immutable metadata.",
+    "calls": []
+  },
+  {
+    "id": "FN-CHK-04",
+    "entity": "CHK",
+    "lane": "Business Logic",
+    "name": "searchAllowedPoints",
+    "component": "CMP-010",
+    "input": "Vector, toegestane generation-ID’s, K, threshold",
+    "output": "Gefilterde hits",
+    "constraints": "Lege scope zonder provider/query; fout ≠ lege resultaten; postfilter door retrieval.",
+    "calls": [
+      "FN-CHK-06"
+    ]
+  },
+  {
+    "id": "FN-CHK-05",
+    "entity": "CHK",
+    "lane": "Model",
+    "name": "upsertGenerationPoints",
+    "component": "CMP-010",
+    "input": "Staging points",
+    "output": "Bevestigde write of fout",
+    "constraints": "Idempotent per point-ID, geen ongecontroleerde duplicaten.",
+    "calls": []
+  },
+  {
+    "id": "FN-CHK-06",
+    "entity": "CHK",
+    "lane": "Model",
+    "name": "queryVectorRepository",
+    "component": "CMP-010",
+    "input": "Vector, filter, limit",
+    "output": "Hits of infrastructuurfout",
+    "constraints": "Filter vóór query, geen onbeperkte query.",
+    "calls": []
+  },
+  {
+    "id": "FN-CHK-07",
+    "entity": "CHK",
+    "lane": "Model",
+    "name": "inspectOrDeletePoints",
+    "component": "CMP-010",
+    "input": "Generation-ID en toegestane operatie",
+    "output": "Inspectie of cleanup-resultaat",
+    "constraints": "Nooit actieve generatie verwijderen; geen query zonder scope.",
+    "calls": []
+  },
+  {
+    "id": "FN-QST-01",
+    "entity": "QST",
+    "lane": "View",
+    "name": "questionForm",
+    "component": "CMP-001",
+    "input": "Vraag en geautoriseerde antwoordrepresentatie",
+    "output": "Request/response-weergave",
+    "constraints": "Conceptueel wireframe; geen nieuwe frontend-scope.",
+    "calls": []
+  },
+  {
+    "id": "FN-QST-02",
+    "entity": "QST",
+    "lane": "Controller",
+    "name": "handleQuestionRequest",
+    "component": "CMP-001",
+    "input": "HTTP request",
+    "output": "200 of foutcontract",
+    "constraints": "Authenticatie, permission, request-ID, limieten vóór RAG.",
+    "calls": [
+      "FN-PRN-01",
+      "FN-PRN-02",
+      "FN-QST-03",
+      "FN-QST-05",
+      "FN-ANS-01",
+      "FN-AUD-01"
+    ]
+  },
+  {
+    "id": "FN-QST-03",
+    "entity": "QST",
+    "lane": "Business Logic",
+    "name": "validateQuestion",
+    "component": "CMP-001",
+    "input": "JSON body",
+    "output": "Gevalideerde vraag of 400",
+    "constraints": "Exact één question-veld, 1–1000 codepoints en niet alleen witruimte.",
+    "calls": []
+  },
+  {
+    "id": "FN-QST-04",
+    "entity": "QST",
+    "lane": "Business Logic",
+    "name": "retrieveRelevantChunks",
+    "component": "CMP-011",
+    "input": "Vraag, principal, scope, K, threshold",
+    "output": "Toegestane actuele hits",
+    "constraints": "Embed vraag alleen na policy; filter en postfilter op tuple; K begrensd.",
+    "calls": [
+      "FN-DOC-08",
+      "FN-CHK-02",
+      "FN-CHK-04"
+    ]
+  },
+  {
+    "id": "FN-QST-05",
+    "entity": "QST",
+    "lane": "Business Logic",
+    "name": "orchestrateAnswer",
+    "component": "CMP-015",
+    "input": "Gevalideerde vraag, principal, request-ID",
+    "output": "Answer + resolved sources of fout",
+    "constraints": "Geen context ≠ infrastructuurfout; hercontrole vóór egress en publicatie; geen write-tools.",
+    "calls": [
+      "FN-QST-04",
+      "FN-SRC-02",
+      "FN-PRN-03",
+      "FN-ANS-02",
+      "FN-ANS-03",
+      "FN-ANS-04",
+      "FN-SRC-03",
+      "FN-DOC-08"
+    ]
+  },
+  {
+    "id": "FN-ANS-01",
+    "entity": "ANS",
+    "lane": "View",
+    "name": "presentAnswer",
+    "component": "CMP-001",
+    "input": "Gevalideerd antwoord en bronlijst",
+    "output": "Publieke response",
+    "constraints": "Geen model-gegenereerde bronmetadata; tekst als data, niet als code.",
+    "calls": []
+  },
+  {
+    "id": "FN-ANS-02",
+    "entity": "ANS",
+    "lane": "Business Logic",
+    "name": "generateCandidate",
+    "component": "CMP-013",
+    "input": "Vraag, instructies, goedgekeurde context",
+    "output": "Kandidaat-JSON of gecontroleerde fout",
+    "constraints": "Timeout, incomplete output en weigering niet als succes behandelen.",
+    "calls": [
+      "FN-PRN-03"
+    ]
+  },
+  {
+    "id": "FN-ANS-03",
+    "entity": "ANS",
+    "lane": "Business Logic",
+    "name": "validateCandidate",
+    "component": "CMP-014",
+    "input": "Kandidaat, tijdelijke bronmapping",
+    "output": "Gevalideerd resultaat of afwijzing",
+    "constraints": "Statusregels, schema en geldige S-ID’s; geen inhoudelijke waarheidclaim.",
+    "calls": [
+      "FN-SRC-05"
+    ]
+  },
+  {
+    "id": "FN-ANS-04",
+    "entity": "ANS",
+    "lane": "Business Logic",
+    "name": "createInsufficientAnswer",
+    "component": "CMP-015",
+    "input": "Reden: daadwerkelijk onvoldoende context",
+    "output": "Insufficient_context met lege bronlijst",
+    "constraints": "Nooit gebruiken om Qdrant- of provideruitval te verbergen.",
+    "calls": []
+  },
+  {
+    "id": "FN-SRC-01",
+    "entity": "SRC",
+    "lane": "Controller",
+    "name": "handleSourceRead",
+    "component": "CMP-001",
+    "input": "Principal, document-ID, version",
+    "output": "200 of 404/403",
+    "constraints": "Toegang opnieuw controleren, geen interne paden.",
+    "calls": [
+      "FN-PRN-01",
+      "FN-VER-02"
+    ]
+  },
+  {
+    "id": "FN-SRC-02",
+    "entity": "SRC",
+    "lane": "Business Logic",
+    "name": "assembleContext",
+    "component": "CMP-012",
+    "input": "Geautoriseerde hits, budget",
+    "output": "Context en tijdelijke S-ID mapping",
+    "constraints": "Onvertrouwde fragmenten als data; geen stille overschrijding of bronverlies.",
+    "calls": []
+  },
+  {
+    "id": "FN-SRC-03",
+    "entity": "SRC",
+    "lane": "Business Logic",
+    "name": "resolveSources",
+    "component": "CMP-017",
+    "input": "S-ID’s, mapping, actuele scope",
+    "output": "Publieke bronrecords",
+    "constraints": "Documentversie en chunk uit servermapping, niet uit model; hercontrole vóór publicatie.",
+    "calls": [
+      "FN-SRC-04",
+      "FN-DOC-08",
+      "FN-PRN-02"
+    ]
+  },
+  {
+    "id": "FN-SRC-04",
+    "entity": "SRC",
+    "lane": "Model",
+    "name": "readRequestMapping",
+    "component": "CMP-012",
+    "input": "Request-ID, S-ID",
+    "output": "Interne bronmapping",
+    "constraints": "Alleen in requestgeheugen; geen persistente chat.",
+    "calls": []
+  },
+  {
+    "id": "FN-AUD-01",
+    "entity": "AUD",
+    "lane": "Business Logic",
+    "name": "createAuditEvent",
+    "component": "CMP-016",
+    "input": "Request-ID, actor indien beschikbaar, actie, uitkomst, tijd",
+    "output": "Geminimaliseerd event",
+    "constraints": "Geen prompts, secrets, interne paden of vertrouwelijke inhoud.",
+    "calls": [
+      "FN-AUD-02"
+    ]
+  },
+  {
+    "id": "FN-AUD-02",
+    "entity": "AUD",
+    "lane": "Model",
+    "name": "persistAuditEvent",
+    "component": "CMP-016",
+    "input": "Geminimaliseerd event",
+    "output": "Bevestigde of herstelbaar geregistreerde audit",
+    "constraints": "Verplichte auditfout mag niet ongemerkt actie laten slagen.",
+    "calls": []
+  },
+  {
+    "id": "FN-DOC-11",
+    "entity": "DOC",
+    "lane": "Business Logic",
+    "name": "commitCoordinatedMutation",
+    "component": "CMP-006",
+    "input": "Mutation proposal incl. version/job/generation intents",
+    "output": "Commit or conflict",
+    "constraints": "Coordinates one SQLite transaction with entity-owned metadata operations; no independent nested commits.",
+    "calls": [
+      "FN-DOC-09"
+    ]
+  },
+  {
+    "id": "FN-DOC-12",
+    "entity": "DOC",
+    "lane": "Business Logic",
+    "name": "readInternalMetadata",
+    "component": "CMP-004",
+    "input": "Trusted service context, document-ID",
+    "output": "Internal descriptor",
+    "constraints": "Internal access only, explicit permission and current scope checked by caller; no direct public response.",
+    "calls": [
+      "FN-DOC-10"
+    ]
+  },
+  {
+    "id": "FN-JOB-08",
+    "entity": "JOB",
+    "lane": "Model",
+    "name": "readJobRecord",
+    "component": "CMP-006",
+    "input": "Job-ID",
+    "output": "Job record or not found",
+    "constraints": "Read-only; no claim or mutation.",
+    "calls": []
+  },
+  {
+    "id": "FN-JOB-09",
+    "entity": "JOB",
+    "lane": "Business Logic",
+    "name": "transitionJobState",
+    "component": "CMP-007",
+    "input": "Job intent, token, lease, expected state",
+    "output": "Updated job or conflict",
+    "constraints": "Only valid state/lease transitions; shared transaction where needed.",
+    "calls": [
+      "FN-JOB-07"
+    ]
+  },
+  {
+    "id": "FN-VER-06",
+    "entity": "VER",
+    "lane": "Business Logic",
+    "name": "readVersionForIndexing",
+    "component": "CMP-005",
+    "input": "Claimed authorized job, version-ID",
+    "output": "Verified contents",
+    "constraints": "Data policy before provider; no direct client read.",
+    "calls": [
+      "FN-VER-04"
+    ]
+  },
+  {
+    "id": "FN-VER-07",
+    "entity": "VER",
+    "lane": "Business Logic",
+    "name": "cleanupEligibleVersion",
+    "component": "CMP-005",
+    "input": "Approved cleanup intent",
+    "output": "Result or safe retry",
+    "constraints": "Recheck tombstone/retention; never restore access.",
+    "calls": [
+      "FN-VER-05"
+    ]
+  },
+  {
+    "id": "FN-CHK-08",
+    "entity": "CHK",
+    "lane": "Business Logic",
+    "name": "storeStagingPoints",
+    "component": "CMP-010",
+    "input": "Staging descriptor, point records",
+    "output": "Verified acknowledgement or fault",
+    "constraints": "Only staging target; point IDs stable.",
+    "calls": [
+      "FN-CHK-05"
+    ]
+  },
+  {
+    "id": "FN-CHK-09",
+    "entity": "CHK",
+    "lane": "Business Logic",
+    "name": "inspectGenerationPoints",
+    "component": "CMP-010",
+    "input": "Generation-ID",
+    "output": "Count/profile/ordinals",
+    "constraints": "Read-only; distinguish partial from absent.",
+    "calls": [
+      "FN-CHK-07"
+    ]
+  },
+  {
+    "id": "FN-CHK-10",
+    "entity": "CHK",
+    "lane": "Business Logic",
+    "name": "cleanupGenerationPoints",
+    "component": "CMP-010",
+    "input": "Authorized retired/staging cleanup intent",
+    "output": "Cleanup result",
+    "constraints": "Reject active generation; scope recheck via owner.",
+    "calls": [
+      "FN-CHK-07"
+    ]
+  },
+  {
+    "id": "FN-SRC-05",
+    "entity": "SRC",
+    "lane": "Business Logic",
+    "name": "getMappedReference",
+    "component": "CMP-012",
+    "input": "Request-ID, S-ID",
+    "output": "Mapped reference or not found",
+    "constraints": "Only request-local mapping.",
+    "calls": [
+      "FN-SRC-04"
+    ]
+  },
+  {
+    "id": "FN-GEN-06",
+    "entity": "GEN",
+    "lane": "Business Logic",
+    "name": "commitGenerationMetadata",
+    "component": "CMP-007",
+    "input": "Generation intent, transaction context",
+    "output": "Updated metadata or conflict",
+    "constraints": "Shared SQLite transaction for activation; no separate partial commit.",
+    "calls": [
+      "FN-GEN-05"
+    ]
+  }
+]

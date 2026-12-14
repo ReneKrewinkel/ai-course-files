@@ -1,0 +1,106 @@
+{
+  "name": "WF-03 — RAG fixture",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "d252e838-6150-5e03-a000-9dde1a2bc8aa",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"question\": \"Hoeveel vakantiedagen krijg ik?\",\n      \"limit\": 3\n    }\n  }\n];"
+      },
+      "id": "81f36ceb-49cc-5693-af58-6d57445b0da7",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "RAG service",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/rag",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "96b60c71-6520-59a4-b71a-deb692cfae69",
+      "position": [
+        520,
+        300
+      ]
+    },
+    {
+      "name": "Valideer RAG output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const output = [];\nfor (const item of $input.all()) {\n    const { result, sources, mode, tokens } = item.json;\n    if (!result || !Array.isArray(sources) || !Array.isArray(result.sources) || typeof result.answer !== 'string' || !result.answer.trim()) throw new Error('INVALID_RAG_RESULT');\n    const allowed = new Set(sources.map(s => s.reference));\n    if (new Set(result.sources).size !== result.sources.length || !result.sources.every(id => allowed.has(id))) throw new Error('INVALID_SOURCE_REFERENCE');\n    if (result.status === 'answered' && !result.sources.length) throw new Error('MISSING_SOURCE');\n    if (result.status === 'insufficient_context' && result.sources.length) throw new Error('UNEXPECTED_SOURCE');\n    if (!['answered','insufficient_context'].includes(result.status)) throw new Error('INVALID_STATUS');\n    output.push({json:{status:result.status,answer:result.answer,sourceReferences:result.sources,sourceDetails:sources.filter(s=>result.sources.includes(s.reference)),tokens,mode,structureValidated:true,factualReview:'REQUIRED'}});\n}\nreturn output;"
+      },
+      "id": "db5ce516-a726-5e8e-bc56-271b92cd6335",
+      "position": [
+        780,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "RAG service",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RAG service": {
+      "main": [
+        [
+          {
+            "node": "Valideer RAG output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

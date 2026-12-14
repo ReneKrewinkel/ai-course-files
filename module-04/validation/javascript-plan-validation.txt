@@ -1,0 +1,6 @@
+
+> module-04-decomposition@1.0.0 validate
+> node validate-plan.js
+
+PLAN STRUCTURE OK: 42 requirements, 50 issues, 64 functions
+Coverage is planned; no product test or human approval is implied.

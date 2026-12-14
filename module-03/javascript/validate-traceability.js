@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+const read=name=>JSON.parse(readFileSync(new URL('../'+name,import.meta.url),'utf8'));
+const requirements=read('requirements.json'), tests=read('test-cases.json');
+const covered=new Set(tests.map(t=>t.requirement));
+const missing=requirements.filter(r=>!covered.has(r.id));
+console.log('Requirements:',requirements.length);
+console.log('Met testscenario:',requirements.length-missing.length);
+console.log('Traceability coverage:',(requirements.length?(requirements.length-missing.length)/requirements.length*100:0).toFixed(2)+'%');
+for(const r of missing) console.log('Ontbrekend testscenario:',r.id);
+if(missing.length) process.exitCode=1;

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "TC-001",
+    "requirement": "FR-001",
+    "status": "NOT_EXECUTED",
+    "objective": "Vraag ontvangen"
+  },
+  {
+    "id": "TC-002",
+    "requirement": "FR-002",
+    "status": "NOT_EXECUTED",
+    "objective": "Gebruikersvraag valideren"
+  },
+  {
+    "id": "TC-003",
+    "requirement": "FR-003",
+    "status": "NOT_EXECUTED",
+    "objective": "Document toevoegen"
+  },
+  {
+    "id": "TC-004",
+    "requirement": "FR-004",
+    "status": "NOT_EXECUTED",
+    "objective": "Document wijzigen"
+  },
+  {
+    "id": "TC-005",
+    "requirement": "FR-005",
+    "status": "NOT_EXECUTED",
+    "objective": "Document verwijderen"
+  },
+  {
+    "id": "TC-006",
+    "requirement": "FR-006",
+    "status": "NOT_EXECUTED",
+    "objective": "Document in chunks verdelen"
+  },
+  {
+    "id": "TC-007",
+    "requirement": "FR-007",
+    "status": "NOT_EXECUTED",
+    "objective": "Embeddings genereren"
+  },
+  {
+    "id": "TC-008",
+    "requirement": "FR-008",
+    "status": "NOT_EXECUTED",
+    "objective": "Relevante toegestane fragmenten zoeken"
+  },
+  {
+    "id": "TC-009",
+    "requirement": "FR-009",
+    "status": "NOT_EXECUTED",
+    "objective": "Context samenstellen"
+  },
+  {
+    "id": "TC-010",
+    "requirement": "FR-010",
+    "status": "NOT_EXECUTED",
+    "objective": "Antwoord op basis van context genereren"
+  },
+  {
+    "id": "TC-011",
+    "requirement": "FR-011",
+    "status": "NOT_EXECUTED",
+    "objective": "Bronnen vermelden"
+  },
+  {
+    "id": "TC-012",
+    "requirement": "FR-012",
+    "status": "NOT_EXECUTED",
+    "objective": "Onvoldoende informatie signaleren"
+  },
+  {
+    "id": "TC-013",
+    "requirement": "FR-013",
+    "status": "NOT_EXECUTED",
+    "objective": "Antwoord valideren"
+  },
+  {
+    "id": "TC-014",
+    "requirement": "FR-014",
+    "status": "NOT_EXECUTED",
+    "objective": "Herindexering ondersteunen"
+  },
+  {
+    "id": "TC-015",
+    "requirement": "FR-015",
+    "status": "NOT_EXECUTED",
+    "objective": "REST API aanbieden"
+  },
+  {
+    "id": "TC-016",
+    "requirement": "FR-016",
+    "status": "NOT_EXECUTED",
+    "objective": "Identiteit en rechten controleren"
+  },
+  {
+    "id": "TC-017",
+    "requirement": "FR-017",
+    "status": "NOT_EXECUTED",
+    "objective": "Systeemgebeurtenissen registreren"
+  },
+  {
+    "id": "TC-018",
+    "requirement": "FR-018",
+    "status": "NOT_EXECUTED",
+    "objective": "Indexeringsstatus aanbieden"
+  },
+  {
+    "id": "TC-NFR-001",
+    "requirement": "NFR-001",
+    "status": "NOT_EXECUTED",
+    "objective": "Vector retrieval p95 maximaal 2 seconden"
+  },
+  {
+    "id": "TC-NFR-002",
+    "requirement": "NFR-002",
+    "status": "NOT_EXECUTED",
+    "objective": "Volledig antwoord p95 maximaal 15 seconden"
+  },
+  {
+    "id": "TC-NFR-003",
+    "requirement": "NFR-003",
+    "status": "NOT_EXECUTED",
+    "objective": "Minimaal 10.000 chunks ondersteunen"
+  },
+  {
+    "id": "TC-NFR-004",
+    "requirement": "NFR-004",
+    "status": "NOT_EXECUTED",
+    "objective": "Geen API-keys in broncode"
+  },
+  {
+    "id": "TC-NFR-005",
+    "requirement": "NFR-005",
+    "status": "NOT_EXECUTED",
+    "objective": "Geen ongeautoriseerde documentwijzigingen"
+  },
+  {
+    "id": "TC-NFR-006",
+    "requirement": "NFR-006",
+    "status": "NOT_EXECUTED",
+    "objective": "Alleen goedgekeurde externe AI-verwerking"
+  },
+  {
+    "id": "TC-NFR-007",
+    "requirement": "NFR-007",
+    "status": "NOT_EXECUTED",
+    "objective": "Afgebakende componentverantwoordelijkheden"
+  },
+  {
+    "id": "TC-NFR-008",
+    "requirement": "NFR-008",
+    "status": "NOT_EXECUTED",
+    "objective": "Automatische tests voor kritieke logica"
+  },
+  {
+    "id": "TC-NFR-009",
+    "requirement": "NFR-009",
+    "status": "NOT_EXECUTED",
+    "objective": "Gecontroleerde externe fouten"
+  },
+  {
+    "id": "TC-NFR-010",
+    "requirement": "NFR-010",
+    "status": "NOT_EXECUTED",
+    "objective": "Gelijk extern API-contract in JS en Python"
+  },
+  {
+    "id": "TC-NFR-011",
+    "requirement": "NFR-011",
+    "status": "NOT_EXECUTED",
+    "objective": "Request-ID voor iedere aanvraag"
+  },
+  {
+    "id": "TC-NFR-012",
+    "requirement": "NFR-012",
+    "status": "NOT_EXECUTED",
+    "objective": "Geen ongecontroleerde duplicaten na herindexering"
+  },
+  {
+    "id": "TC-NFR-013",
+    "requirement": "NFR-013",
+    "status": "NOT_EXECUTED",
+    "objective": "Gedocumenteerde herstelprocedure"
+  },
+  {
+    "id": "TC-NFR-014",
+    "requirement": "NFR-014",
+    "status": "NOT_EXECUTED",
+    "objective": "Vastgelegde retrieval- en generatie-evaluatie"
+  },
+  {
+    "id": "TC-SEC-001",
+    "requirement": "SEC-001",
+    "status": "NOT_EXECUTED",
+    "objective": "Beschermde endpoints authenticeren"
+  },
+  {
+    "id": "TC-SEC-002",
+    "requirement": "SEC-002",
+    "status": "NOT_EXECUTED",
+    "objective": "Permissions controleren voor acties"
+  },
+  {
+    "id": "TC-SEC-003",
+    "requirement": "SEC-003",
+    "status": "NOT_EXECUTED",
+    "objective": "Alleen toegestane actieve documentversies ophalen"
+  },
+  {
+    "id": "TC-SEC-004",
+    "requirement": "SEC-004",
+    "status": "NOT_EXECUTED",
+    "objective": "Documenten als onvertrouwde data behandelen"
+  },
+  {
+    "id": "TC-SEC-005",
+    "requirement": "SEC-005",
+    "status": "NOT_EXECUTED",
+    "objective": "Geen API-keys in prompts, output of logs"
+  },
+  {
+    "id": "TC-SEC-006",
+    "requirement": "SEC-006",
+    "status": "NOT_EXECUTED",
+    "objective": "Geen gegenereerde code uitvoeren"
+  },
+  {
+    "id": "TC-SEC-007",
+    "requirement": "SEC-007",
+    "status": "NOT_EXECUTED",
+    "objective": "Goedgekeurd gegevensbeleid volgen"
+  },
+  {
+    "id": "TC-SEC-008",
+    "requirement": "SEC-008",
+    "status": "NOT_EXECUTED",
+    "objective": "Request- en gebruikslimieten afdwingen"
+  },
+  {
+    "id": "TC-SEC-009",
+    "requirement": "SEC-009",
+    "status": "NOT_EXECUTED",
+    "objective": "Auditgebeurtenissen registreren"
+  },
+  {
+    "id": "TC-SEC-010",
+    "requirement": "SEC-010",
+    "status": "NOT_EXECUTED",
+    "objective": "Geen geheimen of stack traces in gebruikersfouten"
+  }
+]

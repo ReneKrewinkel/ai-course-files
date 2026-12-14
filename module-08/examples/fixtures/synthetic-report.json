@@ -1,0 +1,22 @@
+{
+  "skillId": "S12",
+  "revision": "EXERCISE-001",
+  "results": [
+    {
+      "gateId": "S12-G01",
+      "status": "PASS",
+      "method": "SYNTHETIC sample command, not executed evidence",
+      "observed": "SYNTHETIC sample: 3 expected chunks",
+      "artifact": "SYNTHETIC-example.txt",
+      "revision": "EXERCISE-001"
+    },
+    {
+      "gateId": "S12-G02",
+      "status": "NOT_APPLICABLE",
+      "method": "Exercise scope",
+      "observed": "Pure chunking only; no embedding operation in this exercise.",
+      "artifact": "exercise-scope.json",
+      "revision": "EXERCISE-001"
+    }
+  ]
+}

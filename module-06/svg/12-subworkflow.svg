@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="272pt" height="449pt"
+ viewBox="0.00 0.00 272.46 448.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 424.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-424.48 247.98,-424.48 247.98,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="111" y="-380" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">WF&#45;12B / Hergebruik</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M168.5,-370C168.5,-370 117.5,-370 117.5,-370 111.5,-370 105.5,-364 105.5,-358 105.5,-358 105.5,-338 105.5,-338 105.5,-332 111.5,-326 117.5,-326 117.5,-326 168.5,-326 168.5,-326 174.5,-326 180.5,-332 180.5,-338 180.5,-338 180.5,-358 180.5,-358 180.5,-364 174.5,-370 168.5,-370"/>
+<text text-anchor="middle" x="143" y="-351.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Caller</text>
+<text text-anchor="middle" x="143" y="-338.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">WF&#45;12B</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M211.5,-289C211.5,-289 74.5,-289 74.5,-289 68.5,-289 62.5,-283 62.5,-277 62.5,-277 62.5,-257 62.5,-257 62.5,-251 68.5,-245 74.5,-245 74.5,-245 211.5,-245 211.5,-245 217.5,-245 223.5,-251 223.5,-257 223.5,-257 223.5,-277 223.5,-277 223.5,-283 217.5,-289 211.5,-289"/>
+<text text-anchor="middle" x="143" y="-270.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Execute Sub&#45;workflow</text>
+<text text-anchor="middle" x="143" y="-257.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Wacht op resultaat</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M143,-325.83C143,-316.62 143,-305.7 143,-295.85"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="145.28,-295.73 143,-289.23 140.73,-295.73 145.28,-295.73"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M156,-208C156,-208 12,-208 12,-208 6,-208 0,-202 0,-196 0,-196 0,-176 0,-176 0,-170 6,-164 12,-164 12,-164 156,-164 156,-164 162,-164 168,-170 168,-176 168,-176 168,-196 168,-196 168,-202 162,-208 156,-208"/>
+<text text-anchor="middle" x="84" y="-189.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">WF&#45;12</text>
+<text text-anchor="middle" x="84" y="-176.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Trigger vanuit workflow</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M127.19,-244.83C120.05,-235.27 111.53,-223.86 103.95,-213.72"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="105.57,-212.08 99.85,-208.23 101.92,-214.8 105.57,-212.08"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M151.5,-117C151.5,-117 40.5,-117 40.5,-117 34.5,-117 28.5,-111 28.5,-105 28.5,-105 28.5,-85 28.5,-85 28.5,-79 34.5,-73 40.5,-73 40.5,-73 151.5,-73 151.5,-73 157.5,-73 163.5,-79 163.5,-85 163.5,-85 163.5,-105 163.5,-105 163.5,-111 157.5,-117 151.5,-117"/>
+<text text-anchor="middle" x="96" y="-98.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Normalize service</text>
+<text text-anchor="middle" x="96" y="-85.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">POST /normalize</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M86.84,-163.91C88.46,-151.91 90.51,-136.75 92.25,-123.79"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="94.52,-123.99 93.13,-117.25 90.01,-123.39 94.52,-123.99"/>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M197,-36C197,-36 101,-36 101,-36 95,-36 89,-30 89,-24 89,-24 89,-12 89,-12 89,-6 95,0 101,0 101,0 197,0 197,0 203,0 209,-6 209,-12 209,-12 209,-24 209,-24 209,-30 203,-36 197,-36"/>
+<text text-anchor="middle" x="149" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Resultaat terug</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M111.05,-72.71C117.97,-62.92 126.18,-51.3 133.19,-41.37"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="135.05,-42.68 136.94,-36.06 131.34,-40.06 135.05,-42.68"/>
+</g>
+<!-- e&#45;&gt;b -->
+<g id="edge5" class="edge">
+<title>e&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" stroke-dasharray="5,2" d="M159.1,-36.38C164.55,-46.67 170.8,-60.17 174,-73 178.97,-92.96 185.14,-186.47 179,-208 175.88,-218.95 170.03,-229.85 163.94,-239.19"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="161.91,-238.14 160.14,-244.8 165.67,-240.69 161.91,-238.14"/>
+<text text-anchor="middle" x="197.5" y="-138" font-family="DejaVu Sans" font-size="10.00">Return</text>
+</g>
+</g>
+</svg>

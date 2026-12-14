@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1202" height="427" viewBox="0 0 1202 427" role="img"><title>ASD-PRN · Principal</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#315b75"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="24" y="33" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#20272d" text-anchor="start">ASD-PRN · Principal</text>
+<text x="24" y="55" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52616b" text-anchor="start">Geverifieerde identiteit en toegestane acties · PROPOSED · vier verticale lanes</text>
+<rect x="18" y="76" width="278" height="301" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="18" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="157.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">View</text>
+<text x="32" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">Niet van toepassing — deze entiteit</text>
+<text x="32" y="156.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">heeft geen verantwoordelijkheid in deze</text>
+<text x="32" y="172.4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">lane.</text>
+<rect x="314" y="76" width="278" height="301" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="314" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="453.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Controller</text>
+<rect x="610" y="76" width="278" height="301" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="610" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="749.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Business Logic</text>
+<rect x="906" y="76" width="278" height="301" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="906" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="1045.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Model</text>
+<rect x="322" y="124" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="332" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-PRN-01 · CMP-002</text>
+<text x="332" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">resolvePrincipal</text>
+<text x="332" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Credentials uit HTTP-laag</text>
+<text x="332" y="196" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: VerifiedPrincipal of 401</text>
+<text x="332" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-PRN-04</text>
+<rect x="618" y="124" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-PRN-02 · CMP-003</text>
+<text x="628" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">authorizeAction</text>
+<text x="628" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: VerifiedPrincipal, permission, scope</text>
+<text x="628" y="196" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Allow/deny</text>
+<text x="628" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: —</text>
+<rect x="618" y="246" width="262" height="125" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="263" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-PRN-03 · CMP-003</text>
+<text x="628" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">authorizeExternalProcessing</text>
+<text x="628" y="300" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: VerifiedPrincipal/service actor,</text>
+<text x="628" y="315" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">gegevensklasse, providerprofiel, policy</text>
+<text x="628" y="333" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Goedgekeurde egress of deny</text>
+<text x="628" y="351" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: —</text>
+<rect x="914" y="124" width="262" height="110" rx="4" fill="#edf4f0" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="924" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-PRN-04 · CMP-002</text>
+<text x="924" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">verifyCredentials</text>
+<text x="924" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Credentials</text>
+<text x="924" y="196" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Geverifieerde claims</text>
+<text x="924" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: —</text>
+<text x="24" y="395" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS = functionele relaties, geen uitvoeringsvolgorde. ID’s uit andere ASD’s zijn expliciete delegaties. Gestippelde pijlen illustreren enkele relaties tussen aangrenzende lanes; de volledige</text>
+<text x="24" y="409" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">relatie staat per blok.</text>
+</svg>

@@ -1,0 +1,151 @@
+{
+  "id": "S08",
+  "name": "identity-authorization",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "project",
+  "dependencies": [
+    "S03"
+  ],
+  "activation": "Bij authenticatie, principal resolution, documentpermissions of server-side scope checks.",
+  "objective": "Gebruik alleen geverifieerde identiteit en server-side scopes.",
+  "inputs": [
+    "Verified credential source",
+    "Approved identity and role model",
+    "Current server-side scope"
+  ],
+  "outputs": [
+    "VerifiedPrincipal or controlled denial",
+    "Authorization decision",
+    "Negative test evidence"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S08-R01",
+      "level": "MUST",
+      "text": "Resolve identity from the approved trusted adapter; never derive a user role from request body or model output."
+    },
+    {
+      "id": "S08-R02",
+      "level": "MUST",
+      "text": "Compute and re-check effective document scope server-side, including active-version constraints."
+    },
+    {
+      "id": "S08-R03",
+      "level": "MUST",
+      "text": "Refuse expired, forged or missing claims; distinguish missing authentication from insufficient rights according to contract."
+    },
+    {
+      "id": "S08-R04",
+      "level": "MUST NOT",
+      "text": "Select an identity provider while Q-001 is open."
+    },
+    {
+      "id": "S08-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S08-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Q-001 or another applicable identity decision is still open.",
+    "Verified claims or current server-side permissions are unavailable.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S08-G01",
+      "name": "Identity",
+      "criterion": "Unverified, missing and expired credentials are denied.",
+      "evidence": "Show synthetic credential fixtures and results."
+    },
+    {
+      "id": "S08-G02",
+      "name": "Scope",
+      "criterion": "Unauthorized document/version access is rejected before use.",
+      "evidence": "Show stale/admin-only fixtures and absence of leaked payload."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-002",
+      "ISS-003",
+      "ISS-006",
+      "ISS-011",
+      "ISS-012",
+      "ISS-021",
+      "ISS-045",
+      "ISS-047"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-001",
+      "FR-002",
+      "FR-004",
+      "FR-005",
+      "FR-007",
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "NFR-005",
+      "NFR-006",
+      "NFR-010",
+      "NFR-012",
+      "NFR-014",
+      "SEC-001",
+      "SEC-002",
+      "SEC-003",
+      "SEC-004",
+      "SEC-006",
+      "SEC-007",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "candidateId": "S08"
+  },
+  "example": "ISS-002 is a design decision about provider and claims; no Skill may choose a provider implicitly."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "S19",
+  "name": "n8n-orchestration",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [
+    "S03",
+    "S04",
+    "S11"
+  ],
+  "activation": "Bij n8n workflow-ontwerp, nodes, error flows, approval gates en deploymentvoorstellen.",
+  "objective": "Maak begrensde workflows met gecontroleerde fouten.",
+  "inputs": [
+    "Workflow contract and ID",
+    "Expected data shape and retry limit",
+    "Authorized credentials, scopes and approval decision"
+  ],
+  "outputs": [
+    "Inactive workflow proposal",
+    "Workflow tests and stop conditions",
+    "Reviewable export without secrets"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S19-R01",
+      "level": "MUST",
+      "text": "Match trigger, input/output, branches and service calls to the approved workflow contract. Keep deterministic validation in code or explicit nodes."
+    },
+    {
+      "id": "S19-R02",
+      "level": "MUST",
+      "text": "Set explicit timeouts/retries/stop conditions; verify idempotency before replaying a potentially mutating request."
+    },
+    {
+      "id": "S19-R03",
+      "level": "MUST",
+      "text": "Keep workflows inactive until separately authorized; human approval must bind actor, scope, revision/digest and expiry. Never embed credentials in exports."
+    },
+    {
+      "id": "S19-R04",
+      "level": "MUST NOT",
+      "text": "Activate a production workflow or run an unbounded agent loop."
+    },
+    {
+      "id": "S19-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S19-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Contract, external permission, retry safety or required human approval is missing.",
+    "The attempt limit, timeout or approval expiry is reached.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S19-G01",
+      "name": "Flow",
+      "criterion": "Positive and negative branches, retry cap and stop paths are testable.",
+      "evidence": "Show workflow fixture results and actual n8n runtime results separately."
+    },
+    {
+      "id": "S19-G02",
+      "name": "Approval",
+      "criterion": "Missing, expired or scope-mismatched approvals block execution.",
+      "evidence": "Show approval denial fixtures and export review."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [],
+    "languageConditional": false,
+    "requirementIds": [],
+    "candidateId": "S19"
+  },
+  "example": "WF-08 is a proposed orchestrator. Offline simulations do not prove n8n execution or grant production permission."
+}

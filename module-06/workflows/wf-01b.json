@@ -1,0 +1,138 @@
+{
+  "name": "WF-01B — Loop Over Items",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "e824515d-7580-5f48-bbe7-d372520f2038",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"question\": \"vakantiedagen\"\n    }\n  },\n  {\n    \"json\": {\n      \"question\": \"opleidingsbudget\"\n    }\n  },\n  {\n    \"json\": {\n      \"question\": \"qxznonexistent\"\n    }\n  }\n];"
+      },
+      "id": "28c3e642-b2de-5a3b-b16b-630306855156",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Loop Over Items",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        520,
+        300
+      ],
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "97cc1465-1c44-58a4-a7de-551cdf20a5de"
+    },
+    {
+      "name": "Per item ophalen",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/rag",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "position": [
+        780,
+        450
+      ],
+      "id": "0d0780e6-0a08-5aa8-92ed-bba03c0da2f1"
+    },
+    {
+      "name": "Loop result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(item=>({json:{status:item.json.result.status,mode:item.json.mode}}));"
+      },
+      "position": [
+        1040,
+        150
+      ],
+      "id": "bafd59aa-d3d7-5a0b-b3ea-d9c2815c20c5"
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "Loop result",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Per item ophalen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Per item ophalen": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

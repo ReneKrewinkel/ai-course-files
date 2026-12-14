@@ -1,0 +1,8 @@
+{
+  "server": "knowledge-fixture",
+  "tool": "search_knowledge",
+  "arguments": {
+    "query": "Hoeveel vakantiedagen?",
+    "limit": 3
+  }
+}

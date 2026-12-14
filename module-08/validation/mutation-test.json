@@ -1,0 +1,26 @@
+[
+  {
+    "command": [
+      "node",
+      "examples/javascript/validate-library.mjs"
+    ],
+    "exitCode": 1,
+    "status": "BLOCKED",
+    "errors": [
+      "REVISION_DIGEST",
+      "RULE_MISMATCH:S12-R02"
+    ]
+  },
+  {
+    "command": [
+      "python",
+      "examples/python/validate_library.py"
+    ],
+    "exitCode": 1,
+    "status": "BLOCKED",
+    "errors": [
+      "REVISION_DIGEST",
+      "RULE_MISMATCH:S12-R02"
+    ]
+  }
+]

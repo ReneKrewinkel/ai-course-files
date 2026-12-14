@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {chunkText} from './chunker.js';
+import {validateResponse} from './response-validator.js';
+import {buildContext} from './context-builder.js';
+assert.deepEqual(chunkText('ABCDEFGHIJ',4,1),['ABCD','DEFG','GHIJ']);
+assert.deepEqual(chunkText('',4,1),[]);
+assert.deepEqual(chunkText('😀AB',2,0),['😀A','B']);
+assert.throws(()=>chunkText('abc',4,4));
+const sources=buildContext([{source:'a.md',chunk:1,text:'1500 euro'}]);
+assert.ok(validateResponse({status:'answered',answer:'1500 euro',sources:['S1']},sources));
+assert.equal(validateResponse({status:'answered',answer:'1500 euro',sources:['S9']},sources),false);
+assert.ok(validateResponse({status:'insufficient_context',answer:'Onbekend',sources:[]},sources));
+assert.equal(validateResponse({status:'answered',answer:'x',sources:[]},sources),false);

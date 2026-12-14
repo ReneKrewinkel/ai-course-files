@@ -1,0 +1,75 @@
+{
+  "name": "WF-00 — Eerste workflow",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "3d57fb28-7bc3-5f3f-ad16-596699830b65",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"question\": \"  Wat is RAG?  \",\n      \"limit\": 3\n    }\n  },\n  {\n    \"json\": {\n      \"question\": \"  \",\n      \"limit\": 3\n    }\n  },\n  {\n    \"json\": {\n      \"question\": \"Wat is Qdrant?\",\n      \"limit\": 7\n    }\n  }\n];"
+      },
+      "id": "3271b050-f61a-5dd1-9934-edca0865d9bc",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Normaliseer items",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(item => {\n    const q = item.json.question;\n    const limit = item.json.limit === undefined ? 3 : item.json.limit;\n    const valid = typeof q === 'string' && q.trim().length > 0 && [...q].length <= 1000 && Number.isInteger(limit) && limit >= 1 && limit <= 6;\n    return {json:{question:valid?q.trim():null,limit:valid?limit:null,valid}};\n});"
+      },
+      "id": "6fd5efa1-25ce-5d59-b4fe-752b77e7b1a7",
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "Normaliseer items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {checkSkill,checkGraph,reviewEvidence,previewSearch,chunkText,checkEmbedding} from './lab.mjs';
+const read=p=>readFileSync(new URL('../../'+p,import.meta.url),'utf8');
+const load=p=>JSON.parse(read(p));
+const schema=load('reference/skill-contract.schema.json');
+const tools=load('baseline/module-06/reference/mcp-tools.json');
+const cases=load('examples/fixtures/cases.json');
+const handlers={skill:(...a)=>checkSkill(...a,schema),graph:checkGraph,evidence:reviewEvidence,tool:(...a)=>previewSearch(...a,tools),chunk:(...a)=>{try{return chunkText(...a)}catch(e){return {error:e.message}}},embedding:checkEmbedding};
+for(const c of cases)test(c.name,()=>{const actual=handlers[c.op](...c.args);if(c.contains){for(const x of c.expected)assert.ok(actual.includes(x),JSON.stringify(actual));}else assert.deepEqual(actual,c.expected);});
+for(const rec of load('reference/skill-library.json'))test('Library '+rec.id,()=>assert.deepEqual(checkSkill(read(rec.path),load(rec.contract),rec.name,schema),[]));

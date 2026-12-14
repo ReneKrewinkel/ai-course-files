@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="411pt" height="352pt"
+ viewBox="0.00 0.00 410.96 351.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 327.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-327.48 386.48,-327.48 386.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="141.5" y="-283" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">Workflow versus execution</text>
+<!-- w -->
+<g id="node1" class="node">
+<title>w</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M313,-273C313,-273 169,-273 169,-273 163,-273 157,-267 157,-261 157,-261 157,-241 157,-241 157,-235 163,-229 169,-229 169,-229 313,-229 313,-229 319,-229 325,-235 325,-241 325,-241 325,-261 325,-261 325,-267 319,-273 313,-273"/>
+<text text-anchor="middle" x="241" y="-254.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Workflow</text>
+<text text-anchor="middle" x="241" y="-241.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Definitie en instellingen</text>
+</g>
+<!-- e1 -->
+<g id="node2" class="node">
+<title>e1</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M218.5,-194C218.5,-194 143.5,-194 143.5,-194 137.5,-194 131.5,-188 131.5,-182 131.5,-182 131.5,-162 131.5,-162 131.5,-156 137.5,-150 143.5,-150 143.5,-150 218.5,-150 218.5,-150 224.5,-150 230.5,-156 230.5,-162 230.5,-162 230.5,-182 230.5,-182 230.5,-188 224.5,-194 218.5,-194"/>
+<text text-anchor="middle" x="181" y="-175.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Execution A</text>
+<text text-anchor="middle" x="181" y="-162.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Input 1</text>
+</g>
+<!-- w&#45;&gt;e1 -->
+<g id="edge1" class="edge">
+<title>w&#45;&gt;e1</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M224.6,-228.96C217.46,-219.79 209.01,-208.95 201.46,-199.26"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="203.17,-197.74 197.38,-194.02 199.58,-200.54 203.17,-197.74"/>
+</g>
+<!-- e2 -->
+<g id="node3" class="node">
+<title>e2</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M339.5,-194C339.5,-194 264.5,-194 264.5,-194 258.5,-194 252.5,-188 252.5,-182 252.5,-182 252.5,-162 252.5,-162 252.5,-156 258.5,-150 264.5,-150 264.5,-150 339.5,-150 339.5,-150 345.5,-150 351.5,-156 351.5,-162 351.5,-162 351.5,-182 351.5,-182 351.5,-188 345.5,-194 339.5,-194"/>
+<text text-anchor="middle" x="302" y="-175.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Execution B</text>
+<text text-anchor="middle" x="302" y="-162.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Input 2</text>
+</g>
+<!-- w&#45;&gt;e2 -->
+<g id="edge2" class="edge">
+<title>w&#45;&gt;e2</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M257.67,-228.96C264.93,-219.79 273.52,-208.95 281.2,-199.26"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="283.1,-200.52 285.35,-194.02 279.53,-197.7 283.1,-200.52"/>
+</g>
+<!-- s1 -->
+<g id="node4" class="node">
+<title>s1</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M211,-115C211,-115 151,-115 151,-115 145,-115 139,-109 139,-103 139,-103 139,-83 139,-83 139,-77 145,-71 151,-71 151,-71 211,-71 211,-71 217,-71 223,-77 223,-83 223,-83 223,-103 223,-103 223,-109 217,-115 211,-115"/>
+<text text-anchor="middle" x="181" y="-96.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">SUCCESS</text>
+<text text-anchor="middle" x="181" y="-83.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Output A</text>
+</g>
+<!-- e1&#45;&gt;s1 -->
+<g id="edge3" class="edge">
+<title>e1&#45;&gt;s1</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M181,-149.96C181,-141.22 181,-130.95 181,-121.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="183.28,-121.52 181,-115.02 178.73,-121.52 183.28,-121.52"/>
+</g>
+<!-- s2 -->
+<g id="node5" class="node">
+<title>s2</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M325,-115C325,-115 279,-115 279,-115 273,-115 267,-109 267,-103 267,-103 267,-83 267,-83 267,-77 273,-71 279,-71 279,-71 325,-71 325,-71 331,-71 337,-77 337,-83 337,-83 337,-103 337,-103 337,-109 331,-115 325,-115"/>
+<text text-anchor="middle" x="302" y="-96.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">FAILED</text>
+<text text-anchor="middle" x="302" y="-83.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Fout B</text>
+</g>
+<!-- e2&#45;&gt;s2 -->
+<g id="edge4" class="edge">
+<title>e2&#45;&gt;s2</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M302,-149.96C302,-141.22 302,-130.95 302,-121.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="304.28,-121.52 302,-115.02 299.73,-121.52 304.28,-121.52"/>
+</g>
+<!-- note -->
+<g id="node6" class="node">
+<title>note</title>
+<path fill="lightgrey" stroke="transparent" stroke-width="1.1" d="M350,-36C350,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 350,0 350,0 356,0 362,-6 362,-12 362,-12 362,-24 362,-24 362,-30 356,-36 350,-36"/>
+<text text-anchor="middle" x="181" y="-15.5" font-family="DejaVu Sans" font-size="10.00" fill="#59616a">Een geslaagde execution bewijst alleen het gedrag in die uitvoering.</text>
+</g>
+</g>
+</svg>

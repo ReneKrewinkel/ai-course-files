@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="447pt" height="281pt"
+ viewBox="0.00 0.00 446.96 280.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 256.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-256.48 422.48,-256.48 422.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="199" y="-212" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">Zelfde contract, andere implementatie</text>
+<!-- n -->
+<g id="node1" class="node">
+<title>n</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M183.25,-202C183.25,-202 70.25,-202 70.25,-202 64.25,-202 58.25,-196 58.25,-190 58.25,-190 58.25,-170 58.25,-170 58.25,-164 64.25,-158 70.25,-158 70.25,-158 183.25,-158 183.25,-158 189.25,-158 195.25,-164 195.25,-170 195.25,-170 195.25,-190 195.25,-190 195.25,-196 189.25,-202 183.25,-202"/>
+<text text-anchor="middle" x="126.75" y="-183.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">n8n HTTP Request</text>
+<text text-anchor="middle" x="126.75" y="-170.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">POST /normalize</text>
+</g>
+<!-- j -->
+<g id="node2" class="node">
+<title>j</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M180.25,-123C180.25,-123 77.25,-123 77.25,-123 71.25,-123 65.25,-117 65.25,-111 65.25,-111 65.25,-91 65.25,-91 65.25,-85 71.25,-79 77.25,-79 77.25,-79 180.25,-79 180.25,-79 186.25,-79 192.25,-85 192.25,-91 192.25,-91 192.25,-111 192.25,-111 192.25,-117 186.25,-123 180.25,-123"/>
+<text text-anchor="middle" x="128.75" y="-104.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">JavaScript</text>
+<text text-anchor="middle" x="128.75" y="-91.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">service&#45;core.mjs</text>
+</g>
+<!-- n&#45;&gt;j -->
+<g id="edge1" class="edge">
+<title>n&#45;&gt;j</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M127.3,-157.96C127.52,-149.22 127.79,-138.95 128.03,-129.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="130.31,-129.57 128.2,-123.02 125.76,-129.45 130.31,-129.57"/>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M324.75,-123C324.75,-123 226.75,-123 226.75,-123 220.75,-123 214.75,-117 214.75,-111 214.75,-111 214.75,-91 214.75,-91 214.75,-85 220.75,-79 226.75,-79 226.75,-79 324.75,-79 324.75,-79 330.75,-79 336.75,-85 336.75,-91 336.75,-91 336.75,-111 336.75,-111 336.75,-117 330.75,-123 324.75,-123"/>
+<text text-anchor="middle" x="275.75" y="-104.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Python</text>
+<text text-anchor="middle" x="275.75" y="-91.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">service_core.py</text>
+</g>
+<!-- n&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>n&#45;&gt;p</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M167.46,-157.96C186.52,-148.11 209.31,-136.33 229.06,-126.13"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="230.35,-128.02 235.08,-123.02 228.27,-123.98 230.35,-128.02"/>
+</g>
+<!-- r -->
+<g id="node5" class="node">
+<title>r</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M257.25,-44C257.25,-44 146.25,-44 146.25,-44 140.25,-44 134.25,-38 134.25,-32 134.25,-32 134.25,-12 134.25,-12 134.25,-6 140.25,0 146.25,0 146.25,0 257.25,0 257.25,0 263.25,0 269.25,-6 269.25,-12 269.25,-12 269.25,-32 269.25,-32 269.25,-38 263.25,-44 257.25,-44"/>
+<text text-anchor="middle" x="201.75" y="-25.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Vergelijk resultaat</text>
+<text text-anchor="middle" x="201.75" y="-12.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">HTTP + JSON</text>
+</g>
+<!-- j&#45;&gt;r -->
+<g id="edge5" class="edge">
+<title>j&#45;&gt;r</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M148.7,-78.96C157.47,-69.71 167.86,-58.75 177.11,-48.99"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="179.01,-50.3 181.83,-44.02 175.7,-47.17 179.01,-50.3"/>
+</g>
+<!-- p&#45;&gt;r -->
+<g id="edge6" class="edge">
+<title>p&#45;&gt;r</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M255.53,-78.96C246.56,-69.62 235.91,-58.55 226.47,-48.72"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="228.09,-47.13 221.95,-44.02 224.81,-50.28 228.09,-47.13"/>
+</g>
+<!-- c -->
+<g id="node4" class="node">
+<title>c</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M327.75,-202C327.75,-202 229.75,-202 229.75,-202 223.75,-202 217.75,-196 217.75,-190 217.75,-190 217.75,-170 217.75,-170 217.75,-164 223.75,-158 229.75,-158 229.75,-158 327.75,-158 327.75,-158 333.75,-158 339.75,-164 339.75,-170 339.75,-170 339.75,-190 339.75,-190 339.75,-196 333.75,-202 327.75,-202"/>
+<text text-anchor="middle" x="278.75" y="-183.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Contract</text>
+<text text-anchor="middle" x="278.75" y="-170.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">question + limit</text>
+</g>
+<!-- c&#45;&gt;j -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;j</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M237.76,-157.96C218.5,-148.07 195.44,-136.23 175.5,-126"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="176.51,-123.96 169.69,-123.02 174.43,-128.01 176.51,-123.96"/>
+</g>
+<!-- c&#45;&gt;p -->
+<g id="edge4" class="edge">
+<title>c&#45;&gt;p</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M277.93,-157.96C277.59,-149.22 277.19,-138.95 276.83,-129.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="279.1,-129.42 276.57,-123.02 274.55,-129.6 279.1,-129.42"/>
+</g>
+</g>
+</svg>

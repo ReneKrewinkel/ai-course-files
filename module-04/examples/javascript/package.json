@@ -1,0 +1,1 @@
+{"name":"module-04-decomposition","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"test":"node --test","validate":"node validate-plan.js","plan":"node plan.js"}}

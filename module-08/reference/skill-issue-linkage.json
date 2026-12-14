@@ -1,0 +1,2930 @@
+[
+  {
+    "issueId": "ISS-001",
+    "title": "Beoordeel HLD en ADR-baseline",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [],
+    "prerequisiteIssues": [],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-002",
+    "title": "Leg identity provider en claims vast",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [],
+    "prerequisiteIssues": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-001"
+    ],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-003",
+    "title": "Leg gegevensbeleid en AI-profiel vast",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S12",
+        "path": "skills/chunking-embeddings/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [],
+    "prerequisiteIssues": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-002"
+    ],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-004",
+    "title": "Besluit retentie en fysieke cleanup",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [],
+    "prerequisiteIssues": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-003"
+    ],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-005",
+    "title": "Specificeer API-detailcontracten",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [],
+    "prerequisiteIssues": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-007"
+    ],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-006",
+    "title": "Ontwerp leases, CAS en scopecoördinatie",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [],
+    "prerequisiteIssues": [
+      "ISS-001",
+      "ISS-003"
+    ],
+    "openQuestions": [
+      "Q-008"
+    ],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-007",
+    "title": "Stel benchmarkcondities en uitvoeringslimieten vast",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [],
+    "prerequisiteIssues": [
+      "ISS-001",
+      "ISS-003"
+    ],
+    "openQuestions": [
+      "Q-004",
+      "Q-005"
+    ],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-008",
+    "title": "Definieer gedeelde vraag- en foutcontracten",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-005",
+      "ISS-007"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-009",
+    "title": "Configureer veilige provider- en applicatieconfiguratie",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S16",
+        "path": "skills/observability-configuration/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-001",
+      "ISS-003",
+      "ISS-007"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-010",
+    "title": "Implementeer correlatie-ID en foutmapping",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S16",
+        "path": "skills/observability-configuration/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-008",
+      "ISS-009"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-011",
+    "title": "Verifieer identiteit via adapter",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-002",
+      "ISS-008",
+      "ISS-010"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-012",
+    "title": "Controleer permissions en gegevensbeleid",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-003",
+      "ISS-011"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-013",
+    "title": "Bouw minimale auditregistratie",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S16",
+        "path": "skills/observability-configuration/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-009",
+      "ISS-010"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-014",
+    "title": "Definieer metadata schema en transactie-API",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-005",
+      "ISS-006",
+      "ISS-009"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-015",
+    "title": "Sla immutable documentversies veilig op",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-005",
+      "ISS-009",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-016",
+    "title": "Implementeer duurzame jobregistratie en claim",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-006",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-017",
+    "title": "Bouw Document Manager voor toevoegen",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-012",
+      "ISS-013",
+      "ISS-014",
+      "ISS-015",
+      "ISS-016"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-018",
+    "title": "Bouw Document Manager voor wijzigen",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-017"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-019",
+    "title": "Deactiveer document en registreer delete-job",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-004",
+      "ISS-006",
+      "ISS-017"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-020",
+    "title": "Implementeer metadata-overzicht en detail",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-021",
+    "title": "Bepaal toegestane actieve scope",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-006",
+      "ISS-012",
+      "ISS-014",
+      "ISS-019"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-022",
+    "title": "Implementeer chunkText en contracttests",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S12",
+        "path": "skills/chunking-embeddings/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-001"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-023",
+    "title": "Implementeer embeddingadapter",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S12",
+        "path": "skills/chunking-embeddings/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-012"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-024",
+    "title": "Configureer vectorrepository en stabiele point-ID",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-025",
+    "title": "Implementeer scoped vectorquery",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-021",
+      "ISS-024"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-026",
+    "title": "Registreer staging-generaties",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-014",
+      "ISS-016",
+      "ISS-024"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-027",
+    "title": "Verifieer generatie vóór activatie",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-024",
+      "ISS-026"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-028",
+    "title": "Activeer verified generatie met CAS",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-006",
+      "ISS-016",
+      "ISS-021",
+      "ISS-027"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-029",
+    "title": "Bouw ingestion worker",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S12",
+        "path": "skills/chunking-embeddings/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-015",
+      "ISS-016",
+      "ISS-022",
+      "ISS-023",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-013"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-030",
+    "title": "Registreer reindex-job voor bestaande versie",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-018",
+      "ISS-021",
+      "ISS-029"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-031",
+    "title": "Ruim retired en ingetrokken gegevens op",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-004",
+      "ISS-019",
+      "ISS-024",
+      "ISS-028"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-032",
+    "title": "Maak jobstatus raadpleegbaar",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-016",
+      "ISS-029"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-033",
+    "title": "Implementeer documentbeheer- en healthroutes",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-005",
+      "ISS-007",
+      "ISS-010",
+      "ISS-012",
+      "ISS-017",
+      "ISS-018",
+      "ISS-019",
+      "ISS-020",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-034",
+    "title": "Bouw retrievalservice met postfilter",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-021",
+      "ISS-023",
+      "ISS-025"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-035",
+    "title": "Maak begrensde context en bronmapping",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-007"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-036",
+    "title": "Implementeer generationadapter",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S16",
+        "path": "skills/observability-configuration/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-012",
+      "ISS-035"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-037",
+    "title": "Valideer kandidaatantwoord en bron-ID’s",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-035"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-038",
+    "title": "Resolveer publieke bronnen en broninhoud",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-015",
+      "ISS-021",
+      "ISS-035",
+      "ISS-037"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-039",
+    "title": "Orchestreer vraag, antwoord en scopechecks",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-006",
+      "ISS-012",
+      "ISS-013",
+      "ISS-021",
+      "ISS-034",
+      "ISS-035",
+      "ISS-036",
+      "ISS-037",
+      "ISS-038"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-040",
+    "title": "Publiceer vragen- en bronroutes",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-008",
+      "ISS-010",
+      "ISS-011",
+      "ISS-012",
+      "ISS-038",
+      "ISS-039"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-041",
+    "title": "Maak herstelprocedure voor consistente opslag",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-004",
+      "ISS-006",
+      "ISS-014",
+      "ISS-019",
+      "ISS-029",
+      "ISS-031"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-042",
+    "title": "Realiseer retrieval- en generatie-evaluatie",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-007",
+      "ISS-034",
+      "ISS-037",
+      "ISS-039"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-043",
+    "title": "Bouw benchmark harness voor capaciteit en latency",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-007",
+      "ISS-024",
+      "ISS-029",
+      "ISS-039",
+      "ISS-042"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-044",
+    "title": "Controleer architectuur, contractpariteit en testkwaliteit",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-033",
+      "ISS-037",
+      "ISS-040",
+      "ISS-042"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-045",
+    "title": "Verifieer API, identiteit en autorisatie",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-033",
+      "ISS-040",
+      "ISS-044"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-046",
+    "title": "Verifieer document lifecycle en capaciteit",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S09",
+        "path": "skills/document-lifecycle/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S12",
+        "path": "skills/chunking-embeddings/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-029",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032",
+      "ISS-033",
+      "ISS-043"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-047",
+    "title": "Verifieer RAG, bronveiligheid en inhoud",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S07",
+        "path": "skills/rest-schema-contracts/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S08",
+        "path": "skills/identity-authorization/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-038",
+      "ISS-039",
+      "ISS-040",
+      "ISS-042"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-048",
+    "title": "Verifieer audit, security en operationeel herstel",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S10",
+        "path": "skills/persistence-recovery/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S11",
+        "path": "skills/concurrency-idempotency/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S16",
+        "path": "skills/observability-configuration/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-013",
+      "ISS-033",
+      "ISS-039",
+      "ISS-041"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-049",
+    "title": "Verifieer architectuur, prestaties en foutafhandeling",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-041",
+      "ISS-042",
+      "ISS-043",
+      "ISS-044"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  },
+  {
+    "issueId": "ISS-050",
+    "title": "Beoordeel integrale acceptatiebaseline",
+    "originalStatus": "PROPOSED",
+    "selectedDraftSkills": [
+      {
+        "id": "S01",
+        "path": "skills/architecture-boundaries/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S02",
+        "path": "skills/issue-execution-traceability/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S03",
+        "path": "skills/security-data-handling/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S04",
+        "path": "skills/testing-evidence/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S13",
+        "path": "skills/qdrant-vector-repository/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S14",
+        "path": "skills/rag-retrieval-context/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S15",
+        "path": "skills/generation-output-validation/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S17",
+        "path": "skills/evaluation-performance/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S21",
+        "path": "skills/documentation-as-code/SKILL.md",
+        "version": "0.8.0"
+      },
+      {
+        "id": "S20",
+        "path": "skills/git-review/SKILL.md",
+        "version": "0.8.0"
+      }
+    ],
+    "conditionalLanguageSkills": [
+      "S05",
+      "S06"
+    ],
+    "prerequisiteIssues": [
+      "ISS-045",
+      "ISS-046",
+      "ISS-047",
+      "ISS-048",
+      "ISS-049"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED_FOR_REVIEW",
+    "executionAuthorized": false
+  }
+]

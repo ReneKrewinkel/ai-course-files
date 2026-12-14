@@ -1,0 +1,135 @@
+{
+  "id": "S12",
+  "name": "chunking-embeddings",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "project",
+  "dependencies": [
+    "S04"
+  ],
+  "activation": "Bij chunkText, chunk overlap, vectorisatie, embeddingprofiel en dimension checks.",
+  "objective": "Respecteer chunk- en embeddingcontracten.",
+  "inputs": [
+    "Text and chunk parameters",
+    "Approved embedding profile and dimensions",
+    "Selected language and provider adapter"
+  ],
+  "outputs": [
+    "Ordered chunks or valid embedding result",
+    "Boundary tests",
+    "No provider call for pure chunking"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S12-R01",
+      "level": "MUST",
+      "text": "For chunkText, count Unicode codepoints, reject isolated surrogate codepoints, return [] for empty/whitespace input, and reject unsafe/non-integer sizes, non-positive size, negative overlap and overlap >= size. Use Unicode White_Space, skip all-whitespace fragments, preserve other text and stop when the last window reaches the end."
+    },
+    {
+      "id": "S12-R02",
+      "level": "MUST",
+      "text": "Keep the pure chunker free of I/O. For embeddings use the approved adapter/profile and verify dimension and finite numeric values before use."
+    },
+    {
+      "id": "S12-R03",
+      "level": "MUST",
+      "text": "Use the same embedding profile for indexed content and questions; do not change dimensions/model or send confidential data without approval."
+    },
+    {
+      "id": "S12-R04",
+      "level": "MUST NOT",
+      "text": "Use real customer data in course exercises."
+    },
+    {
+      "id": "S12-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S12-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Embedding profile, data permission or required provider credentials are missing for an embedding task.",
+    "Chunk or embedding contract is violated or dimensions do not match.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S12-G01",
+      "name": "Chunk",
+      "criterion": "For size 4 / overlap 1, ABCDEFGHIJ becomes ABCD, DEFG, GHIJ; Unicode and empty inputs follow contract.",
+      "evidence": "Show local positive, negative and boundary unit tests."
+    },
+    {
+      "id": "S12-G02",
+      "name": "Embedding",
+      "criterion": "When applicable, embedding results are finite and match approved dimensions.",
+      "evidence": "Show adapter tests with synthetic vectors; mark live calls separately."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-003",
+      "ISS-022",
+      "ISS-023",
+      "ISS-029",
+      "ISS-046"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-010",
+      "FR-014",
+      "FR-018",
+      "NFR-003",
+      "NFR-006",
+      "NFR-007",
+      "NFR-009",
+      "NFR-012",
+      "SEC-007"
+    ],
+    "candidateId": "S12"
+  },
+  "example": "ISS-022 concerns only pure chunking; ISS-023 concerns the provider adapter. Do not combine them in a single issue."
+}

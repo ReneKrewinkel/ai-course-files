@@ -1,0 +1,80 @@
+{
+  "name": "WF-02 — Documentindexering fixture",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "77967de0-b7de-5fb5-ad21-f2ec7fa6383d",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"documentId\": \"02\",\n      \"revision\": 2,\n      \"text\": \"# Vakantiedagen\\n\\nIedere voltijdmedewerker heeft recht op 30 vakantiedagen per kalenderjaar. Volgens de fictieve regeling mogen medewerkers maximaal 5 vakantiedagen meenemen. Aanvragen gaan via het HR-portaal.\",\n      \"requestId\": \"demo-holidays-v2\"\n    }\n  }\n];"
+      },
+      "id": "d7a44637-d627-5043-9799-6bbe29a7f8ef",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Indexeer versie",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/index",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "cbc6304e-75c1-595a-8433-e480fdec849e",
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "Indexeer versie",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,502 @@
+TAP version 13
+# Subtest: Valid course skill
+ok 1 - Valid course skill
+  ---
+  duration_ms: 4.855464
+  type: 'test'
+  ...
+# Subtest: Missing header
+ok 2 - Missing header
+  ---
+  duration_ms: 0.756549
+  type: 'test'
+  ...
+# Subtest: Name not directory
+ok 3 - Name not directory
+  ---
+  duration_ms: 1.819444
+  type: 'test'
+  ...
+# Subtest: Malformed slug
+ok 4 - Malformed slug
+  ---
+  duration_ms: 1.008524
+  type: 'test'
+  ...
+# Subtest: Empty description
+ok 5 - Empty description
+  ---
+  duration_ms: 0.718903
+  type: 'test'
+  ...
+# Subtest: Metadata status differs
+ok 6 - Metadata status differs
+  ---
+  duration_ms: 0.725152
+  type: 'test'
+  ...
+# Subtest: Missing heading
+ok 7 - Missing heading
+  ---
+  duration_ms: 0.741547
+  type: 'test'
+  ...
+# Subtest: Changed rule text
+ok 8 - Changed rule text
+  ---
+  duration_ms: 1.238848
+  type: 'test'
+  ...
+# Subtest: Changed gate text
+ok 9 - Changed gate text
+  ---
+  duration_ms: 0.585744
+  type: 'test'
+  ...
+# Subtest: Duplicate rule IDs
+ok 10 - Duplicate rule IDs
+  ---
+  duration_ms: 0.848245
+  type: 'test'
+  ...
+# Subtest: Duplicate gates
+ok 11 - Duplicate gates
+  ---
+  duration_ms: 0.29526
+  type: 'test'
+  ...
+# Subtest: Self dependency
+ok 12 - Self dependency
+  ---
+  duration_ms: 0.209803
+  type: 'test'
+  ...
+# Subtest: Remote writes forbidden
+ok 13 - Remote writes forbidden
+  ---
+  duration_ms: 0.411163
+  type: 'test'
+  ...
+# Subtest: Missing input contract
+ok 14 - Missing input contract
+  ---
+  duration_ms: 0.441369
+  type: 'test'
+  ...
+# Subtest: Unknown contract field
+ok 15 - Unknown contract field
+  ---
+  duration_ms: 0.376422
+  type: 'test'
+  ...
+# Subtest: Unrecognized modality
+ok 16 - Unrecognized modality
+  ---
+  duration_ms: 0.432245
+  type: 'test'
+  ...
+# Subtest: DAG valid
+ok 17 - DAG valid
+  ---
+  duration_ms: 0.54913
+  type: 'test'
+  ...
+# Subtest: Unknown dependency
+ok 18 - Unknown dependency
+  ---
+  duration_ms: 0.290644
+  type: 'test'
+  ...
+# Subtest: Cycle
+ok 19 - Cycle
+  ---
+  duration_ms: 0.116975
+  type: 'test'
+  ...
+# Subtest: Duplicate Skill
+ok 20 - Duplicate Skill
+  ---
+  duration_ms: 0.099509
+  type: 'test'
+  ...
+# Subtest: Synthetic complete handoff shape
+ok 21 - Synthetic complete handoff shape
+  ---
+  duration_ms: 0.367528
+  type: 'test'
+  ...
+# Subtest: Required gate FAIL
+ok 22 - Required gate FAIL
+  ---
+  duration_ms: 0.206127
+  type: 'test'
+  ...
+# Subtest: Required gate BLOCKED
+ok 23 - Required gate BLOCKED
+  ---
+  duration_ms: 0.141041
+  type: 'test'
+  ...
+# Subtest: Required gate NOT_EXECUTED
+ok 24 - Required gate NOT_EXECUTED
+  ---
+  duration_ms: 0.122964
+  type: 'test'
+  ...
+# Subtest: Required gate NOT_APPLICABLE
+ok 25 - Required gate NOT_APPLICABLE
+  ---
+  duration_ms: 0.256582
+  type: 'test'
+  ...
+# Subtest: Empty evidence reference
+ok 26 - Empty evidence reference
+  ---
+  duration_ms: 0.155882
+  type: 'test'
+  ...
+# Subtest: Missing gate
+ok 27 - Missing gate
+  ---
+  duration_ms: 0.109714
+  type: 'test'
+  ...
+# Subtest: Duplicate evidence
+ok 28 - Duplicate evidence
+  ---
+  duration_ms: 0.102473
+  type: 'test'
+  ...
+# Subtest: Stale gate revision
+ok 29 - Stale gate revision
+  ---
+  duration_ms: 0.095402
+  type: 'test'
+  ...
+# Subtest: Stale report revision
+ok 30 - Stale report revision
+  ---
+  duration_ms: 0.135112
+  type: 'test'
+  ...
+# Subtest: Exclusion not agreed
+ok 31 - Exclusion not agreed
+  ---
+  duration_ms: 0.146508
+  type: 'test'
+  ...
+# Subtest: All gates excluded
+ok 32 - All gates excluded
+  ---
+  duration_ms: 0.120079
+  type: 'test'
+  ...
+# Subtest: Unspecified scope
+ok 33 - Unspecified scope
+  ---
+  duration_ms: 0.097515
+  type: 'test'
+  ...
+# Subtest: Overlap in scope partition
+ok 34 - Overlap in scope partition
+  ---
+  duration_ms: 0.112047
+  type: 'test'
+  ...
+# Subtest: Valid read-only preview
+ok 35 - Valid read-only preview
+  ---
+  duration_ms: 0.239727
+  type: 'test'
+  ...
+# Subtest: Unknown tool denied
+ok 36 - Unknown tool denied
+  ---
+  duration_ms: 0.122012
+  type: 'test'
+  ...
+# Subtest: Wrong server denied
+ok 37 - Wrong server denied
+  ---
+  duration_ms: 0.173669
+  type: 'test'
+  ...
+# Subtest: No permission denied
+ok 38 - No permission denied
+  ---
+  duration_ms: 0.2753
+  type: 'test'
+  ...
+# Subtest: Too many results
+ok 39 - Too many results
+  ---
+  duration_ms: 0.139608
+  type: 'test'
+  ...
+# Subtest: Blank query
+ok 40 - Blank query
+  ---
+  duration_ms: 0.124035
+  type: 'test'
+  ...
+# Subtest: Empty query
+ok 41 - Empty query
+  ---
+  duration_ms: 0.507006
+  type: 'test'
+  ...
+# Subtest: Unknown argument
+ok 42 - Unknown argument
+  ---
+  duration_ms: 0.19467
+  type: 'test'
+  ...
+# Subtest: Boolean limit refused
+ok 43 - Boolean limit refused
+  ---
+  duration_ms: 0.116954
+  type: 'test'
+  ...
+# Subtest: Chunk Overlap
+ok 44 - Chunk Overlap
+  ---
+  duration_ms: 0.372346
+  type: 'test'
+  ...
+# Subtest: Chunk Unicode
+ok 45 - Chunk Unicode
+  ---
+  duration_ms: 1.040803
+  type: 'test'
+  ...
+# Subtest: Chunk Blank
+ok 46 - Chunk Blank
+  ---
+  duration_ms: 0.122353
+  type: 'test'
+  ...
+# Subtest: Chunk Whitespace fragments omitted
+ok 47 - Chunk Whitespace fragments omitted
+  ---
+  duration_ms: 0.057206
+  type: 'test'
+  ...
+# Subtest: Chunk Exact end
+ok 48 - Chunk Exact end
+  ---
+  duration_ms: 0.038046
+  type: 'test'
+  ...
+# Subtest: Chunk Empty
+ok 49 - Chunk Empty
+  ---
+  duration_ms: 0.035033
+  type: 'test'
+  ...
+# Subtest: Chunk Zero size
+ok 50 - Chunk Zero size
+  ---
+  duration_ms: 0.090525
+  type: 'test'
+  ...
+# Subtest: Chunk Equal overlap
+ok 51 - Chunk Equal overlap
+  ---
+  duration_ms: 0.048352
+  type: 'test'
+  ...
+# Subtest: Chunk Negative overlap
+ok 52 - Chunk Negative overlap
+  ---
+  duration_ms: 0.037627
+  type: 'test'
+  ...
+# Subtest: Chunk Noninteger size
+ok 53 - Chunk Noninteger size
+  ---
+  duration_ms: 0.035684
+  type: 'test'
+  ...
+# Subtest: Chunk Boolean size
+ok 54 - Chunk Boolean size
+  ---
+  duration_ms: 0.035884
+  type: 'test'
+  ...
+# Subtest: Chunk Invalid text
+ok 55 - Chunk Invalid text
+  ---
+  duration_ms: 0.037786
+  type: 'test'
+  ...
+# Subtest: Embedding Valid
+ok 56 - Embedding Valid
+  ---
+  duration_ms: 0.11389
+  type: 'test'
+  ...
+# Subtest: Embedding Wrong dimensions
+ok 57 - Embedding Wrong dimensions
+  ---
+  duration_ms: 0.036444
+  type: 'test'
+  ...
+# Subtest: Embedding Boolean value
+ok 58 - Embedding Boolean value
+  ---
+  duration_ms: 0.028543
+  type: 'test'
+  ...
+# Subtest: Embedding Non-number
+ok 59 - Embedding Non-number
+  ---
+  duration_ms: 0.02693
+  type: 'test'
+  ...
+# Subtest: Embedding Empty vector
+ok 60 - Embedding Empty vector
+  ---
+  duration_ms: 0.026549
+  type: 'test'
+  ...
+# Subtest: Embedding Invalid dimension
+ok 61 - Embedding Invalid dimension
+  ---
+  duration_ms: 0.026429
+  type: 'test'
+  ...
+# Subtest: Library S01
+ok 62 - Library S01
+  ---
+  duration_ms: 0.660305
+  type: 'test'
+  ...
+# Subtest: Library S02
+ok 63 - Library S02
+  ---
+  duration_ms: 0.591112
+  type: 'test'
+  ...
+# Subtest: Library S03
+ok 64 - Library S03
+  ---
+  duration_ms: 0.523261
+  type: 'test'
+  ...
+# Subtest: Library S04
+ok 65 - Library S04
+  ---
+  duration_ms: 0.432015
+  type: 'test'
+  ...
+# Subtest: Library S05
+ok 66 - Library S05
+  ---
+  duration_ms: 0.293789
+  type: 'test'
+  ...
+# Subtest: Library S06
+ok 67 - Library S06
+  ---
+  duration_ms: 0.38825
+  type: 'test'
+  ...
+# Subtest: Library S07
+ok 68 - Library S07
+  ---
+  duration_ms: 0.591813
+  type: 'test'
+  ...
+# Subtest: Library S08
+ok 69 - Library S08
+  ---
+  duration_ms: 0.365105
+  type: 'test'
+  ...
+# Subtest: Library S09
+ok 70 - Library S09
+  ---
+  duration_ms: 0.926833
+  type: 'test'
+  ...
+# Subtest: Library S10
+ok 71 - Library S10
+  ---
+  duration_ms: 0.291595
+  type: 'test'
+  ...
+# Subtest: Library S11
+ok 72 - Library S11
+  ---
+  duration_ms: 0.322961
+  type: 'test'
+  ...
+# Subtest: Library S12
+ok 73 - Library S12
+  ---
+  duration_ms: 0.282141
+  type: 'test'
+  ...
+# Subtest: Library S13
+ok 74 - Library S13
+  ---
+  duration_ms: 0.30821
+  type: 'test'
+  ...
+# Subtest: Library S14
+ok 75 - Library S14
+  ---
+  duration_ms: 0.31525
+  type: 'test'
+  ...
+# Subtest: Library S15
+ok 76 - Library S15
+  ---
+  duration_ms: 0.305536
+  type: 'test'
+  ...
+# Subtest: Library S16
+ok 77 - Library S16
+  ---
+  duration_ms: 0.784571
+  type: 'test'
+  ...
+# Subtest: Library S17
+ok 78 - Library S17
+  ---
+  duration_ms: 0.326618
+  type: 'test'
+  ...
+# Subtest: Library S18
+ok 79 - Library S18
+  ---
+  duration_ms: 0.312116
+  type: 'test'
+  ...
+# Subtest: Library S19
+ok 80 - Library S19
+  ---
+  duration_ms: 0.260969
+  type: 'test'
+  ...
+# Subtest: Library S20
+ok 81 - Library S20
+  ---
+  duration_ms: 0.780475
+  type: 'test'
+  ...
+# Subtest: Library S21
+ok 82 - Library S21
+  ---
+  duration_ms: 1.722961
+  type: 'test'
+  ...
+1..82
+# tests 82
+# suites 0
+# pass 82
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 191.925323

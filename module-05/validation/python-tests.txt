@@ -1,0 +1,42 @@
+test_A01_no_write_tools (test_core.ToolTests.test_A01_no_write_tools) ... ok
+test_A02_unknown_hit (test_core.ToolTests.test_A02_unknown_hit) ... ok
+test_A03_altered_content (test_core.ToolTests.test_A03_altered_content) ... ok
+test_A04_limit (test_core.ToolTests.test_A04_limit) ... ok
+test_A05_failure (test_core.ToolTests.test_A05_failure) ... ok
+test_A06_public_substring (test_core.ToolTests.test_A06_public_substring) ... ok
+test_U01 (test_core.ToolTests.test_U01) ... ok
+test_U02 (test_core.ToolTests.test_U02) ... ok
+test_U03 (test_core.ToolTests.test_U03) ... ok
+test_U04 (test_core.ToolTests.test_U04) ... ok
+test_U05 (test_core.ToolTests.test_U05) ... ok
+test_U06 (test_core.ToolTests.test_U06) ... ok
+test_U07 (test_core.ToolTests.test_U07) ... ok
+test_U08 (test_core.ToolTests.test_U08) ... ok
+test_U09 (test_core.ToolTests.test_U09) ... ok
+test_U10 (test_core.ToolTests.test_U10) ... ok
+test_U11 (test_core.ToolTests.test_U11) ... ok
+test_U12 (test_core.ToolTests.test_U12) ... ok
+test_U13 (test_core.ToolTests.test_U13) ... ok
+test_U14 (test_core.ToolTests.test_U14) ... ok
+test_U15 (test_core.ToolTests.test_U15) ... ok
+test_U16 (test_core.ToolTests.test_U16) ... ok
+test_U17 (test_core.ToolTests.test_U17) ... ok
+test_U18 (test_core.ToolTests.test_U18) ... ok
+test_U19 (test_core.ToolTests.test_U19) ... ok
+test_U20 (test_core.ToolTests.test_U20) ... ok
+test_U21 (test_core.ToolTests.test_U21) ... ok
+test_U22 (test_core.ToolTests.test_U22) ... ok
+test_U23 (test_core.ToolTests.test_U23) ... ok
+test_U24 (test_core.ToolTests.test_U24) ... ok
+test_U25 (test_core.ToolTests.test_U25) ... ok
+test_U26 (test_core.ToolTests.test_U26) ... ok
+test_U27 (test_core.ToolTests.test_U27) ... ok
+test_U28 (test_core.ToolTests.test_U28) ... ok
+test_U29 (test_core.ToolTests.test_U29) ... ok
+test_U30 (test_core.ToolTests.test_U30) ... ok
+test_U31 (test_core.ToolTests.test_U31) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.002s
+
+OK

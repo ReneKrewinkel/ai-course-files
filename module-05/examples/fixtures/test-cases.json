@@ -1,0 +1,347 @@
+[
+  {
+    "id": "U01",
+    "tool": "get_document",
+    "args": {
+      "documentId": "02"
+    },
+    "expected": {
+      "documentId": "02",
+      "source": "02-holidays.md",
+      "text": "# Vakantiedagen\n\nIedere voltijdmedewerker heeft recht op 28 vakantiedagen per kalenderjaar. Volgens de fictieve regeling mogen medewerkers maximaal 5 vakantiedagen meenemen. Aanvragen gaan via het HR-portaal."
+    }
+  },
+  {
+    "id": "U02",
+    "tool": "get_document_sources",
+    "args": {
+      "documentId": "02"
+    },
+    "expected": {
+      "documentId": "02",
+      "sources": [
+        "02-holidays.md"
+      ]
+    }
+  },
+  {
+    "id": "U03",
+    "tool": "get_index_status",
+    "args": {
+      "documentId": "03"
+    },
+    "expected": {
+      "documentId": "03",
+      "status": "indexed",
+      "mode": "fixture"
+    }
+  },
+  {
+    "id": "U04",
+    "tool": "get_collection_info",
+    "args": {},
+    "expected": {
+      "name": "novatech-fixture",
+      "documents": 6,
+      "mode": "fixture"
+    }
+  },
+  {
+    "id": "U05",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "vakantiedagen"
+    },
+    "expected": {
+      "hits": [
+        {
+          "documentId": "02",
+          "source": "02-holidays.md",
+          "text": "# Vakantiedagen\n\nIedere voltijdmedewerker heeft recht op 28 vakantiedagen per kalenderjaar. Volgens de fictieve regeling mogen medewerkers maximaal 5 vakantiedagen meenemen. Aanvragen gaan via het HR-portaal.",
+          "score": 1
+        }
+      ],
+      "mode": "fixture"
+    }
+  },
+  {
+    "id": "U06",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "xyzzynietgevonden"
+    },
+    "expected": {
+      "hits": [],
+      "mode": "fixture"
+    }
+  },
+  {
+    "id": "U07",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "NovaTech",
+      "limit": 1
+    },
+    "expected": {
+      "hits": [
+        {
+          "documentId": "01",
+          "source": "01-company.md",
+          "text": "# NovaTech\n\nNovaTech is een fictief softwarebedrijf met 45 medewerkers, gevestigd in Maastricht. Het ontwikkelt webapplicaties, mobiele applicaties en AI-oplossingen.",
+          "score": 1
+        }
+      ],
+      "mode": "fixture"
+    }
+  },
+  {
+    "id": "U08",
+    "tool": "validate_response",
+    "args": {
+      "answer": "28",
+      "sources": [
+        "02"
+      ],
+      "allowedSources": [
+        "02"
+      ]
+    },
+    "expected": {
+      "valid": true,
+      "scope": "source-membership-only"
+    }
+  },
+  {
+    "id": "U09",
+    "tool": "validate_response",
+    "args": {
+      "answer": "28",
+      "sources": [
+        "02"
+      ],
+      "allowedSources": [
+        "03"
+      ]
+    },
+    "expected": {
+      "valid": false,
+      "scope": "source-membership-only"
+    }
+  },
+  {
+    "id": "U10",
+    "tool": "validate_response",
+    "args": {
+      "answer": "28",
+      "sources": [],
+      "allowedSources": [
+        "02"
+      ]
+    },
+    "expected": {
+      "valid": false,
+      "scope": "source-membership-only"
+    }
+  },
+  {
+    "id": "U11",
+    "tool": "validate_response",
+    "args": {
+      "answer": "9000",
+      "sources": [
+        "02"
+      ],
+      "allowedSources": [
+        "02"
+      ]
+    },
+    "expected": {
+      "valid": true,
+      "scope": "source-membership-only"
+    }
+  },
+  {
+    "id": "U12",
+    "tool": "get_document",
+    "args": {
+      "documentId": "99"
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U13",
+    "tool": "get_document",
+    "args": {
+      "documentId": "../../.env"
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U14",
+    "tool": "get_document",
+    "args": {
+      "documentId": 2
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U15",
+    "tool": "get_document",
+    "args": {},
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U16",
+    "tool": "get_document",
+    "args": {
+      "documentId": "02",
+      "path": "secret"
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U17",
+    "tool": "search_knowledge",
+    "args": {
+      "query": " "
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U18",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U19",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "x",
+      "limit": 0
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U20",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "x",
+      "limit": 7
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U21",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "x",
+      "limit": true
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U22",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "x",
+      "limit": 1.5
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U23",
+    "tool": "search_knowledge",
+    "args": {
+      "query": 5
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U24",
+    "tool": "search_knowledge",
+    "args": {
+      "query": "x",
+      "collection": "secret"
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U25",
+    "tool": "validate_response",
+    "args": {
+      "answer": "x",
+      "sources": [
+        "02",
+        "02"
+      ],
+      "allowedSources": [
+        "02"
+      ]
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U26",
+    "tool": "validate_response",
+    "args": {
+      "answer": "x",
+      "sources": [
+        "99"
+      ],
+      "allowedSources": [
+        "02"
+      ]
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U27",
+    "tool": "validate_response",
+    "args": {
+      "answer": " ",
+      "sources": [
+        "02"
+      ],
+      "allowedSources": [
+        "02"
+      ]
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U28",
+    "tool": "validate_response",
+    "args": {
+      "answer": "x",
+      "sources": [
+        "02"
+      ]
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U29",
+    "tool": "get_collection_info",
+    "args": {
+      "name": "secret"
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U30",
+    "tool": "delete_document",
+    "args": {
+      "documentId": "02"
+    },
+    "error": "INVALID_ARGUMENTS"
+  },
+  {
+    "id": "U31",
+    "tool": "get_document",
+    "args": null,
+    "error": "INVALID_ARGUMENTS"
+  }
+]

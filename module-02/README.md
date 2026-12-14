@@ -1,0 +1,2 @@
+# Module 2 — codevoorbeelden
+Voer commando's uit vanuit de javascript- of python-map. JavaScript: npm install; Python: maak een venv, activeer en installeer requirements.txt. Kopieer .env.example naar .env en vul eigen API-key in. Offline tests: npm test of python test_core.py. Start Qdrant zoals beschreven in les 2.6, voer node ingest.js of python ingest.py uit en start vervolgens app.js of app.py. Zie de MDX-lessen voor uitleg.

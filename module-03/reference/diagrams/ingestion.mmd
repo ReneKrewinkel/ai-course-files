@@ -1,0 +1,5 @@
+flowchart TD
+    N0[Accept request] --> N1[Persist original and job]
+    N1[Persist original and job] --> N2[Generate chunks and vectors]
+    N2[Generate chunks and vectors] --> N3[Store points]
+    N3[Store points] --> N4[Activate version]

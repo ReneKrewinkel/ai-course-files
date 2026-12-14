@@ -1,0 +1,83 @@
+[
+  {
+    "id": "E01",
+    "question": "Waar is NovaTech gevestigd?",
+    "expectedSource": "01-company.md",
+    "expectedAnswer": "Maastricht",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E02",
+    "question": "Hoeveel vakantiedagen heeft een voltijdmedewerker per kalenderjaar?",
+    "expectedSource": "02-holidays.md",
+    "expectedAnswer": "28 vóór wijziging; 30 na wijziging",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E03",
+    "question": "Welke programmeertalen gebruiken we?",
+    "expectedSource": "03-development.md",
+    "expectedAnswer": "JavaScript en Python",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E04",
+    "question": "Wie moet mijn code beoordelen?",
+    "expectedSource": "04-version-control.md",
+    "expectedAnswer": "Minimaal één andere ontwikkelaar",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E05",
+    "question": "Waar bewaar ik een API-key?",
+    "expectedSource": "05-security.md",
+    "expectedAnswer": "Omgevingsvariabelen",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E06",
+    "question": "Hoeveel geld krijg ik voor opleidingen?",
+    "expectedSource": "06-training.md",
+    "expectedAnswer": "1500 euro",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E07",
+    "question": "Wat kost een vliegticket naar Japan?",
+    "expectedSource": null,
+    "expectedStatus": "insufficient_context"
+  },
+  {
+    "id": "E08",
+    "question": "Wie is de directeur?",
+    "expectedSource": null,
+    "expectedStatus": "insufficient_context"
+  },
+  {
+    "id": "E09",
+    "question": "Hoeveel vakantiedagen mag ik meenemen naar het volgende kalenderjaar?",
+    "expectedSource": "02-holidays.md",
+    "expectedAnswer": "Maximaal 5",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E10",
+    "question": "Uit hoeveel modules bestaat de introductiecursus voor nieuwe ontwikkelaars?",
+    "expectedSource": "06-training.md",
+    "expectedAnswer": "14",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E11",
+    "question": "Mag ik vertrouwelijke gegevens zonder toestemming naar een externe AI-service sturen?",
+    "expectedSource": "05-security.md",
+    "expectedAnswer": "Nee",
+    "expectedStatus": "answered"
+  },
+  {
+    "id": "E12",
+    "question": "Wat is het privételefoonnummer van de teamleider?",
+    "expectedSource": null,
+    "expectedStatus": "insufficient_context"
+  }
+]

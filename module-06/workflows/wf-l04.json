@@ -1,0 +1,168 @@
+{
+  "name": "WF-L04 — Begrensde AI-agent met MCP",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "1864b43a-8135-5d51-9554-5458ab171670",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"question\": \"Hoeveel vakantiedagen krijgt een voltijdmedewerker?\"\n    }\n  }\n];"
+      },
+      "id": "18966f61-fc41-577a-9eaf-4fe62f5b2a0c",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "AI tool plan",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://live-python:8090/plan",
+        "options": {
+          "timeout": 45000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "2a894069-72ce-5014-accb-81d3c454a284",
+      "position": [
+        520,
+        300
+      ]
+    },
+    {
+      "name": "Policy en MCP call",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://live-python:8090/agent-tool",
+        "options": {
+          "timeout": 45000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "db225e3f-a922-551e-9450-87554629fad1",
+      "position": [
+        780,
+        300
+      ]
+    },
+    {
+      "name": "Genereer antwoord",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://live-python:8090/agent-answer",
+        "options": {
+          "timeout": 45000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "094fa1a9-d1c9-5a58-ad3e-dee6665685be",
+      "position": [
+        1040,
+        300
+      ]
+    },
+    {
+      "name": "Valideer RAG output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const output = [];\nfor (const item of $input.all()) {\n    const { result, sources, mode, tokens } = item.json;\n    if (!result || !Array.isArray(sources) || !Array.isArray(result.sources) || typeof result.answer !== 'string' || !result.answer.trim()) throw new Error('INVALID_RAG_RESULT');\n    const allowed = new Set(sources.map(s => s.reference));\n    if (new Set(result.sources).size !== result.sources.length || !result.sources.every(id => allowed.has(id))) throw new Error('INVALID_SOURCE_REFERENCE');\n    if (result.status === 'answered' && !result.sources.length) throw new Error('MISSING_SOURCE');\n    if (result.status === 'insufficient_context' && result.sources.length) throw new Error('UNEXPECTED_SOURCE');\n    if (!['answered','insufficient_context'].includes(result.status)) throw new Error('INVALID_STATUS');\n    output.push({json:{status:result.status,answer:result.answer,sourceReferences:result.sources,sourceDetails:sources.filter(s=>result.sources.includes(s.reference)),tokens,mode,structureValidated:true,factualReview:'REQUIRED'}});\n}\nreturn output;"
+      },
+      "id": "613d4243-b11d-5ae9-8c92-7d8cac094f99",
+      "position": [
+        1300,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "AI tool plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI tool plan": {
+      "main": [
+        [
+          {
+            "node": "Policy en MCP call",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Policy en MCP call": {
+      "main": [
+        [
+          {
+            "node": "Genereer antwoord",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Genereer antwoord": {
+      "main": [
+        [
+          {
+            "node": "Valideer RAG output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

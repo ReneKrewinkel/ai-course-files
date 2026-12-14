@@ -1,0 +1,77 @@
+{
+  "name": "WF-13 — GitHub read-only HTTP",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "55542e26-e774-5226-b67c-ce611fcb67ef",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Read public issues",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "GET",
+        "url": "https://api.github.com/repos/n8n-io/n8n/issues?state=open&per_page=5",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "ddbb8188-f1d4-5580-9510-20af1a6d1625",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Filter pull requests",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const rows=$input.all().flatMap(i=>Array.isArray(i.json)?i.json:[i.json]);\nreturn rows.filter(i=>!i.pull_request&&Number.isInteger(i.number)&&typeof i.title==='string').map(i=>({json:{number:i.number,title:i.title,state:i.state,mode:'public-read-only'}}));"
+      },
+      "id": "050080ed-b4e3-5a29-a557-5477d42a66d2",
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Read public issues",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read public issues": {
+      "main": [
+        [
+          {
+            "node": "Filter pull requests",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

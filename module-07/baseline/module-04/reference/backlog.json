@@ -1,0 +1,2332 @@
+[
+  {
+    "id": "ISS-001",
+    "title": "Beoordeel HLD en ADR-baseline",
+    "kind": "design",
+    "epic": "EP-00",
+    "stories": [],
+    "requirements": [
+      "NFR-007"
+    ],
+    "components": [
+      "CMP-015"
+    ],
+    "functions": [],
+    "dependencies": [],
+    "acceptance": [
+      "Beoordeel scope, alle 42 eisen, vijf ADR’s en risico’s; versie en beslissers staan vast.",
+      "Leg goedgekeurde keuzes, afwijzingen en expliciet uitgestelde punten vast; wijzig geen ID stilzwijgend."
+    ],
+    "deliverable": "DESIGN-APPROVAL.md",
+    "checks": "Menselijke PO/architect/security/QA-review; besluitlog.",
+    "productTests": [
+      "TC-NFR-007"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-002",
+    "title": "Leg identity provider en claims vast",
+    "kind": "design",
+    "epic": "EP-00",
+    "stories": [],
+    "requirements": [
+      "FR-016",
+      "SEC-001",
+      "SEC-002"
+    ],
+    "components": [
+      "CMP-002",
+      "CMP-003"
+    ],
+    "functions": [
+      "FN-PRN-01",
+      "FN-PRN-04",
+      "FN-PRN-02"
+    ],
+    "dependencies": [
+      "ISS-001"
+    ],
+    "acceptance": [
+      "Besluit over provider, token/claims, expiry en server-side rolmapping vastgelegd.",
+      "Negatieve contractfixtures voor ontbrekende, verlopen en vervalste credentials opgesteld."
+    ],
+    "deliverable": "ADR-AUTH.md",
+    "checks": "Security-review Q-001.",
+    "productTests": [
+      "TC-016",
+      "TC-SEC-001",
+      "TC-SEC-002"
+    ],
+    "openQuestions": [
+      "Q-001"
+    ],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-003",
+    "title": "Leg gegevensbeleid en AI-profiel vast",
+    "kind": "design",
+    "epic": "EP-00",
+    "stories": [],
+    "requirements": [
+      "FR-007",
+      "FR-010",
+      "NFR-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-009",
+      "CMP-013"
+    ],
+    "functions": [
+      "FN-PRN-03",
+      "FN-CHK-02",
+      "FN-ANS-02"
+    ],
+    "dependencies": [
+      "ISS-001"
+    ],
+    "acceptance": [
+      "Classificatie, goedgekeurde providers en embeddingprofiel/dimensies vastgesteld.",
+      "Onbekende policy resulteert in deny; ontwerp bevat egress fixtures voor vraag en document."
+    ],
+    "deliverable": "ADR-DATA-POLICY.md",
+    "checks": "Security/PO-review Q-002.",
+    "productTests": [
+      "TC-007",
+      "TC-010",
+      "TC-NFR-006",
+      "TC-SEC-007"
+    ],
+    "openQuestions": [
+      "Q-002"
+    ],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-004",
+    "title": "Besluit retentie en fysieke cleanup",
+    "kind": "design",
+    "epic": "EP-00",
+    "stories": [],
+    "requirements": [
+      "FR-005",
+      "NFR-013"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-005",
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-DOC-06",
+      "FN-VER-05",
+      "FN-GEN-04"
+    ],
+    "dependencies": [
+      "ISS-001"
+    ],
+    "acceptance": [
+      "Termijnen, historische admin-broninzage en cleanup-bevoegdheid gedocumenteerd.",
+      "Tombstone blijft toegang blokkeren; herstel en auditprocedure vastgelegd."
+    ],
+    "deliverable": "ADR-RETENTION.md",
+    "checks": "PO/security-review Q-003.",
+    "productTests": [
+      "TC-005",
+      "TC-NFR-013"
+    ],
+    "openQuestions": [
+      "Q-003"
+    ],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-005",
+    "title": "Specificeer API-detailcontracten",
+    "kind": "design",
+    "epic": "EP-00",
+    "stories": [],
+    "requirements": [
+      "FR-015",
+      "NFR-010",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-017"
+    ],
+    "functions": [
+      "FN-DOC-01",
+      "FN-DOC-03",
+      "FN-SRC-01"
+    ],
+    "dependencies": [
+      "ISS-001"
+    ],
+    "acceptance": [
+      "Paginering, metadata, bronnen, If-Match en foutstatussen vastgelegd met JSON-voorbeelden.",
+      "Contractreview van beide implementaties; expliciet onderscheid tussen voorstel en goedgekeurd contract."
+    ],
+    "deliverable": "API-DETAIL.md + contractschemas",
+    "checks": "Architect/QA-review Q-007.",
+    "productTests": [
+      "TC-015",
+      "TC-NFR-010",
+      "TC-SEC-010"
+    ],
+    "openQuestions": [
+      "Q-007"
+    ],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-006",
+    "title": "Ontwerp leases, CAS en scopecoördinatie",
+    "kind": "design",
+    "epic": "EP-00",
+    "stories": [],
+    "requirements": [
+      "FR-004",
+      "FR-005",
+      "FR-008",
+      "FR-014",
+      "NFR-012",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-006",
+      "CMP-007",
+      "CMP-011",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-DOC-08",
+      "FN-DOC-09",
+      "FN-JOB-07",
+      "FN-GEN-03",
+      "FN-QST-05"
+    ],
+    "dependencies": [
+      "ISS-001",
+      "ISS-003"
+    ],
+    "acceptance": [
+      "Leg lease-token, CAS-predicaten, crash-vensters en transactiegrenzen vast.",
+      "Definieer security linearization boundaries, conflictgedrag en concurrencytests; productie blokkeert zonder security-goedkeuring."
+    ],
+    "deliverable": "CONCURRENCY-DESIGN.md",
+    "checks": "Architect/security-review Q-008.",
+    "productTests": [
+      "TC-004",
+      "TC-005",
+      "TC-008",
+      "TC-014",
+      "TC-NFR-012",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [
+      "Q-008"
+    ],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 5,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-007",
+    "title": "Stel benchmarkcondities en uitvoeringslimieten vast",
+    "kind": "design",
+    "epic": "EP-00",
+    "stories": [],
+    "requirements": [
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-014",
+      "SEC-008"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-010",
+      "CMP-011",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-03",
+      "FN-QST-04",
+      "FN-QST-05"
+    ],
+    "dependencies": [
+      "ISS-001",
+      "ISS-003"
+    ],
+    "acceptance": [
+      "Hardware, dataset, embeddingprofiel, workload, p95-methode, foutbudget en kostenlimiet vastgesteld.",
+      "K, requestlimiet, contextbudget, quota en timeouts zijn concreet en testbaar."
+    ],
+    "deliverable": "BENCHMARK-PROFILE.md",
+    "checks": "PO/QA-review Q-004 en Q-005.",
+    "productTests": [
+      "TC-NFR-001",
+      "TC-NFR-002",
+      "TC-NFR-003",
+      "TC-NFR-014",
+      "TC-SEC-008"
+    ],
+    "openQuestions": [
+      "Q-004",
+      "Q-005"
+    ],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-008",
+    "title": "Definieer gedeelde vraag- en foutcontracten",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-01"
+    ],
+    "requirements": [
+      "FR-002",
+      "FR-015",
+      "NFR-010",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001"
+    ],
+    "functions": [
+      "FN-QST-03"
+    ],
+    "dependencies": [
+      "ISS-005",
+      "ISS-007"
+    ],
+    "acceptance": [
+      "Schema wordt uit dezelfde versie in beide talen gelezen; exact één question-veld.",
+      "1–1000 Unicode-codepoints, niet leeg/whitespace; fout heeft request-ID en veilige code/boodschap."
+    ],
+    "deliverable": "Contractvalidator + gedeelde fixtures",
+    "checks": "TC-002, TC-015, TC-NFR-010, TC-SEC-010; offline unit/contracttests.",
+    "productTests": [
+      "TC-002",
+      "TC-015",
+      "TC-NFR-010",
+      "TC-SEC-010"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-009",
+    "title": "Configureer veilige provider- en applicatieconfiguratie",
+    "kind": "implementation",
+    "epic": "EP-03",
+    "stories": [
+      "US-08"
+    ],
+    "requirements": [
+      "NFR-004",
+      "SEC-005"
+    ],
+    "components": [
+      "CMP-016"
+    ],
+    "functions": [
+      "FN-AUD-01"
+    ],
+    "dependencies": [
+      "ISS-001",
+      "ISS-003",
+      "ISS-007"
+    ],
+    "acceptance": [
+      "Secrets uitsluitend via beschermde configuratie; ontbrekende config faalt veilig.",
+      "Dummy-secret verschijnt niet in repo, prompts, buildoutput of normale logs; scan opgenomen."
+    ],
+    "deliverable": "Config-loader + secret fixtures",
+    "checks": "TC-NFR-004, TC-SEC-005; geen echte secrets gebruiken.",
+    "productTests": [
+      "TC-NFR-004",
+      "TC-SEC-005"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-010",
+    "title": "Implementeer correlatie-ID en foutmapping",
+    "kind": "implementation",
+    "epic": "EP-03",
+    "stories": [
+      "US-08"
+    ],
+    "requirements": [
+      "NFR-011",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-016"
+    ],
+    "functions": [
+      "FN-AUD-01",
+      "FN-QST-02"
+    ],
+    "dependencies": [
+      "ISS-008",
+      "ISS-009"
+    ],
+    "acceptance": [
+      "Server genereert request-ID; dezelfde ID in response en relevante logs.",
+      "Provider-, SQLite- en Qdrant-fouten worden veilig vertaald zonder interne details."
+    ],
+    "deliverable": "Request middleware + error mapper",
+    "checks": "TC-NFR-011, TC-SEC-010; test dummy-secret en stack trace.",
+    "productTests": [
+      "TC-NFR-011",
+      "TC-SEC-010"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-011",
+    "title": "Verifieer identiteit via adapter",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-01"
+    ],
+    "requirements": [
+      "FR-016",
+      "SEC-001"
+    ],
+    "components": [
+      "CMP-002"
+    ],
+    "functions": [
+      "FN-PRN-01",
+      "FN-PRN-04"
+    ],
+    "dependencies": [
+      "ISS-002",
+      "ISS-008",
+      "ISS-010"
+    ],
+    "acceptance": [
+      "Gevalideerde principal komt uitsluitend uit goedgekeurde authenticatieadapter.",
+      "Ontbrekende, verlopen en ongeldige credentials geven 401 zonder beschermde actie."
+    ],
+    "deliverable": "Authentication Service + testadapter",
+    "checks": "TC-016, TC-SEC-001; fake provider en integratie met goedgekeurde provider.",
+    "productTests": [
+      "TC-016",
+      "TC-SEC-001"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-012",
+    "title": "Controleer permissions en gegevensbeleid",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-01",
+      "US-02"
+    ],
+    "requirements": [
+      "FR-016",
+      "NFR-005",
+      "NFR-006",
+      "SEC-002",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-003"
+    ],
+    "functions": [
+      "FN-PRN-02",
+      "FN-PRN-03"
+    ],
+    "dependencies": [
+      "ISS-003",
+      "ISS-011"
+    ],
+    "acceptance": [
+      "Rollen employee/admin en permissions worden server-side gecontroleerd; onbekend is deny.",
+      "Niet-goedgekeurde gegevens of provider blokkeren egress; user/model kan geen privileges toekennen."
+    ],
+    "deliverable": "Authorization Service + policy fixtures",
+    "checks": "TC-016, TC-NFR-005/006, TC-SEC-002/007; provider spy.",
+    "productTests": [
+      "TC-016",
+      "TC-NFR-005",
+      "TC-NFR-006",
+      "TC-SEC-002",
+      "TC-SEC-007"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-013",
+    "title": "Bouw minimale auditregistratie",
+    "kind": "implementation",
+    "epic": "EP-03",
+    "stories": [
+      "US-08"
+    ],
+    "requirements": [
+      "FR-017",
+      "SEC-005",
+      "SEC-009"
+    ],
+    "components": [
+      "CMP-016"
+    ],
+    "functions": [
+      "FN-AUD-01",
+      "FN-AUD-02"
+    ],
+    "dependencies": [
+      "ISS-009",
+      "ISS-010"
+    ],
+    "acceptance": [
+      "Event bevat alleen request-ID, actor indien beschikbaar, actie, uitkomst en tijd.",
+      "Verplichte auditfout blokkeert of wordt herstelbaar vastgelegd; geen volledige prompts of secrets."
+    ],
+    "deliverable": "Logging Service + audit fault fixture",
+    "checks": "TC-017, TC-SEC-005/009; loginspectie.",
+    "productTests": [
+      "TC-017",
+      "TC-SEC-005",
+      "TC-SEC-009"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-014",
+    "title": "Definieer metadata schema en transactie-API",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03",
+      "US-04"
+    ],
+    "requirements": [
+      "FR-003",
+      "FR-004",
+      "NFR-012",
+      "NFR-013"
+    ],
+    "components": [
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-09",
+      "FN-DOC-10",
+      "FN-GEN-05",
+      "FN-JOB-07"
+    ],
+    "dependencies": [
+      "ISS-005",
+      "ISS-006",
+      "ISS-009"
+    ],
+    "acceptance": [
+      "Document, Version, Generation en Job constraints en migraties volgen ERD.",
+      "Actieve pointer, revision en jobstatus zijn transactioneel te muteren; stale CAS faalt zonder gedeeltelijke commit."
+    ],
+    "deliverable": "SQLite schema/migraties + transaction contract",
+    "checks": "TC-003/004, TC-NFR-012/013; rollback en concurrente fixtures.",
+    "productTests": [
+      "TC-003",
+      "TC-004",
+      "TC-NFR-012",
+      "TC-NFR-013"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 5,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-015",
+    "title": "Sla immutable documentversies veilig op",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03",
+      "US-04"
+    ],
+    "requirements": [
+      "FR-003",
+      "FR-004"
+    ],
+    "components": [
+      "CMP-005"
+    ],
+    "functions": [
+      "FN-VER-01",
+      "FN-VER-03",
+      "FN-VER-04"
+    ],
+    "dependencies": [
+      "ISS-005",
+      "ISS-009",
+      "ISS-014"
+    ],
+    "acceptance": [
+      "Server-ID bepaalt opslagpad; filename is metadata.",
+      "Write/checksum voltooid vóór registratie; bestaande inhoud blijft onveranderd; orphan-detectie bij fout."
+    ],
+    "deliverable": "Document Storage + bestandssysteemfixtures",
+    "checks": "TC-003/004; padtraversal en onderbroken write simuleren.",
+    "productTests": [
+      "TC-003",
+      "TC-004"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-016",
+    "title": "Implementeer duurzame jobregistratie en claim",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03",
+      "US-04"
+    ],
+    "requirements": [
+      "FR-018",
+      "FR-014",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-04",
+      "FN-JOB-07",
+      "FN-JOB-09"
+    ],
+    "dependencies": [
+      "ISS-006",
+      "ISS-014"
+    ],
+    "acceptance": [
+      "Queued job kan atomisch worden geregistreerd en geclaimd met lease/claim token.",
+      "Verlopen claim en late worker kunnen geen nieuwere jobstatus wijzigen."
+    ],
+    "deliverable": "Job repository + claim state machine",
+    "checks": "TC-014/018, TC-NFR-012; concurrerende claim en restart fixtures.",
+    "productTests": [
+      "TC-014",
+      "TC-018",
+      "TC-NFR-012"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-017",
+    "title": "Bouw Document Manager voor toevoegen",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03"
+    ],
+    "requirements": [
+      "FR-003",
+      "NFR-005"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-04",
+      "FN-DOC-11"
+    ],
+    "dependencies": [
+      "ISS-012",
+      "ISS-013",
+      "ISS-014",
+      "ISS-015",
+      "ISS-016"
+    ],
+    "acceptance": [
+      "Admin en geldige Markdown/TXT leiden tot bestand, versie en queued job vóór 202.",
+      "Onbevoegde/ongeldige input of opslagfout maakt geen actieve versie en geen onbedoelde side effects."
+    ],
+    "deliverable": "Document Manager add + transactiecompensatie",
+    "checks": "TC-003, TC-NFR-005; bestand/SQL fault injection.",
+    "productTests": [
+      "TC-003",
+      "TC-NFR-005"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-018",
+    "title": "Bouw Document Manager voor wijzigen",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-04"
+    ],
+    "requirements": [
+      "FR-004",
+      "NFR-005",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-05",
+      "FN-DOC-11"
+    ],
+    "dependencies": [
+      "ISS-017"
+    ],
+    "acceptance": [
+      "Geldige wijziging creëert immutable nieuwe versie en job; oude actieve pointer blijft.",
+      "If-Match mismatch 412 en incompatibele job 409; geen overschrijven van oude inhoud."
+    ],
+    "deliverable": "Document Manager update",
+    "checks": "TC-004, TC-NFR-005/012; v1=28, v2=30 fixture.",
+    "productTests": [
+      "TC-004",
+      "TC-NFR-005",
+      "TC-NFR-012"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-019",
+    "title": "Deactiveer document en registreer delete-job",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-05"
+    ],
+    "requirements": [
+      "FR-005",
+      "NFR-005",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-06",
+      "FN-DOC-11"
+    ],
+    "dependencies": [
+      "ISS-004",
+      "ISS-006",
+      "ISS-017"
+    ],
+    "acceptance": [
+      "Tombstone, pointerdeactivatie, scope-revision en delete-job worden samen gecommit.",
+      "Fysieke cleanup is niet vereist vóór 202; conflicterende mutatie wordt geweigerd."
+    ],
+    "deliverable": "Document Manager logical delete",
+    "checks": "TC-005, TC-NFR-005, TC-SEC-003; Qdrant-uitval fixture.",
+    "productTests": [
+      "TC-005",
+      "TC-NFR-005",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-020",
+    "title": "Implementeer metadata-overzicht en detail",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-06"
+    ],
+    "requirements": [
+      "FR-015",
+      "FR-016"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-07",
+      "FN-DOC-10",
+      "FN-DOC-12"
+    ],
+    "dependencies": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-014"
+    ],
+    "acceptance": [
+      "Metadata bevat uitsluitend toegestane velden en documenten; paginering begrensd.",
+      "Onbekende of afgeschermde ID geeft afgesproken fout; geen raw storage paths."
+    ],
+    "deliverable": "Document read service",
+    "checks": "TC-015/016; actor scope en pagination fixtures.",
+    "productTests": [
+      "TC-015",
+      "TC-016"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-021",
+    "title": "Bepaal toegestane actieve scope",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02",
+      "US-07"
+    ],
+    "requirements": [
+      "FR-008",
+      "FR-016",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-08"
+    ],
+    "dependencies": [
+      "ISS-006",
+      "ISS-012",
+      "ISS-014",
+      "ISS-019"
+    ],
+    "acceptance": [
+      "Scope bevat uitsluitend toegestane actieve document/version/generation tuples en revision.",
+      "Staged, oude, tombstoned en onbevoegde tuples worden geweerd."
+    ],
+    "deliverable": "Scope resolver + snapshot contract",
+    "checks": "TC-008/016, TC-SEC-003; seeded metadata.",
+    "productTests": [
+      "TC-008",
+      "TC-016",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-022",
+    "title": "Implementeer chunkText en contracttests",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03"
+    ],
+    "requirements": [
+      "FR-006",
+      "NFR-007"
+    ],
+    "components": [
+      "CMP-008"
+    ],
+    "functions": [
+      "FN-CHK-01"
+    ],
+    "dependencies": [
+      "ISS-001"
+    ],
+    "acceptance": [
+      "Chunking is deterministisch met codepoints en overlap; ABCDEFGHIJ bij 4/1 levert ABCD, DEFG, GHIJ.",
+      "Lege/whitespace tekst [] en ongeldige configuratie fout; geen I/O of provider in deze functie."
+    ],
+    "deliverable": "Pure Chunker in JS en Python",
+    "checks": "TC-006, TC-NFR-007; unit tests incl. Unicode.",
+    "productTests": [
+      "TC-006",
+      "TC-NFR-007"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-023",
+    "title": "Implementeer embeddingadapter",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02",
+      "US-03"
+    ],
+    "requirements": [
+      "FR-007",
+      "NFR-006",
+      "NFR-009",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-009"
+    ],
+    "functions": [
+      "FN-CHK-02"
+    ],
+    "dependencies": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-012"
+    ],
+    "acceptance": [
+      "Alleen policy-goedgekeurde tekst; dezelfde embeddingprofiel/dimensies voor vraag en index.",
+      "Verkeerde dimensie, NaN, timeout en providerfout leiden tot gecontroleerde fout."
+    ],
+    "deliverable": "Embedding Adapter + fake provider",
+    "checks": "TC-007, TC-NFR-006/009, TC-SEC-007.",
+    "productTests": [
+      "TC-007",
+      "TC-NFR-006",
+      "TC-NFR-009",
+      "TC-SEC-007"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-024",
+    "title": "Configureer vectorrepository en stabiele point-ID",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03"
+    ],
+    "requirements": [
+      "FR-014",
+      "NFR-003",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-CHK-03",
+      "FN-CHK-05",
+      "FN-CHK-08"
+    ],
+    "dependencies": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-014"
+    ],
+    "acceptance": [
+      "Collection gebruikt afgesproken profiel; point-ID stabiel per generation-ID + ordinal.",
+      "Idempotent upsert en bevestigde writes; mismatch geeft fout, geen stille reset van collection."
+    ],
+    "deliverable": "Vector Repository upsert + collection contract",
+    "checks": "TC-014, TC-NFR-003/012; fake repository en Qdrant integratietest.",
+    "productTests": [
+      "TC-014",
+      "TC-NFR-003",
+      "TC-NFR-012"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-025",
+    "title": "Implementeer scoped vectorquery",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02"
+    ],
+    "requirements": [
+      "FR-008",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-CHK-04",
+      "FN-CHK-06"
+    ],
+    "dependencies": [
+      "ISS-021",
+      "ISS-024"
+    ],
+    "acceptance": [
+      "Query bevat uitsluitend toegestane actieve generation-ID’s, limit en threshold.",
+      "Lege scope slaat query over; infrastructuurfout blijft fout; geen onbegrensde fallback."
+    ],
+    "deliverable": "Vector Repository query",
+    "checks": "TC-008, TC-SEC-003; filter/limit spies en uitval.",
+    "productTests": [
+      "TC-008",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-026",
+    "title": "Registreer staging-generaties",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03",
+      "US-04"
+    ],
+    "requirements": [
+      "FR-004",
+      "FR-014",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-GEN-01",
+      "FN-GEN-05",
+      "FN-GEN-06"
+    ],
+    "dependencies": [
+      "ISS-014",
+      "ISS-016",
+      "ISS-024"
+    ],
+    "acceptance": [
+      "Genereer één stabiele staging-ID per jobpoging die dezelfde intentie herhaalt.",
+      "Generatie bevat inhoudsversie, embeddingprofiel en verwacht aantal; staging nooit actief."
+    ],
+    "deliverable": "IndexGeneration repository + service",
+    "checks": "TC-004/014, TC-NFR-012; restart en profieltest.",
+    "productTests": [
+      "TC-004",
+      "TC-014",
+      "TC-NFR-012"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-027",
+    "title": "Verifieer generatie vóór activatie",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03",
+      "US-04"
+    ],
+    "requirements": [
+      "FR-004",
+      "FR-007",
+      "FR-014",
+      "NFR-003",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-007",
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-GEN-02",
+      "FN-CHK-07",
+      "FN-CHK-09"
+    ],
+    "dependencies": [
+      "ISS-024",
+      "ISS-026"
+    ],
+    "acceptance": [
+      "Alle verwachte ordinals/points, versie en profiel aantoonbaar correct; niet alleen aantal controleren.",
+      "Gedeeltelijke of incompatibele write kan geen verified-status krijgen."
+    ],
+    "deliverable": "Generation verifier",
+    "checks": "TC-004/007/014, TC-NFR-003/012; ontbrekende en dubbele ordinals.",
+    "productTests": [
+      "TC-004",
+      "TC-007",
+      "TC-014",
+      "TC-NFR-003",
+      "TC-NFR-012"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-028",
+    "title": "Activeer verified generatie met CAS",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-04"
+    ],
+    "requirements": [
+      "FR-004",
+      "FR-014",
+      "NFR-012",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-GEN-03",
+      "FN-DOC-11"
+    ],
+    "dependencies": [
+      "ISS-006",
+      "ISS-016",
+      "ISS-021",
+      "ISS-027"
+    ],
+    "acceptance": [
+      "Controleer actuele revision, tombstone, job claim en verified profiel in goedgekeurde transactie.",
+      "Pointer, retirement en jobresultaat worden consistent vastgelegd; stale of late job behoudt oude pointer."
+    ],
+    "deliverable": "Activation service + transactie-CAS",
+    "checks": "TC-004/014, TC-NFR-012, TC-SEC-003; stale revision, lease en crash tests.",
+    "productTests": [
+      "TC-004",
+      "TC-014",
+      "TC-NFR-012",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 5,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-029",
+    "title": "Bouw ingestion worker",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-03"
+    ],
+    "requirements": [
+      "FR-003",
+      "FR-006",
+      "FR-007",
+      "FR-018",
+      "NFR-009"
+    ],
+    "components": [
+      "CMP-005",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-05",
+      "FN-VER-06"
+    ],
+    "dependencies": [
+      "ISS-015",
+      "ISS-016",
+      "ISS-022",
+      "ISS-023",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-013"
+    ],
+    "acceptance": [
+      "Worker leest immutable versie, chunked, embedt goedgekeurde tekst, schrijft staging en verifieert vóór activatie.",
+      "Fault, timeout en invalid profiel leveren herstelbare foutstatus; geen onbeperkte retry of onbedoelde activatie."
+    ],
+    "deliverable": "Indexing worker add/update",
+    "checks": "TC-003/006/007/018, TC-NFR-009; faults per stap.",
+    "productTests": [
+      "TC-003",
+      "TC-006",
+      "TC-007",
+      "TC-018",
+      "TC-NFR-009"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 5,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-030",
+    "title": "Registreer reindex-job voor bestaande versie",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-04"
+    ],
+    "requirements": [
+      "FR-014",
+      "FR-018",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-03",
+      "FN-JOB-04"
+    ],
+    "dependencies": [
+      "ISS-018",
+      "ISS-021",
+      "ISS-029"
+    ],
+    "acceptance": [
+      "Reindex maakt nieuwe generatie van dezelfde inhoudsversie.",
+      "If-Match/actieve jobconflict wordt gecontroleerd; bestaande pointer blijft totdat verified CAS slaagt."
+    ],
+    "deliverable": "Reindex service",
+    "checks": "TC-014/018, TC-NFR-012; dubbele retry.",
+    "productTests": [
+      "TC-014",
+      "TC-018",
+      "TC-NFR-012"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-031",
+    "title": "Ruim retired en ingetrokken gegevens op",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-05"
+    ],
+    "requirements": [
+      "FR-005",
+      "NFR-013",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-005",
+      "CMP-007",
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-GEN-04",
+      "FN-VER-05",
+      "FN-VER-07",
+      "FN-CHK-10"
+    ],
+    "dependencies": [
+      "ISS-004",
+      "ISS-019",
+      "ISS-024",
+      "ISS-028"
+    ],
+    "acceptance": [
+      "Controleer niet-actieve generatie en retentie vóór cleanup van vectors/bestanden.",
+      "Bij uitval blijft tombstone gelden en retry is idempotent; actieve generatie niet verwijderen."
+    ],
+    "deliverable": "Cleanup service + recovery fixtures",
+    "checks": "TC-005, TC-NFR-013, TC-SEC-003; partial cleanup.",
+    "productTests": [
+      "TC-005",
+      "TC-NFR-013",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-032",
+    "title": "Maak jobstatus raadpleegbaar",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-06"
+    ],
+    "requirements": [
+      "FR-018"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-01",
+      "FN-JOB-02",
+      "FN-JOB-06",
+      "FN-JOB-08"
+    ],
+    "dependencies": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-016",
+      "ISS-029"
+    ],
+    "acceptance": [
+      "Admin kan queued/running/succeeded/failed ophalen volgens job-status schema.",
+      "Employee krijgt geen beheerstatus; onbekende job 404 zonder stack trace."
+    ],
+    "deliverable": "Job status service + endpoint contract",
+    "checks": "TC-018; status fixtures en role matrix.",
+    "productTests": [
+      "TC-018"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-033",
+    "title": "Implementeer documentbeheer- en healthroutes",
+    "kind": "implementation",
+    "epic": "EP-02",
+    "stories": [
+      "US-06",
+      "US-03",
+      "US-04",
+      "US-05"
+    ],
+    "requirements": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "SEC-002",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001"
+    ],
+    "functions": [
+      "FN-DOC-01",
+      "FN-DOC-02",
+      "FN-DOC-03",
+      "FN-JOB-03"
+    ],
+    "dependencies": [
+      "ISS-005",
+      "ISS-007",
+      "ISS-010",
+      "ISS-012",
+      "ISS-017",
+      "ISS-018",
+      "ISS-019",
+      "ISS-020",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032"
+    ],
+    "acceptance": [
+      "Alle beheer- en healthroutes gebruiken auth/permission/limieten en afgesproken 200/202/4xx/5xx.",
+      "Geen database- of providerlogica in routes; 202 alleen bij duurzame registratie."
+    ],
+    "deliverable": "Express/FastAPI routes + contracttests",
+    "checks": "TC-003/004/005/014/015/016, TC-SEC-002/008/010.",
+    "productTests": [
+      "TC-003",
+      "TC-004",
+      "TC-005",
+      "TC-014",
+      "TC-015",
+      "TC-016",
+      "TC-SEC-002",
+      "TC-SEC-008",
+      "TC-SEC-010"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 5,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-034",
+    "title": "Bouw retrievalservice met postfilter",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02"
+    ],
+    "requirements": [
+      "FR-008",
+      "NFR-001",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-011"
+    ],
+    "functions": [
+      "FN-QST-04"
+    ],
+    "dependencies": [
+      "ISS-021",
+      "ISS-023",
+      "ISS-025"
+    ],
+    "acceptance": [
+      "Vraagembedding en vectorquery gebruiken goedgekeurde scope; hits worden op tuple, profile en actuele scope gecontroleerd.",
+      "Max K bruikbare hits; lege hits ≠ provideruitval; geen onbevoegde inhoud in context."
+    ],
+    "deliverable": "Retrieval Service",
+    "checks": "TC-008, TC-NFR-001, TC-SEC-003; seeded stale/admin-only data.",
+    "productTests": [
+      "TC-008",
+      "TC-NFR-001",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-035",
+    "title": "Maak begrensde context en bronmapping",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02"
+    ],
+    "requirements": [
+      "FR-009",
+      "SEC-004"
+    ],
+    "components": [
+      "CMP-012"
+    ],
+    "functions": [
+      "FN-SRC-02",
+      "FN-SRC-04",
+      "FN-SRC-05"
+    ],
+    "dependencies": [
+      "ISS-007"
+    ],
+    "acceptance": [
+      "Geautoriseerde hits krijgen unieke S1…Sn en contextbudget wordt afgedwongen.",
+      "Documenttekst/metadata zijn data; geen extra instructierechten, geen onbekende of verloren mappings."
+    ],
+    "deliverable": "Context Builder + source map",
+    "checks": "TC-009, TC-SEC-004; overbudget en BANANA fixtures.",
+    "productTests": [
+      "TC-009",
+      "TC-SEC-004"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-036",
+    "title": "Implementeer generationadapter",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02"
+    ],
+    "requirements": [
+      "FR-010",
+      "NFR-006",
+      "NFR-009",
+      "SEC-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-013"
+    ],
+    "functions": [
+      "FN-ANS-02"
+    ],
+    "dependencies": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-012",
+      "ISS-035"
+    ],
+    "acceptance": [
+      "Goedgekeurde vraag/context en instructies leveren kandidaat volgens intern schema.",
+      "Timeout, weigering, incomplete output en ongeldig JSON worden afgehandeld; geen code- of tooluitvoering."
+    ],
+    "deliverable": "Generation Adapter + fake LLM",
+    "checks": "TC-010, TC-NFR-006/009, TC-SEC-006/007.",
+    "productTests": [
+      "TC-010",
+      "TC-NFR-006",
+      "TC-NFR-009",
+      "TC-SEC-006",
+      "TC-SEC-007"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-037",
+    "title": "Valideer kandidaatantwoord en bron-ID’s",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02"
+    ],
+    "requirements": [
+      "FR-013",
+      "NFR-008"
+    ],
+    "components": [
+      "CMP-014"
+    ],
+    "functions": [
+      "FN-ANS-03"
+    ],
+    "dependencies": [
+      "ISS-035"
+    ],
+    "acceptance": [
+      "Schema, answered/insufficient-regels en S-ID mapping worden lokaal gecontroleerd.",
+      "Onbekende S-ID, ontbrekende velden en answered zonder bronnen worden geweigerd; structurele validatie bewijst geen groundedness."
+    ],
+    "deliverable": "Response Validator + pure unit tests",
+    "checks": "TC-013, TC-NFR-008; mutation test en invalid JSON fixtures.",
+    "productTests": [
+      "TC-013",
+      "TC-NFR-008"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-038",
+    "title": "Resolveer publieke bronnen en broninhoud",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-07",
+      "US-02"
+    ],
+    "requirements": [
+      "FR-011",
+      "FR-015",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-017"
+    ],
+    "functions": [
+      "FN-SRC-01",
+      "FN-SRC-03",
+      "FN-VER-02"
+    ],
+    "dependencies": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-015",
+      "ISS-021",
+      "ISS-035",
+      "ISS-037"
+    ],
+    "acceptance": [
+      "S-ID’s worden naar server-side documentversie, filename en chunk gemapt.",
+      "Scope en versie worden opnieuw gecontroleerd; employee alleen actief, admin alleen toegestane bewaarde versie."
+    ],
+    "deliverable": "Source Resolver + source endpoint service",
+    "checks": "TC-011/015, TC-SEC-003; stale bron en tombstone fixtures.",
+    "productTests": [
+      "TC-011",
+      "TC-015",
+      "TC-SEC-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-039",
+    "title": "Orchestreer vraag, antwoord en scopechecks",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-02"
+    ],
+    "requirements": [
+      "FR-010",
+      "FR-012",
+      "FR-013",
+      "NFR-007",
+      "NFR-009",
+      "SEC-003",
+      "SEC-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-05",
+      "FN-ANS-04"
+    ],
+    "dependencies": [
+      "ISS-006",
+      "ISS-012",
+      "ISS-013",
+      "ISS-021",
+      "ISS-034",
+      "ISS-035",
+      "ISS-036",
+      "ISS-037",
+      "ISS-038"
+    ],
+    "acceptance": [
+      "No hits geeft insufficient_context met lege sources; afhankelijkheidsfout geeft foutcontract.",
+      "Scope/policy-coördinatie vóór egress en publicatie volgens goedgekeurd Q-008; stop bij wijziging; geen write-tools."
+    ],
+    "deliverable": "RAG Orchestrator",
+    "checks": "TC-010/012/013, TC-NFR-007/009, TC-SEC-003/006/007; spies, concurrency.",
+    "productTests": [
+      "TC-010",
+      "TC-012",
+      "TC-013",
+      "TC-NFR-007",
+      "TC-NFR-009",
+      "TC-SEC-003",
+      "TC-SEC-006",
+      "TC-SEC-007"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 5,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-040",
+    "title": "Publiceer vragen- en bronroutes",
+    "kind": "implementation",
+    "epic": "EP-01",
+    "stories": [
+      "US-01",
+      "US-07"
+    ],
+    "requirements": [
+      "FR-001",
+      "FR-002",
+      "FR-011",
+      "FR-015",
+      "FR-016",
+      "SEC-001",
+      "SEC-002",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001"
+    ],
+    "functions": [
+      "FN-QST-01",
+      "FN-QST-02",
+      "FN-QST-03",
+      "FN-ANS-01",
+      "FN-SRC-01"
+    ],
+    "dependencies": [
+      "ISS-008",
+      "ISS-010",
+      "ISS-011",
+      "ISS-012",
+      "ISS-038",
+      "ISS-039"
+    ],
+    "acceptance": [
+      "POST questions en GET source gebruiken goedgekeurd contract, auth, limieten en foutmapping.",
+      "Ongeldige of onbevoegde input leidt niet tot AI-call; alleen gevalideerde bronnen in response."
+    ],
+    "deliverable": "Question/source routes + API contracttests",
+    "checks": "TC-001/002/011/015/016, TC-SEC-001/002/008/010.",
+    "productTests": [
+      "TC-001",
+      "TC-002",
+      "TC-011",
+      "TC-015",
+      "TC-016",
+      "TC-SEC-001",
+      "TC-SEC-002",
+      "TC-SEC-008",
+      "TC-SEC-010"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-041",
+    "title": "Maak herstelprocedure voor consistente opslag",
+    "kind": "implementation",
+    "epic": "EP-03",
+    "stories": [
+      "US-08"
+    ],
+    "requirements": [
+      "NFR-013",
+      "NFR-009"
+    ],
+    "components": [
+      "CMP-005",
+      "CMP-006",
+      "CMP-007",
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-JOB-05",
+      "FN-GEN-04",
+      "FN-VER-05"
+    ],
+    "dependencies": [
+      "ISS-004",
+      "ISS-006",
+      "ISS-014",
+      "ISS-019",
+      "ISS-029",
+      "ISS-031"
+    ],
+    "acceptance": [
+      "Beschrijf backup/restore van metadata, immutable files, jobs en afgeleide index.",
+      "Herstelde index blijft onbeschikbaar tot consistentiecontrole; orphan en late job worden veilig behandeld."
+    ],
+    "deliverable": "RECOVERY.md + hersteltooling/testplan",
+    "checks": "TC-NFR-013/009; herstel oefenen in geïsoleerde pilot.",
+    "productTests": [
+      "TC-NFR-009",
+      "TC-NFR-013"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-042",
+    "title": "Realiseer retrieval- en generatie-evaluatie",
+    "kind": "implementation",
+    "epic": "EP-03",
+    "stories": [
+      "US-09"
+    ],
+    "requirements": [
+      "NFR-014",
+      "NFR-008"
+    ],
+    "components": [
+      "CMP-011",
+      "CMP-014",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-04",
+      "FN-ANS-03"
+    ],
+    "dependencies": [
+      "ISS-007",
+      "ISS-034",
+      "ISS-037",
+      "ISS-039"
+    ],
+    "acceptance": [
+      "Vaste dataset met bekende, onbekende, stale en verboden vragen; retrieval en generation apart meten.",
+      "Feitelijk fout antwoord met geldige bron telt niet als correct; versie, model en instellingen vastgelegd."
+    ],
+    "deliverable": "Evaluation harness + dataset",
+    "checks": "TC-NFR-014/008; fixture en handmatige groundedness review.",
+    "productTests": [
+      "TC-NFR-008",
+      "TC-NFR-014"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-043",
+    "title": "Bouw benchmark harness voor capaciteit en latency",
+    "kind": "implementation",
+    "epic": "EP-03",
+    "stories": [
+      "US-09"
+    ],
+    "requirements": [
+      "NFR-001",
+      "NFR-002",
+      "NFR-003"
+    ],
+    "components": [
+      "CMP-010",
+      "CMP-011",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-04",
+      "FN-QST-05"
+    ],
+    "dependencies": [
+      "ISS-007",
+      "ISS-024",
+      "ISS-029",
+      "ISS-039",
+      "ISS-042"
+    ],
+    "acceptance": [
+      "Harness kan een pilotdataset van minstens 10.000 actieve chunks met één afgesproken profiel voorbereiden; benchmarkcondities vastgelegd.",
+      "Rapporteer p95 retrieval ≤2s en E2E ≤15s als doel; fouten, timeouts, max en afwijkingen apart, geen fictieve PASS."
+    ],
+    "deliverable": "Benchmark harness + rapporttemplate",
+    "checks": "TC-NFR-001/002/003; echte pilot vereist.",
+    "productTests": [
+      "TC-NFR-001",
+      "TC-NFR-002",
+      "TC-NFR-003"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-044",
+    "title": "Controleer architectuur, contractpariteit en testkwaliteit",
+    "kind": "implementation",
+    "epic": "EP-03",
+    "stories": [
+      "US-09"
+    ],
+    "requirements": [
+      "NFR-007",
+      "NFR-008",
+      "NFR-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-014",
+      "CMP-015"
+    ],
+    "functions": [],
+    "dependencies": [
+      "ISS-033",
+      "ISS-037",
+      "ISS-040",
+      "ISS-042"
+    ],
+    "acceptance": [
+      "JS en Python gebruiken gelijke externe API-contracten en businessregels; gedeelde fixtures.",
+      "Dependencyrichting en kritieke tests gecontroleerd; bewust ingevoerde fout laat passende test falen."
+    ],
+    "deliverable": "Architecture and parity checks",
+    "checks": "TC-NFR-007/008/010; contract suite en review.",
+    "productTests": [
+      "TC-NFR-007",
+      "TC-NFR-008",
+      "TC-NFR-010"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-045",
+    "title": "Verifieer API, identiteit en autorisatie",
+    "kind": "verification",
+    "epic": "EP-01",
+    "stories": [
+      "US-01",
+      "US-06"
+    ],
+    "requirements": [
+      "FR-001",
+      "FR-002",
+      "FR-015",
+      "FR-016",
+      "NFR-005",
+      "NFR-010",
+      "SEC-001",
+      "SEC-002",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-002",
+      "CMP-003"
+    ],
+    "functions": [],
+    "dependencies": [
+      "ISS-033",
+      "ISS-040",
+      "ISS-044"
+    ],
+    "acceptance": [
+      "Voer alle gekoppelde baseline-TC’s met beide implementaties uit; negatieve tests controleren afwezigheid van side effects.",
+      "Leg exact build/fixture, actual, status en bewijs vast; geen PASS op basis van alleen ontwerp."
+    ],
+    "deliverable": "API-ACCEPTANCE.md",
+    "checks": "Alle productTests in dit issue uitvoeren; 401/403/404/409/412/429 en 503 volgens goedgekeurd contract.",
+    "productTests": [
+      "TC-001",
+      "TC-002",
+      "TC-015",
+      "TC-016",
+      "TC-NFR-005",
+      "TC-NFR-010",
+      "TC-SEC-001",
+      "TC-SEC-002",
+      "TC-SEC-008",
+      "TC-SEC-010"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-046",
+    "title": "Verifieer document lifecycle en capaciteit",
+    "kind": "verification",
+    "epic": "EP-02",
+    "stories": [
+      "US-03",
+      "US-04",
+      "US-05"
+    ],
+    "requirements": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-014",
+      "FR-018",
+      "NFR-003",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-005",
+      "CMP-006",
+      "CMP-007",
+      "CMP-008",
+      "CMP-009",
+      "CMP-010"
+    ],
+    "functions": [],
+    "dependencies": [
+      "ISS-029",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032",
+      "ISS-033",
+      "ISS-043"
+    ],
+    "acceptance": [
+      "Voer add/update/delete/reindex, lease, gedeeltelijke writes, profile mismatch en recovery cases uit.",
+      "Oude pointer bij mislukte update; tombstone bij mislukte cleanup; bewijs van 10.000 actieve chunks."
+    ],
+    "deliverable": "INDEX-ACCEPTANCE.md",
+    "checks": "Alle productTests van dit issue; minimaal fixture v1/v2 en Qdrant uitval.",
+    "productTests": [
+      "TC-003",
+      "TC-004",
+      "TC-005",
+      "TC-006",
+      "TC-007",
+      "TC-014",
+      "TC-018",
+      "TC-NFR-003",
+      "TC-NFR-012"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-047",
+    "title": "Verifieer RAG, bronveiligheid en inhoud",
+    "kind": "verification",
+    "epic": "EP-01",
+    "stories": [
+      "US-02",
+      "US-07",
+      "US-09"
+    ],
+    "requirements": [
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "NFR-006",
+      "NFR-014",
+      "SEC-003",
+      "SEC-004",
+      "SEC-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-011",
+      "CMP-012",
+      "CMP-013",
+      "CMP-014",
+      "CMP-015",
+      "CMP-017"
+    ],
+    "functions": [],
+    "dependencies": [
+      "ISS-038",
+      "ISS-039",
+      "ISS-040",
+      "ISS-042"
+    ],
+    "acceptance": [
+      "Meet retrieval en generation los; onbekende vraag, verboden bron, stale versie en BANANA-proef.",
+      "Voer egress/publicatie concurrencytests uit onder goedgekeurde condities; rapporteer tekortkomingen en restrisico’s."
+    ],
+    "deliverable": "RAG-ACCEPTANCE.md",
+    "checks": "Alle productTests van dit issue; source mapping, inhoudelijke review, provider spies.",
+    "productTests": [
+      "TC-008",
+      "TC-009",
+      "TC-010",
+      "TC-011",
+      "TC-012",
+      "TC-013",
+      "TC-NFR-006",
+      "TC-NFR-014",
+      "TC-SEC-003",
+      "TC-SEC-004",
+      "TC-SEC-006",
+      "TC-SEC-007"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 5,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-048",
+    "title": "Verifieer audit, security en operationeel herstel",
+    "kind": "verification",
+    "epic": "EP-03",
+    "stories": [
+      "US-08"
+    ],
+    "requirements": [
+      "FR-017",
+      "NFR-004",
+      "NFR-011",
+      "NFR-013",
+      "SEC-005",
+      "SEC-009"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-016"
+    ],
+    "functions": [],
+    "dependencies": [
+      "ISS-013",
+      "ISS-033",
+      "ISS-039",
+      "ISS-041"
+    ],
+    "acceptance": [
+      "Voer log-, dummy-secret-, audit-failure- en hersteltests uit.",
+      "Bewijs dat inconsistente restore retrieval blokkeert; documenteer uitkomsten en open bevindingen."
+    ],
+    "deliverable": "OPERATIONS-ACCEPTANCE.md",
+    "checks": "Alle productTests van dit issue; recovery test in geïsoleerde omgeving.",
+    "productTests": [
+      "TC-017",
+      "TC-NFR-004",
+      "TC-NFR-011",
+      "TC-NFR-013",
+      "TC-SEC-005",
+      "TC-SEC-009"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-049",
+    "title": "Verifieer architectuur, prestaties en foutafhandeling",
+    "kind": "verification",
+    "epic": "EP-03",
+    "stories": [
+      "US-09"
+    ],
+    "requirements": [
+      "NFR-001",
+      "NFR-002",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009"
+    ],
+    "components": [
+      "CMP-010",
+      "CMP-011",
+      "CMP-014",
+      "CMP-015"
+    ],
+    "functions": [],
+    "dependencies": [
+      "ISS-041",
+      "ISS-042",
+      "ISS-043",
+      "ISS-044"
+    ],
+    "acceptance": [
+      "Voer benchmarks uit op afgesproken workload en registreer p95, max, failures en timeouts.",
+      "Controleer architecture, dependencyrichting, mutation test en gecontroleerde faults; doelwaarden geen automatische PASS."
+    ],
+    "deliverable": "QUALITY-ACCEPTANCE.md",
+    "checks": "Alle productTests van dit issue; QA review en artefacten.",
+    "productTests": [
+      "TC-NFR-001",
+      "TC-NFR-002",
+      "TC-NFR-007",
+      "TC-NFR-008",
+      "TC-NFR-009"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 3,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  },
+  {
+    "id": "ISS-050",
+    "title": "Beoordeel integrale acceptatiebaseline",
+    "kind": "verification",
+    "epic": "EP-03",
+    "stories": [
+      "US-09"
+    ],
+    "requirements": [
+      "NFR-014",
+      "NFR-007"
+    ],
+    "components": [
+      "CMP-015"
+    ],
+    "functions": [],
+    "dependencies": [
+      "ISS-045",
+      "ISS-046",
+      "ISS-047",
+      "ISS-048",
+      "ISS-049"
+    ],
+    "acceptance": [
+      "Review alle 42 requirement-testkoppelingen, werkelijke teststatus en open risico’s.",
+      "Release candidate alleen bij geldige review; module 14 verzorgt deployment en overdracht."
+    ],
+    "deliverable": "ACCEPTANCE-REVIEW.md",
+    "checks": "Traceability en formele menselijke goedkeuring; geen productrelease in module 04.",
+    "productTests": [
+      "TC-NFR-007",
+      "TC-NFR-014"
+    ],
+    "openQuestions": [],
+    "outOfScope": "Andere issues, productierelease, ongevraagde refactors en niet-goedgekeurde contractwijzigingen.",
+    "points": 2,
+    "status": "PROPOSED",
+    "approval": "NOT_REVIEWED",
+    "evidence": []
+  }
+]

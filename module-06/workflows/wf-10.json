@@ -1,0 +1,49 @@
+{
+  "name": "WF-10 — Error workflow",
+  "nodes": [
+    {
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "059c4731-da2e-5fb7-ad12-c1851a0ea459",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Maak incident record",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(i=>({json:{workflowId:i.json.workflow?.id??null,executionId:i.json.execution?.id??null,status:'FAILED',category:'WORKFLOW_ERROR',evidence:'inspecteer execution in n8n',retryAutomatically:false}}));"
+      },
+      "id": "0106a0a7-1315-5453-89e8-c7dc54911270",
+      "position": [
+        260,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Maak incident record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

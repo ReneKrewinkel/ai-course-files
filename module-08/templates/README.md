@@ -1,0 +1,15 @@
+# Templates — Module 08
+
+Gebruik de volgende bestanden als startpunt. Vervang placeholders en bewaar altijd de oorspronkelijke baseline.
+
+- [SKILL-TEMPLATE.md](SKILL-TEMPLATE.md)
+- [SKILL-CONTRACT-TEMPLATE.json](SKILL-CONTRACT-TEMPLATE.json)
+- [ISSUE-SKILL-PLAN.md](ISSUE-SKILL-PLAN.md)
+- [RULE-REGISTER.md](RULE-REGISTER.md)
+- [CONFLICT-REGISTER.md](CONFLICT-REGISTER.md)
+- [EVIDENCE-TEMPLATE.json](EVIDENCE-TEMPLATE.json)
+- [REVIEW-REPORT.md](REVIEW-REPORT.md)
+- [TEST-RESULTS.md](TEST-RESULTS.md)
+- [BEHAVIOR-TEST-PLAN.md](BEHAVIOR-TEST-PLAN.md)
+- [CONTEXT-MANIFEST.md](CONTEXT-MANIFEST.md)
+- [README-TEMPLATE.md](README-TEMPLATE.md)

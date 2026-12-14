@@ -1,0 +1,6 @@
+{
+  "document": {"documentId":"doc-holidays","revision":7,"tombstone":false,"activeVersion":1,"activeGenerationId":"gen-1"},
+  "job": {"jobId":"job-321","documentId":"doc-holidays","targetVersion":2,"generationId":"gen-2","expectedRevision":7,"type":"update","status":"running","claimToken":"test-claim-1","leaseExpiresAtMs":2000},
+  "generation": {"generationId":"gen-2","documentId":"doc-holidays","version":2,"status":"verified","profileId":"profile-test","expectedChunkCount":3,"verifiedChunkCount":3},
+  "worker": {"jobId":"job-321","claimToken":"test-claim-1","nowMs":1000,"profileId":"profile-test"}
+}

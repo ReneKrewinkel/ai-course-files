@@ -1,0 +1,149 @@
+{
+  "id": "S21",
+  "name": "documentation-as-code",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [
+    "S02"
+  ],
+  "activation": "Bij README, featurebeschrijving, API-documentatie, release notes en completion reports.",
+  "objective": "Documenteer aantoonbaar gerealiseerde functionaliteit.",
+  "inputs": [
+    "Approved issue, requirement and code revision",
+    "Actual test evidence",
+    "Documentation template and source references"
+  ],
+  "outputs": [
+    "Documentation change",
+    "Link/status review",
+    "Explicit limitations"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S21-R01",
+      "level": "MUST",
+      "text": "Describe only implemented and observed behavior as implemented. Separate proposals, examples, tested behavior and known limitations."
+    },
+    {
+      "id": "S21-R02",
+      "level": "MUST",
+      "text": "Keep feature documentation traceable to issue, requirements, contract, version and actual test status. Use relative links to bundled resources where practical."
+    },
+    {
+      "id": "S21-R03",
+      "level": "MUST",
+      "text": "Never invent installation success, test results, deployment, benchmark numbers or product capabilities; update docs with the change."
+    },
+    {
+      "id": "S21-R04",
+      "level": "MUST NOT",
+      "text": "Describe planned features as implemented."
+    },
+    {
+      "id": "S21-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S21-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "Source code, current version or test evidence is unavailable.",
+    "A documentation claim conflicts with implementation or approved design.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S21-G01",
+      "name": "Trace",
+      "criterion": "Each feature claim maps to a source and status.",
+      "evidence": "Show reviewed source links and version."
+    },
+    {
+      "id": "S21-G02",
+      "name": "Links",
+      "criterion": "Relative references resolve and unsupported claims are marked.",
+      "evidence": "Show link check and manual accuracy review."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [
+      "ISS-001",
+      "ISS-002",
+      "ISS-003",
+      "ISS-004",
+      "ISS-005",
+      "ISS-006",
+      "ISS-007",
+      "ISS-044",
+      "ISS-050"
+    ],
+    "languageConditional": false,
+    "requirementIds": [
+      "FR-004",
+      "FR-005",
+      "FR-007",
+      "FR-008",
+      "FR-010",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-006",
+      "NFR-007",
+      "NFR-008",
+      "NFR-010",
+      "NFR-012",
+      "NFR-013",
+      "NFR-014",
+      "SEC-001",
+      "SEC-002",
+      "SEC-003",
+      "SEC-007",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "candidateId": "S21"
+  },
+  "example": "The module 05 live MCP test remained open; documentation MUST NOT describe it as passed."
+}

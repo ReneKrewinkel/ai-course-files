@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="306pt" height="493pt"
+ viewBox="0.00 0.00 305.96 492.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 468.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-468.48 281.48,-468.48 281.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="128.5" y="-424" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">Expliciete data mapping</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#f7f7f4" stroke="#59616a" stroke-width="1.1" d="M175,-414C175,-414 82,-414 82,-414 76,-414 70,-408 70,-402 70,-402 70,-382 70,-382 70,-376 76,-370 82,-370 82,-370 175,-370 175,-370 181,-370 187,-376 187,-382 187,-382 187,-402 187,-402 187,-408 181,-414 175,-414"/>
+<text text-anchor="middle" x="128.5" y="-395.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Webhook body</text>
+<text text-anchor="middle" x="128.5" y="-382.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">question, limit</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M191,-333C191,-333 66,-333 66,-333 60,-333 54,-327 54,-321 54,-321 54,-301 54,-301 54,-295 60,-289 66,-289 66,-289 191,-289 191,-289 197,-289 203,-295 203,-301 203,-301 203,-321 203,-321 203,-327 197,-333 191,-333"/>
+<text text-anchor="middle" x="128.5" y="-314.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Map body</text>
+<text text-anchor="middle" x="128.5" y="-301.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Whitelist van velden</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M128.5,-369.83C128.5,-360.62 128.5,-349.7 128.5,-339.85"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="130.78,-339.73 128.5,-333.23 126.23,-339.73 130.78,-339.73"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M172,-252C172,-252 85,-252 85,-252 79,-252 73,-246 73,-240 73,-240 73,-220 73,-220 73,-214 79,-208 85,-208 85,-208 172,-208 172,-208 178,-208 184,-214 184,-220 184,-220 184,-240 184,-240 184,-246 178,-252 172,-252"/>
+<text text-anchor="middle" x="128.5" y="-233.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">HTTP Request</text>
+<text text-anchor="middle" x="128.5" y="-220.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">JSON body</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M128.5,-288.83C128.5,-279.62 128.5,-268.7 128.5,-258.85"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="130.78,-258.73 128.5,-252.23 126.23,-258.73 130.78,-258.73"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M117.36,-166.54C117.36,-166.54 29.64,-131.46 29.64,-131.46 24.07,-129.23 24.07,-124.77 29.64,-122.54 29.64,-122.54 117.36,-87.46 117.36,-87.46 122.93,-85.23 134.07,-85.23 139.64,-87.46 139.64,-87.46 227.36,-122.54 227.36,-122.54 232.93,-124.77 232.93,-129.23 227.36,-131.46 227.36,-131.46 139.64,-166.54 139.64,-166.54 134.07,-168.77 122.93,-168.77 117.36,-166.54"/>
+<text text-anchor="middle" x="128.5" y="-130.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Service</text>
+<text text-anchor="middle" x="128.5" y="-117.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Inputvalidatie</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M128.5,-207.58C128.5,-198.76 128.5,-188.14 128.5,-177.57"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="130.78,-177.52 128.5,-171.02 126.23,-177.52 130.78,-177.52"/>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M105.5,-36C105.5,-36 45.5,-36 45.5,-36 39.5,-36 33.5,-30 33.5,-24 33.5,-24 33.5,-12 33.5,-12 33.5,-6 39.5,0 45.5,0 45.5,0 105.5,0 105.5,0 111.5,0 117.5,-6 117.5,-12 117.5,-12 117.5,-24 117.5,-24 117.5,-30 111.5,-36 105.5,-36"/>
+<text text-anchor="middle" x="75.5" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Resultaat</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M110.7,-90.07C102.88,-74.28 93.92,-56.18 86.99,-42.21"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="88.89,-40.91 83.97,-36.1 84.82,-42.93 88.89,-40.91"/>
+<text text-anchor="middle" x="113.5" y="-57" font-family="DejaVu Sans" font-size="10.00">Geldig</text>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M213.5,-36C213.5,-36 151.5,-36 151.5,-36 145.5,-36 139.5,-30 139.5,-24 139.5,-24 139.5,-12 139.5,-12 139.5,-6 145.5,0 151.5,0 151.5,0 213.5,0 213.5,0 219.5,0 225.5,-6 225.5,-12 225.5,-12 225.5,-24 225.5,-24 225.5,-30 219.5,-36 213.5,-36"/>
+<text text-anchor="middle" x="182.5" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">400 / fout</text>
+</g>
+<!-- d&#45;&gt;f -->
+<g id="edge5" class="edge">
+<title>d&#45;&gt;f</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M146.63,-90.07C154.6,-74.28 163.73,-56.18 170.79,-42.21"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="172.97,-42.92 173.87,-36.1 168.91,-40.87 172.97,-42.92"/>
+<text text-anchor="middle" x="184.5" y="-57" font-family="DejaVu Sans" font-size="10.00">Ongeldig</text>
+</g>
+</g>
+</svg>

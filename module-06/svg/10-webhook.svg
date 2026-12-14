@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="452pt" height="591pt"
+ viewBox="0.00 0.00 451.96 590.96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(24.48 566.48)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-24.48,24.48 -24.48,-566.48 427.48,-566.48 427.48,24.48 -24.48,24.48"/>
+<text text-anchor="middle" x="164.5" y="-522" font-family="DejaVu Sans" font-size="20.00" fill="#17212b">WF&#45;09 / HTTP request&#45;response</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#e9eef4" stroke="#374f69" stroke-width="1.1" d="M237,-512C237,-512 166,-512 166,-512 160,-512 154,-506 154,-500 154,-500 154,-480 154,-480 154,-474 160,-468 166,-468 166,-468 237,-468 237,-468 243,-468 249,-474 249,-480 249,-480 249,-500 249,-500 249,-506 243,-512 237,-512"/>
+<text text-anchor="middle" x="201.5" y="-493.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">curl</text>
+<text text-anchor="middle" x="201.5" y="-480.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">POST JSON</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M231.5,-433C231.5,-433 171.5,-433 171.5,-433 165.5,-433 159.5,-427 159.5,-421 159.5,-421 159.5,-401 159.5,-401 159.5,-395 165.5,-389 171.5,-389 171.5,-389 231.5,-389 231.5,-389 237.5,-389 243.5,-395 243.5,-401 243.5,-401 243.5,-421 243.5,-421 243.5,-427 237.5,-433 231.5,-433"/>
+<text text-anchor="middle" x="201.5" y="-414.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Webhook</text>
+<text text-anchor="middle" x="201.5" y="-401.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Test URL</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M201.5,-467.96C201.5,-459.22 201.5,-448.95 201.5,-439.61"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="203.78,-439.52 201.5,-433.02 199.23,-439.52 203.78,-439.52"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M233,-354C233,-354 170,-354 170,-354 164,-354 158,-348 158,-342 158,-342 158,-330 158,-330 158,-324 164,-318 170,-318 170,-318 233,-318 233,-318 239,-318 245,-324 245,-330 245,-330 245,-342 245,-342 245,-348 239,-354 233,-354"/>
+<text text-anchor="middle" x="201.5" y="-332.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Map body</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M201.5,-388.89C201.5,-380.16 201.5,-370 201.5,-361"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="203.78,-360.88 201.5,-354.38 199.23,-360.88 203.78,-360.88"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#f0f2f1" stroke="#536b61" stroke-width="1.1" d="M261,-283C261,-283 142,-283 142,-283 136,-283 130,-277 130,-271 130,-271 130,-259 130,-259 130,-253 136,-247 142,-247 142,-247 261,-247 261,-247 267,-247 273,-253 273,-259 273,-259 273,-271 273,-271 273,-277 267,-283 261,-283"/>
+<text text-anchor="middle" x="201.5" y="-261.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Fixture RAG service</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M201.5,-317.94C201.5,-309.55 201.5,-299.28 201.5,-290.1"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="203.78,-289.84 201.5,-283.34 199.23,-289.84 203.78,-289.84"/>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#fff1df" stroke="#a56a29" stroke-width="1.1" d="M189.88,-209C189.88,-209 93.12,-184 93.12,-184 87.31,-182.5 87.31,-179.5 93.12,-178 93.12,-178 189.88,-153 189.88,-153 195.69,-151.5 207.31,-151.5 213.12,-153 213.12,-153 309.88,-178 309.88,-178 315.69,-179.5 315.69,-182.5 309.88,-184 309.88,-184 213.12,-209 213.12,-209 207.31,-210.5 195.69,-210.5 189.88,-209"/>
+<text text-anchor="middle" x="201.5" y="-177.9" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">Valideer output</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M201.5,-246.61C201.5,-238.51 201.5,-228.55 201.5,-218.89"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="203.78,-218.79 201.5,-212.29 199.23,-218.79 203.78,-218.79"/>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#e9f2e9" stroke="#43714b" stroke-width="1.1" d="M248,-115C248,-115 155,-115 155,-115 149,-115 143,-109 143,-103 143,-103 143,-83 143,-83 143,-77 149,-71 155,-71 155,-71 248,-71 248,-71 254,-71 260,-77 260,-83 260,-83 260,-103 260,-103 260,-109 254,-115 248,-115"/>
+<text text-anchor="middle" x="201.5" y="-96.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">HTTP response</text>
+<text text-anchor="middle" x="201.5" y="-83.4" font-family="DejaVu Sans" font-size="12.00" fill="#17212b">JSON</text>
+</g>
+<!-- e&#45;&gt;f -->
+<g id="edge5" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#7b848c" stroke-width="1.05" d="M201.5,-149.92C201.5,-140.73 201.5,-130.68 201.5,-121.66"/>
+<polygon fill="#7b848c" stroke="#7b848c" stroke-width="1.05" points="203.78,-121.5 201.5,-115 199.23,-121.5 203.78,-121.5"/>
+</g>
+<!-- note -->
+<g id="node7" class="node">
+<title>note</title>
+<path fill="lightgrey" stroke="transparent" stroke-width="1.1" d="M391,-36C391,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 391,0 391,0 397,0 403,-6 403,-12 403,-12 403,-24 403,-24 403,-30 397,-36 391,-36"/>
+<text text-anchor="middle" x="201.5" y="-15.5" font-family="DejaVu Sans" font-size="10.00" fill="#59616a">Test&#45;URL luistert tijdelijk; productie&#45;URL vereist een gepubliceerde workflow.</text>
+</g>
+</g>
+</svg>

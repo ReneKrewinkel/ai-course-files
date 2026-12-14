@@ -1,0 +1,227 @@
+[
+  {
+    "id": "US-01",
+    "epic": "EP-01",
+    "role": "medewerker",
+    "goal": "veilig een vraag stellen",
+    "value": "ik alleen toegestane informatie ontvang",
+    "requirements": [
+      "FR-001",
+      "FR-002",
+      "FR-015",
+      "FR-016",
+      "SEC-001",
+      "SEC-002",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-008",
+      "ISS-011",
+      "ISS-012",
+      "ISS-040",
+      "ISS-045"
+    ]
+  },
+  {
+    "id": "US-02",
+    "epic": "EP-01",
+    "role": "medewerker",
+    "goal": "een brongebonden antwoord ontvangen",
+    "value": "ik het antwoord kan controleren",
+    "requirements": [
+      "FR-007",
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "SEC-003",
+      "SEC-004",
+      "SEC-006",
+      "SEC-007"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-012",
+      "ISS-021",
+      "ISS-023",
+      "ISS-025",
+      "ISS-034",
+      "ISS-035",
+      "ISS-036",
+      "ISS-037",
+      "ISS-038",
+      "ISS-039",
+      "ISS-047"
+    ]
+  },
+  {
+    "id": "US-03",
+    "epic": "EP-02",
+    "role": "beheerder",
+    "goal": "een document toevoegen",
+    "value": "nieuwe kennis doorzoekbaar wordt",
+    "requirements": [
+      "FR-003",
+      "FR-006",
+      "FR-007",
+      "FR-018",
+      "NFR-005",
+      "NFR-012"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-014",
+      "ISS-015",
+      "ISS-016",
+      "ISS-017",
+      "ISS-022",
+      "ISS-023",
+      "ISS-024",
+      "ISS-026",
+      "ISS-027",
+      "ISS-029",
+      "ISS-033",
+      "ISS-046"
+    ]
+  },
+  {
+    "id": "US-04",
+    "epic": "EP-02",
+    "role": "beheerder",
+    "goal": "documenten bijwerken en herindexeren",
+    "value": "kennis actueel wordt zonder onnodige uitval",
+    "requirements": [
+      "FR-004",
+      "FR-014",
+      "FR-018",
+      "NFR-012"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-014",
+      "ISS-015",
+      "ISS-016",
+      "ISS-018",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-030",
+      "ISS-033",
+      "ISS-046"
+    ]
+  },
+  {
+    "id": "US-05",
+    "epic": "EP-02",
+    "role": "beheerder",
+    "goal": "een document verwijderen",
+    "value": "ingetrokken kennis niet meer toegankelijk is",
+    "requirements": [
+      "FR-005",
+      "SEC-003",
+      "NFR-005"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-019",
+      "ISS-031",
+      "ISS-033",
+      "ISS-046"
+    ]
+  },
+  {
+    "id": "US-06",
+    "epic": "EP-02",
+    "role": "beheerder",
+    "goal": "documentmetadata en jobstatus bekijken",
+    "value": "ik verwerking kan opvolgen",
+    "requirements": [
+      "FR-015",
+      "FR-018",
+      "FR-016",
+      "SEC-002"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-020",
+      "ISS-032",
+      "ISS-033",
+      "ISS-045"
+    ]
+  },
+  {
+    "id": "US-07",
+    "epic": "EP-01",
+    "role": "medewerker",
+    "goal": "de bronversie opvragen",
+    "value": "ik de oorspronkelijke kennis kan lezen",
+    "requirements": [
+      "FR-011",
+      "FR-015",
+      "FR-016",
+      "SEC-003"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-021",
+      "ISS-038",
+      "ISS-040",
+      "ISS-047"
+    ]
+  },
+  {
+    "id": "US-08",
+    "epic": "EP-03",
+    "role": "beheerder",
+    "goal": "storingen en wijzigingen herleidbaar zien",
+    "value": "ik problemen kan onderzoeken zonder informatielek",
+    "requirements": [
+      "FR-017",
+      "NFR-004",
+      "NFR-011",
+      "NFR-013",
+      "SEC-005",
+      "SEC-009",
+      "SEC-010"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-009",
+      "ISS-010",
+      "ISS-013",
+      "ISS-041",
+      "ISS-048"
+    ]
+  },
+  {
+    "id": "US-09",
+    "epic": "EP-03",
+    "role": "product owner",
+    "goal": "bewijs van capaciteit, kwaliteit en veiligheid ontvangen",
+    "value": "ik een release onderbouwd kan accepteren",
+    "requirements": [
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-006",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009",
+      "NFR-010",
+      "NFR-014"
+    ],
+    "status": "PROPOSED",
+    "issues": [
+      "ISS-042",
+      "ISS-043",
+      "ISS-044",
+      "ISS-047",
+      "ISS-049",
+      "ISS-050"
+    ]
+  }
+]

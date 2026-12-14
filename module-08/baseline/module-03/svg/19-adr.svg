@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="342" viewBox="0 0 800 342" role="img" aria-label="Architecture Decision Record">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#66717e"/></marker></defs>
+<rect width="800" height="342" fill="#ffffff"/>
+<text x="24" y="33" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#20252b">Architecture Decision Record</text>
+<text x="24" y="53" font-family="Arial,sans-serif" font-size="12" fill="#5b6673"></text>
+<rect x="24" y="72" width="368" height="93" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="208.0" y="94" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">Context</text>
+<text x="208.0" y="114" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Welk probleem of welke keuze vraagt een</text>
+<text x="208.0" y="130" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">beslissing?</text>
+<rect x="408" y="72" width="368" height="93" rx="4" stroke="#3e795c" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="592.0" y="94" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#3e795c">Alternatives</text>
+<text x="592.0" y="114" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Welke realistische opties zijn onderzocht?</text>
+<rect x="24" y="185" width="368" height="93" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="208.0" y="207" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">Decision / rationale</text>
+<text x="208.0" y="227" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Welke keuze wordt voorgesteld en waarom?</text>
+<rect x="408" y="185" width="368" height="93" rx="4" stroke="#3e795c" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="592.0" y="207" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#3e795c">Consequences / validation</text>
+<text x="592.0" y="227" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Gevolgen, risico’s, test en herzieningscondities.</text>
+<text x="24" y="329" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#94601e">PROPOSED → menselijke review → ACCEPTED of REJECTED.</text>
+</svg>

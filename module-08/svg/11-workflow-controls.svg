@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="465" viewBox="0 0 1040 465" role="img" aria-labelledby="t d"><title id="t">n8n: begrensde workflows</title><desc id="d">S19 borgt intentie; de workflow en services dwingen uitvoering af.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="465" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 11</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">n8n: begrensde workflows</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">S19 borgt intentie; de workflow en services dwingen uitvoering af.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="149" width="224" height="115" rx="7" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="51" y="178" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Trigger</text>
+<text x="51" y="206" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Inputcontract</text>
+<text x="51" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Valideer</text>
+<line x1="260" y1="207" x2="284" y2="207" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="284" y="149" width="224" height="115" rx="7" fill="#f7f9fc" stroke="#526477" stroke-width="1.5"/>
+<text x="299" y="178" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Actie</text>
+<text x="299" y="206" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Idempotency</text>
+<text x="299" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Timeout</text>
+<line x1="508" y1="207" x2="532" y2="207" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="532" y="149" width="224" height="115" rx="7" fill="#fff2e1" stroke="#9a612b" stroke-width="1.5"/>
+<text x="547" y="178" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Review</text>
+<text x="547" y="206" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Scope + digest</text>
+<text x="547" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Expiry</text>
+<line x1="756" y1="207" x2="780" y2="207" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="780" y="149" width="224" height="115" rx="7" fill="#e9f4ed" stroke="#386c53" stroke-width="1.5"/>
+<text x="795" y="178" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Handoff</text>
+<text x="795" y="206" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Evidence</text>
+<text x="795" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Inactief export</text>
+<path d="M396 264V310H148V264" stroke="#526477" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="173" y="303" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#526477" text-anchor="start">Alleen begrensde, veilige retry</text>
+<rect x="36" y="339" width="968" height="43" rx="5" fill="#faeded" stroke="#985052" stroke-width="1.5"/>
+<text x="520" y="367" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#985052" text-anchor="middle">Mislukte gate, verlopen approval of onbekende status → BLOCKED</text>
+<line x1="36" y1="420" x2="1004" y2="420" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="445" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">Geen productieactivatie in module 08; echte n8n-runtime tests blijven apart.</text>
+</svg>

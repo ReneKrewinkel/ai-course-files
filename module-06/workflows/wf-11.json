@@ -1,0 +1,87 @@
+{
+  "name": "WF-11 — Gesimuleerde 503",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "m06-failure",
+        "responseMode": "lastNode",
+        "responseData": "firstEntryJson",
+        "options": {}
+      },
+      "webhookId": "7d55218f-2741-56ac-9712-1f67dfcaf6f0",
+      "id": "0f873667-6f77-54bb-8d62-1965ea6ab7de",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Simuleer upstream",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"status\": 503\n    }\n  }\n];"
+      },
+      "id": "b4f4b620-4d2a-5796-a5f3-f4ccd0642516",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Falende service",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/fail",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "be9abfbd-2c4e-5da7-b162-4d0199cc112c",
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Simuleer upstream",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simuleer upstream": {
+      "main": [
+        [
+          {
+            "node": "Falende service",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

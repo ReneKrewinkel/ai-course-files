@@ -1,0 +1,15 @@
+import { randomUUID } from "node:crypto";
+import { documents } from "./core.js";
+import { required } from "./module02/config.js";
+import { createEmbedding } from "./module02/embedding-service.js";
+import { upsertPoints } from "./module02/qdrant-service.js";
+const base=required("QDRANT_URL");
+if (!["http://127.0.0.1:6333","http://localhost:6333"].includes(base) || required("QDRANT_COLLECTION")!=="mcp_public_demo" || required("EMBEDDING_DIMENSIONS")!=="1536") throw new Error("INVALID_DEMO_CONFIGURATION");
+const check=await fetch(base+"/collections/mcp_public_demo/exists",{signal:AbortSignal.timeout(30000)});
+if (!check.ok || (await check.json()).result?.exists !== false) throw new Error("DEMO_COLLECTION_NOT_EMPTY_OR_UNAVAILABLE");
+const points=[];
+for (const d of documents) points.push({id:randomUUID(),vector:await createEmbedding(d.text),payload:{source:d.source,chunk:0,text:d.text,embeddingModel:required("EMBEDDING_MODEL")}});
+const res=await fetch(base+"/collections/mcp_public_demo",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({vectors:{size:1536,distance:"Cosine"}}),signal:AbortSignal.timeout(30000)});
+if (!res.ok || (await res.json()).status!=="ok") throw new Error("COLLECTION_CREATE_FAILED: use a fresh isolated demo instance; never overwrite existing data");
+await upsertPoints(points);
+console.log("Seeded six public fictional documents.");

@@ -1,0 +1,1966 @@
+[
+  {
+    "issueId": "ISS-001",
+    "title": "Beoordeel HLD en ADR-baseline",
+    "kind": "design",
+    "requirements": [
+      "NFR-007"
+    ],
+    "components": [
+      "CMP-015"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S21"
+    ],
+    "languageChoice": "NOT_APPLICABLE",
+    "dependencies": [],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Menselijke PO/architect/security/QA-review; besluitlog."
+  },
+  {
+    "issueId": "ISS-002",
+    "title": "Leg identity provider en claims vast",
+    "kind": "design",
+    "requirements": [
+      "FR-016",
+      "SEC-001",
+      "SEC-002"
+    ],
+    "components": [
+      "CMP-002",
+      "CMP-003"
+    ],
+    "functions": [
+      "FN-PRN-01",
+      "FN-PRN-04",
+      "FN-PRN-02"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S21"
+    ],
+    "languageChoice": "NOT_APPLICABLE",
+    "dependencies": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-001"
+    ],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Security-review Q-001."
+  },
+  {
+    "issueId": "ISS-003",
+    "title": "Leg gegevensbeleid en AI-profiel vast",
+    "kind": "design",
+    "requirements": [
+      "FR-007",
+      "FR-010",
+      "NFR-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-009",
+      "CMP-013"
+    ],
+    "functions": [
+      "FN-PRN-03",
+      "FN-CHK-02",
+      "FN-ANS-02"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S12",
+      "S15",
+      "S21"
+    ],
+    "languageChoice": "NOT_APPLICABLE",
+    "dependencies": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-002"
+    ],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Security/PO-review Q-002."
+  },
+  {
+    "issueId": "ISS-004",
+    "title": "Besluit retentie en fysieke cleanup",
+    "kind": "design",
+    "requirements": [
+      "FR-005",
+      "NFR-013"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-005",
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-DOC-06",
+      "FN-VER-05",
+      "FN-GEN-04"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S21"
+    ],
+    "languageChoice": "NOT_APPLICABLE",
+    "dependencies": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-003"
+    ],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "PO/security-review Q-003."
+  },
+  {
+    "issueId": "ISS-005",
+    "title": "Specificeer API-detailcontracten",
+    "kind": "design",
+    "requirements": [
+      "FR-015",
+      "NFR-010",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-017"
+    ],
+    "functions": [
+      "FN-DOC-01",
+      "FN-DOC-03",
+      "FN-SRC-01"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S21"
+    ],
+    "languageChoice": "NOT_APPLICABLE",
+    "dependencies": [
+      "ISS-001"
+    ],
+    "openQuestions": [
+      "Q-007"
+    ],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Architect/QA-review Q-007."
+  },
+  {
+    "issueId": "ISS-006",
+    "title": "Ontwerp leases, CAS en scopecoördinatie",
+    "kind": "design",
+    "requirements": [
+      "FR-004",
+      "FR-005",
+      "FR-008",
+      "FR-014",
+      "NFR-012",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-006",
+      "CMP-007",
+      "CMP-011",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-DOC-08",
+      "FN-DOC-09",
+      "FN-JOB-07",
+      "FN-GEN-03",
+      "FN-QST-05"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S14",
+      "S15",
+      "S21"
+    ],
+    "languageChoice": "NOT_APPLICABLE",
+    "dependencies": [
+      "ISS-001",
+      "ISS-003"
+    ],
+    "openQuestions": [
+      "Q-008"
+    ],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Architect/security-review Q-008."
+  },
+  {
+    "issueId": "ISS-007",
+    "title": "Stel benchmarkcondities en uitvoeringslimieten vast",
+    "kind": "design",
+    "requirements": [
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-014",
+      "SEC-008"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-010",
+      "CMP-011",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-03",
+      "FN-QST-04",
+      "FN-QST-05"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S13",
+      "S14",
+      "S15",
+      "S17",
+      "S21"
+    ],
+    "languageChoice": "NOT_APPLICABLE",
+    "dependencies": [
+      "ISS-001",
+      "ISS-003"
+    ],
+    "openQuestions": [
+      "Q-004",
+      "Q-005"
+    ],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "PO/QA-review Q-004 en Q-005."
+  },
+  {
+    "issueId": "ISS-008",
+    "title": "Definieer gedeelde vraag- en foutcontracten",
+    "kind": "implementation",
+    "requirements": [
+      "FR-002",
+      "FR-015",
+      "NFR-010",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001"
+    ],
+    "functions": [
+      "FN-QST-03"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-005",
+      "ISS-007"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-002, TC-015, TC-NFR-010, TC-SEC-010; offline unit/contracttests."
+  },
+  {
+    "issueId": "ISS-009",
+    "title": "Configureer veilige provider- en applicatieconfiguratie",
+    "kind": "implementation",
+    "requirements": [
+      "NFR-004",
+      "SEC-005"
+    ],
+    "components": [
+      "CMP-016"
+    ],
+    "functions": [
+      "FN-AUD-01"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S16",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-001",
+      "ISS-003",
+      "ISS-007"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-NFR-004, TC-SEC-005; geen echte secrets gebruiken."
+  },
+  {
+    "issueId": "ISS-010",
+    "title": "Implementeer correlatie-ID en foutmapping",
+    "kind": "implementation",
+    "requirements": [
+      "NFR-011",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-016"
+    ],
+    "functions": [
+      "FN-AUD-01",
+      "FN-QST-02"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S16",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-008",
+      "ISS-009"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-NFR-011, TC-SEC-010; test dummy-secret en stack trace."
+  },
+  {
+    "issueId": "ISS-011",
+    "title": "Verifieer identiteit via adapter",
+    "kind": "implementation",
+    "requirements": [
+      "FR-016",
+      "SEC-001"
+    ],
+    "components": [
+      "CMP-002"
+    ],
+    "functions": [
+      "FN-PRN-01",
+      "FN-PRN-04"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-002",
+      "ISS-008",
+      "ISS-010"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-016, TC-SEC-001; fake provider en integratie met goedgekeurde provider."
+  },
+  {
+    "issueId": "ISS-012",
+    "title": "Controleer permissions en gegevensbeleid",
+    "kind": "implementation",
+    "requirements": [
+      "FR-016",
+      "NFR-005",
+      "NFR-006",
+      "SEC-002",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-003"
+    ],
+    "functions": [
+      "FN-PRN-02",
+      "FN-PRN-03"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-003",
+      "ISS-011"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-016, TC-NFR-005/006, TC-SEC-002/007; provider spy."
+  },
+  {
+    "issueId": "ISS-013",
+    "title": "Bouw minimale auditregistratie",
+    "kind": "implementation",
+    "requirements": [
+      "FR-017",
+      "SEC-005",
+      "SEC-009"
+    ],
+    "components": [
+      "CMP-016"
+    ],
+    "functions": [
+      "FN-AUD-01",
+      "FN-AUD-02"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S16",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-009",
+      "ISS-010"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-017, TC-SEC-005/009; loginspectie."
+  },
+  {
+    "issueId": "ISS-014",
+    "title": "Definieer metadata schema en transactie-API",
+    "kind": "implementation",
+    "requirements": [
+      "FR-003",
+      "FR-004",
+      "NFR-012",
+      "NFR-013"
+    ],
+    "components": [
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-09",
+      "FN-DOC-10",
+      "FN-GEN-05",
+      "FN-JOB-07"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-005",
+      "ISS-006",
+      "ISS-009"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-003/004, TC-NFR-012/013; rollback en concurrente fixtures."
+  },
+  {
+    "issueId": "ISS-015",
+    "title": "Sla immutable documentversies veilig op",
+    "kind": "implementation",
+    "requirements": [
+      "FR-003",
+      "FR-004"
+    ],
+    "components": [
+      "CMP-005"
+    ],
+    "functions": [
+      "FN-VER-01",
+      "FN-VER-03",
+      "FN-VER-04"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-005",
+      "ISS-009",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-003/004; padtraversal en onderbroken write simuleren."
+  },
+  {
+    "issueId": "ISS-016",
+    "title": "Implementeer duurzame jobregistratie en claim",
+    "kind": "implementation",
+    "requirements": [
+      "FR-018",
+      "FR-014",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-04",
+      "FN-JOB-07",
+      "FN-JOB-09"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-006",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-014/018, TC-NFR-012; concurrerende claim en restart fixtures."
+  },
+  {
+    "issueId": "ISS-017",
+    "title": "Bouw Document Manager voor toevoegen",
+    "kind": "implementation",
+    "requirements": [
+      "FR-003",
+      "NFR-005"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-04",
+      "FN-DOC-11"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-012",
+      "ISS-013",
+      "ISS-014",
+      "ISS-015",
+      "ISS-016"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-003, TC-NFR-005; bestand/SQL fault injection."
+  },
+  {
+    "issueId": "ISS-018",
+    "title": "Bouw Document Manager voor wijzigen",
+    "kind": "implementation",
+    "requirements": [
+      "FR-004",
+      "NFR-005",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-05",
+      "FN-DOC-11"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-017"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-004, TC-NFR-005/012; v1=28, v2=30 fixture."
+  },
+  {
+    "issueId": "ISS-019",
+    "title": "Deactiveer document en registreer delete-job",
+    "kind": "implementation",
+    "requirements": [
+      "FR-005",
+      "NFR-005",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-06",
+      "FN-DOC-11"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-004",
+      "ISS-006",
+      "ISS-017"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-005, TC-NFR-005, TC-SEC-003; Qdrant-uitval fixture."
+  },
+  {
+    "issueId": "ISS-020",
+    "title": "Implementeer metadata-overzicht en detail",
+    "kind": "implementation",
+    "requirements": [
+      "FR-015",
+      "FR-016"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-07",
+      "FN-DOC-10",
+      "FN-DOC-12"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-015/016; actor scope en pagination fixtures."
+  },
+  {
+    "issueId": "ISS-021",
+    "title": "Bepaal toegestane actieve scope",
+    "kind": "implementation",
+    "requirements": [
+      "FR-008",
+      "FR-016",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-006"
+    ],
+    "functions": [
+      "FN-DOC-08"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S08",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-006",
+      "ISS-012",
+      "ISS-014",
+      "ISS-019"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-008/016, TC-SEC-003; seeded metadata."
+  },
+  {
+    "issueId": "ISS-022",
+    "title": "Implementeer chunkText en contracttests",
+    "kind": "implementation",
+    "requirements": [
+      "FR-006",
+      "NFR-007"
+    ],
+    "components": [
+      "CMP-008"
+    ],
+    "functions": [
+      "FN-CHK-01"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S12",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-001"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-006, TC-NFR-007; unit tests incl. Unicode."
+  },
+  {
+    "issueId": "ISS-023",
+    "title": "Implementeer embeddingadapter",
+    "kind": "implementation",
+    "requirements": [
+      "FR-007",
+      "NFR-006",
+      "NFR-009",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-009"
+    ],
+    "functions": [
+      "FN-CHK-02"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S12",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-012"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-007, TC-NFR-006/009, TC-SEC-007."
+  },
+  {
+    "issueId": "ISS-024",
+    "title": "Configureer vectorrepository en stabiele point-ID",
+    "kind": "implementation",
+    "requirements": [
+      "FR-014",
+      "NFR-003",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-CHK-03",
+      "FN-CHK-05",
+      "FN-CHK-08"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-014"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-014, TC-NFR-003/012; fake repository en Qdrant integratietest."
+  },
+  {
+    "issueId": "ISS-025",
+    "title": "Implementeer scoped vectorquery",
+    "kind": "implementation",
+    "requirements": [
+      "FR-008",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-CHK-04",
+      "FN-CHK-06"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-021",
+      "ISS-024"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-008, TC-SEC-003; filter/limit spies en uitval."
+  },
+  {
+    "issueId": "ISS-026",
+    "title": "Registreer staging-generaties",
+    "kind": "implementation",
+    "requirements": [
+      "FR-004",
+      "FR-014",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-GEN-01",
+      "FN-GEN-05",
+      "FN-GEN-06"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-014",
+      "ISS-016",
+      "ISS-024"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-004/014, TC-NFR-012; restart en profieltest."
+  },
+  {
+    "issueId": "ISS-027",
+    "title": "Verifieer generatie vóór activatie",
+    "kind": "implementation",
+    "requirements": [
+      "FR-004",
+      "FR-007",
+      "FR-014",
+      "NFR-003",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-007",
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-GEN-02",
+      "FN-CHK-07",
+      "FN-CHK-09"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S11",
+      "S13",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-024",
+      "ISS-026"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-004/007/014, TC-NFR-003/012; ontbrekende en dubbele ordinals."
+  },
+  {
+    "issueId": "ISS-028",
+    "title": "Activeer verified generatie met CAS",
+    "kind": "implementation",
+    "requirements": [
+      "FR-004",
+      "FR-014",
+      "NFR-012",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-GEN-03",
+      "FN-DOC-11"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-006",
+      "ISS-016",
+      "ISS-021",
+      "ISS-027"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-004/014, TC-NFR-012, TC-SEC-003; stale revision, lease en crash tests."
+  },
+  {
+    "issueId": "ISS-029",
+    "title": "Bouw ingestion worker",
+    "kind": "implementation",
+    "requirements": [
+      "FR-003",
+      "FR-006",
+      "FR-007",
+      "FR-018",
+      "NFR-009"
+    ],
+    "components": [
+      "CMP-005",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-05",
+      "FN-VER-06"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-015",
+      "ISS-016",
+      "ISS-022",
+      "ISS-023",
+      "ISS-026",
+      "ISS-027",
+      "ISS-028",
+      "ISS-013"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-003/006/007/018, TC-NFR-009; faults per stap."
+  },
+  {
+    "issueId": "ISS-030",
+    "title": "Registreer reindex-job voor bestaande versie",
+    "kind": "implementation",
+    "requirements": [
+      "FR-014",
+      "FR-018",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-03",
+      "FN-JOB-04"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-018",
+      "ISS-021",
+      "ISS-029"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-014/018, TC-NFR-012; dubbele retry."
+  },
+  {
+    "issueId": "ISS-031",
+    "title": "Ruim retired en ingetrokken gegevens op",
+    "kind": "implementation",
+    "requirements": [
+      "FR-005",
+      "NFR-013",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-005",
+      "CMP-007",
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-GEN-04",
+      "FN-VER-05",
+      "FN-VER-07",
+      "FN-CHK-10"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S13",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-004",
+      "ISS-019",
+      "ISS-024",
+      "ISS-028"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-005, TC-NFR-013, TC-SEC-003; partial cleanup."
+  },
+  {
+    "issueId": "ISS-032",
+    "title": "Maak jobstatus raadpleegbaar",
+    "kind": "implementation",
+    "requirements": [
+      "FR-018"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-006",
+      "CMP-007"
+    ],
+    "functions": [
+      "FN-JOB-01",
+      "FN-JOB-02",
+      "FN-JOB-06",
+      "FN-JOB-08"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S09",
+      "S10",
+      "S11",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-016",
+      "ISS-029"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-018; status fixtures en role matrix."
+  },
+  {
+    "issueId": "ISS-033",
+    "title": "Implementeer documentbeheer- en healthroutes",
+    "kind": "implementation",
+    "requirements": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "SEC-002",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001"
+    ],
+    "functions": [
+      "FN-DOC-01",
+      "FN-DOC-02",
+      "FN-DOC-03",
+      "FN-JOB-03"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-005",
+      "ISS-007",
+      "ISS-010",
+      "ISS-012",
+      "ISS-017",
+      "ISS-018",
+      "ISS-019",
+      "ISS-020",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-003/004/005/014/015/016, TC-SEC-002/008/010."
+  },
+  {
+    "issueId": "ISS-034",
+    "title": "Bouw retrievalservice met postfilter",
+    "kind": "implementation",
+    "requirements": [
+      "FR-008",
+      "NFR-001",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-011"
+    ],
+    "functions": [
+      "FN-QST-04"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S17",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-021",
+      "ISS-023",
+      "ISS-025"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-008, TC-NFR-001, TC-SEC-003; seeded stale/admin-only data."
+  },
+  {
+    "issueId": "ISS-035",
+    "title": "Maak begrensde context en bronmapping",
+    "kind": "implementation",
+    "requirements": [
+      "FR-009",
+      "SEC-004"
+    ],
+    "components": [
+      "CMP-012"
+    ],
+    "functions": [
+      "FN-SRC-02",
+      "FN-SRC-04",
+      "FN-SRC-05"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-007"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-009, TC-SEC-004; overbudget en BANANA fixtures."
+  },
+  {
+    "issueId": "ISS-036",
+    "title": "Implementeer generationadapter",
+    "kind": "implementation",
+    "requirements": [
+      "FR-010",
+      "NFR-006",
+      "NFR-009",
+      "SEC-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-013"
+    ],
+    "functions": [
+      "FN-ANS-02"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S15",
+      "S16",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-003",
+      "ISS-007",
+      "ISS-009",
+      "ISS-012",
+      "ISS-035"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-010, TC-NFR-006/009, TC-SEC-006/007."
+  },
+  {
+    "issueId": "ISS-037",
+    "title": "Valideer kandidaatantwoord en bron-ID’s",
+    "kind": "implementation",
+    "requirements": [
+      "FR-013",
+      "NFR-008"
+    ],
+    "components": [
+      "CMP-014"
+    ],
+    "functions": [
+      "FN-ANS-03"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S15",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-035"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-013, TC-NFR-008; mutation test en invalid JSON fixtures."
+  },
+  {
+    "issueId": "ISS-038",
+    "title": "Resolveer publieke bronnen en broninhoud",
+    "kind": "implementation",
+    "requirements": [
+      "FR-011",
+      "FR-015",
+      "SEC-003"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-017"
+    ],
+    "functions": [
+      "FN-SRC-01",
+      "FN-SRC-03",
+      "FN-VER-02"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-005",
+      "ISS-012",
+      "ISS-015",
+      "ISS-021",
+      "ISS-035",
+      "ISS-037"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-011/015, TC-SEC-003; stale bron en tombstone fixtures."
+  },
+  {
+    "issueId": "ISS-039",
+    "title": "Orchestreer vraag, antwoord en scopechecks",
+    "kind": "implementation",
+    "requirements": [
+      "FR-010",
+      "FR-012",
+      "FR-013",
+      "NFR-007",
+      "NFR-009",
+      "SEC-003",
+      "SEC-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-05",
+      "FN-ANS-04"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S11",
+      "S14",
+      "S15",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-006",
+      "ISS-012",
+      "ISS-013",
+      "ISS-021",
+      "ISS-034",
+      "ISS-035",
+      "ISS-036",
+      "ISS-037",
+      "ISS-038"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-010/012/013, TC-NFR-007/009, TC-SEC-003/006/007; spies, concurrency."
+  },
+  {
+    "issueId": "ISS-040",
+    "title": "Publiceer vragen- en bronroutes",
+    "kind": "implementation",
+    "requirements": [
+      "FR-001",
+      "FR-002",
+      "FR-011",
+      "FR-015",
+      "FR-016",
+      "SEC-001",
+      "SEC-002",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001"
+    ],
+    "functions": [
+      "FN-QST-01",
+      "FN-QST-02",
+      "FN-QST-03",
+      "FN-ANS-01",
+      "FN-SRC-01"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-008",
+      "ISS-010",
+      "ISS-011",
+      "ISS-012",
+      "ISS-038",
+      "ISS-039"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden.",
+    "evidenceRequired": "TC-001/002/011/015/016, TC-SEC-001/002/008/010."
+  },
+  {
+    "issueId": "ISS-041",
+    "title": "Maak herstelprocedure voor consistente opslag",
+    "kind": "implementation",
+    "requirements": [
+      "NFR-013",
+      "NFR-009"
+    ],
+    "components": [
+      "CMP-005",
+      "CMP-006",
+      "CMP-007",
+      "CMP-010"
+    ],
+    "functions": [
+      "FN-JOB-05",
+      "FN-GEN-04",
+      "FN-VER-05"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S13",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-004",
+      "ISS-006",
+      "ISS-014",
+      "ISS-019",
+      "ISS-029",
+      "ISS-031"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-NFR-013/009; herstel oefenen in geïsoleerde pilot."
+  },
+  {
+    "issueId": "ISS-042",
+    "title": "Realiseer retrieval- en generatie-evaluatie",
+    "kind": "implementation",
+    "requirements": [
+      "NFR-014",
+      "NFR-008"
+    ],
+    "components": [
+      "CMP-011",
+      "CMP-014",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-04",
+      "FN-ANS-03"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S17",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-007",
+      "ISS-034",
+      "ISS-037",
+      "ISS-039"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-NFR-014/008; fixture en handmatige groundedness review."
+  },
+  {
+    "issueId": "ISS-043",
+    "title": "Bouw benchmark harness voor capaciteit en latency",
+    "kind": "implementation",
+    "requirements": [
+      "NFR-001",
+      "NFR-002",
+      "NFR-003"
+    ],
+    "components": [
+      "CMP-010",
+      "CMP-011",
+      "CMP-015"
+    ],
+    "functions": [
+      "FN-QST-04",
+      "FN-QST-05"
+    ],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S14",
+      "S15",
+      "S17",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-007",
+      "ISS-024",
+      "ISS-029",
+      "ISS-039",
+      "ISS-042"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-NFR-001/002/003; echte pilot vereist."
+  },
+  {
+    "issueId": "ISS-044",
+    "title": "Controleer architectuur, contractpariteit en testkwaliteit",
+    "kind": "implementation",
+    "requirements": [
+      "NFR-007",
+      "NFR-008",
+      "NFR-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-014",
+      "CMP-015"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S14",
+      "S15",
+      "S21",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-033",
+      "ISS-037",
+      "ISS-040",
+      "ISS-042"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "TC-NFR-007/008/010; contract suite en review."
+  },
+  {
+    "issueId": "ISS-045",
+    "title": "Verifieer API, identiteit en autorisatie",
+    "kind": "verification",
+    "requirements": [
+      "FR-001",
+      "FR-002",
+      "FR-015",
+      "FR-016",
+      "NFR-005",
+      "NFR-010",
+      "SEC-001",
+      "SEC-002",
+      "SEC-008",
+      "SEC-010"
+    ],
+    "components": [
+      "CMP-001",
+      "CMP-002",
+      "CMP-003"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S08",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-033",
+      "ISS-040",
+      "ISS-044"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Alle productTests in dit issue uitvoeren; 401/403/404/409/412/429 en 503 volgens goedgekeurd contract."
+  },
+  {
+    "issueId": "ISS-046",
+    "title": "Verifieer document lifecycle en capaciteit",
+    "kind": "verification",
+    "requirements": [
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-014",
+      "FR-018",
+      "NFR-003",
+      "NFR-012"
+    ],
+    "components": [
+      "CMP-004",
+      "CMP-005",
+      "CMP-006",
+      "CMP-007",
+      "CMP-008",
+      "CMP-009",
+      "CMP-010"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S17",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-029",
+      "ISS-030",
+      "ISS-031",
+      "ISS-032",
+      "ISS-033",
+      "ISS-043"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Alle productTests van dit issue; minimaal fixture v1/v2 en Qdrant uitval."
+  },
+  {
+    "issueId": "ISS-047",
+    "title": "Verifieer RAG, bronveiligheid en inhoud",
+    "kind": "verification",
+    "requirements": [
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "NFR-006",
+      "NFR-014",
+      "SEC-003",
+      "SEC-004",
+      "SEC-006",
+      "SEC-007"
+    ],
+    "components": [
+      "CMP-003",
+      "CMP-011",
+      "CMP-012",
+      "CMP-013",
+      "CMP-014",
+      "CMP-015",
+      "CMP-017"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S07",
+      "S08",
+      "S14",
+      "S15",
+      "S17",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-038",
+      "ISS-039",
+      "ISS-040",
+      "ISS-042"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Alle productTests van dit issue; source mapping, inhoudelijke review, provider spies."
+  },
+  {
+    "issueId": "ISS-048",
+    "title": "Verifieer audit, security en operationeel herstel",
+    "kind": "verification",
+    "requirements": [
+      "FR-017",
+      "NFR-004",
+      "NFR-011",
+      "NFR-013",
+      "SEC-005",
+      "SEC-009"
+    ],
+    "components": [
+      "CMP-006",
+      "CMP-016"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S10",
+      "S11",
+      "S16",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-013",
+      "ISS-033",
+      "ISS-039",
+      "ISS-041"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Alle productTests van dit issue; recovery test in geïsoleerde omgeving."
+  },
+  {
+    "issueId": "ISS-049",
+    "title": "Verifieer architectuur, prestaties en foutafhandeling",
+    "kind": "verification",
+    "requirements": [
+      "NFR-001",
+      "NFR-002",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009"
+    ],
+    "components": [
+      "CMP-010",
+      "CMP-011",
+      "CMP-014",
+      "CMP-015"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S13",
+      "S14",
+      "S15",
+      "S17",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-041",
+      "ISS-042",
+      "ISS-043",
+      "ISS-044"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Alle productTests van dit issue; QA review en artefacten."
+  },
+  {
+    "issueId": "ISS-050",
+    "title": "Beoordeel integrale acceptatiebaseline",
+    "kind": "verification",
+    "requirements": [
+      "NFR-014",
+      "NFR-007"
+    ],
+    "components": [
+      "CMP-015"
+    ],
+    "functions": [],
+    "skills": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S14",
+      "S15",
+      "S17",
+      "S21",
+      "S20"
+    ],
+    "languageChoice": "UNRESOLVED",
+    "dependencies": [
+      "ISS-045",
+      "ISS-046",
+      "ISS-047",
+      "ISS-048",
+      "ISS-049"
+    ],
+    "openQuestions": [],
+    "status": "PROPOSED",
+    "rationale": "Basis: architectuur, taakgrens, security en testbewijs. Specialistische kandidaten volgen componentverantwoordelijkheden en aanvullende issueanalyse.",
+    "evidenceRequired": "Traceability en formele menselijke goedkeuring; geen productrelease in module 04."
+  }
+]

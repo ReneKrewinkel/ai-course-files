@@ -1,0 +1,1 @@
+{"type": "object", "properties": {"title": {"type": "string", "minLength": 1}, "filename": {"type": "string", "minLength": 1}, "content": {"type": "string", "minLength": 1}, "category": {"type": "string", "minLength": 1}, "tags": {"type": "array", "items": {"type": "string"}}}, "required": ["title", "filename", "content"], "additionalProperties": false}

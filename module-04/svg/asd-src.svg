@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1202" height="534" viewBox="0 0 1202 534" role="img"><title>ASD-SRC · SourceReference</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#315b75"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="24" y="33" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#20272d" text-anchor="start">ASD-SRC · SourceReference</text>
+<text x="24" y="55" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52616b" text-anchor="start">Tijdelijke S-ID mapping en publieke brongegevens · PROPOSED · vier verticale lanes</text>
+<rect x="18" y="76" width="278" height="408" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="18" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="157.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">View</text>
+<text x="32" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">Niet van toepassing — deze entiteit</text>
+<text x="32" y="156.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">heeft geen verantwoordelijkheid in deze</text>
+<text x="32" y="172.4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616b" text-anchor="start">lane.</text>
+<rect x="314" y="76" width="278" height="408" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="314" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="453.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Controller</text>
+<rect x="610" y="76" width="278" height="408" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="610" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="749.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Business Logic</text>
+<rect x="906" y="76" width="278" height="408" rx="4" fill="#fafbfc" stroke="#bbc5ca" stroke-width="1.2"/>
+<rect x="906" y="76" width="278" height="36" rx="4" fill="#eaf2f6" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="1045.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#315b75" text-anchor="middle">Model</text>
+<path d="M880 273 H889 V151 H912" stroke="#315b75" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M880 395 H889 V151 H912" stroke="#315b75" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="322" y="124" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="332" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-SRC-01 · CMP-001</text>
+<text x="332" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">handleSourceRead</text>
+<text x="332" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Principal, document-ID, version</text>
+<text x="332" y="196" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: 200 of 404/403</text>
+<text x="332" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-PRN-01, FN-VER-02</text>
+<rect x="618" y="124" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-SRC-02 · CMP-012</text>
+<text x="628" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">assembleContext</text>
+<text x="628" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Geautoriseerde hits, budget</text>
+<text x="628" y="196" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Context en tijdelijke S-ID mapping</text>
+<text x="628" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: —</text>
+<rect x="618" y="246" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="263" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-SRC-03 · CMP-017</text>
+<text x="628" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">resolveSources</text>
+<text x="628" y="300" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: S-ID’s, mapping, actuele scope</text>
+<text x="628" y="318" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Publieke bronrecords</text>
+<text x="628" y="336" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-SRC-04, FN-DOC-08, FN-PRN-02</text>
+<rect x="914" y="124" width="262" height="110" rx="4" fill="#edf4f0" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="924" y="141" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-SRC-04 · CMP-012</text>
+<text x="924" y="159" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">readRequestMapping</text>
+<text x="924" y="178" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Request-ID, S-ID</text>
+<text x="924" y="196" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Interne bronmapping</text>
+<text x="924" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: —</text>
+<rect x="618" y="368" width="262" height="110" rx="4" fill="#ffffff" stroke="#bbc5ca" stroke-width="1.2"/>
+<text x="628" y="385" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#315b75" text-anchor="start">FN-SRC-05 · CMP-012</text>
+<text x="628" y="403" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#20272d" text-anchor="start">getMappedReference</text>
+<text x="628" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">IN: Request-ID, S-ID</text>
+<text x="628" y="440" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">OUT: Mapped reference or not found</text>
+<text x="628" y="458" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS: FN-SRC-04</text>
+<text x="24" y="502" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">CALLS = functionele relaties, geen uitvoeringsvolgorde. ID’s uit andere ASD’s zijn expliciete delegaties. Gestippelde pijlen illustreren enkele relaties tussen aangrenzende lanes; de volledige</text>
+<text x="24" y="516" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616b" text-anchor="start">relatie staat per blok.</text>
+</svg>

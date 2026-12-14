@@ -1,0 +1,292 @@
+TAP version 13
+# Subtest: 01 normalisatie trim en default
+ok 1 - 01 normalisatie trim en default
+  ---
+  duration_ms: 1.97163
+  type: 'test'
+  ...
+# Subtest: 02.0 ongeldige normalisatie
+ok 2 - 02.0 ongeldige normalisatie
+  ---
+  duration_ms: 0.53805
+  type: 'test'
+  ...
+# Subtest: 02.1 ongeldige normalisatie
+ok 3 - 02.1 ongeldige normalisatie
+  ---
+  duration_ms: 0.216676
+  type: 'test'
+  ...
+# Subtest: 02.2 ongeldige normalisatie
+ok 4 - 02.2 ongeldige normalisatie
+  ---
+  duration_ms: 0.136125
+  type: 'test'
+  ...
+# Subtest: 02.3 ongeldige normalisatie
+ok 5 - 02.3 ongeldige normalisatie
+  ---
+  duration_ms: 0.182936
+  type: 'test'
+  ...
+# Subtest: 02.4 ongeldige normalisatie
+ok 6 - 02.4 ongeldige normalisatie
+  ---
+  duration_ms: 0.123686
+  type: 'test'
+  ...
+# Subtest: 02.5 ongeldige normalisatie
+ok 7 - 02.5 ongeldige normalisatie
+  ---
+  duration_ms: 0.658802
+  type: 'test'
+  ...
+# Subtest: 02.6 ongeldige normalisatie
+ok 8 - 02.6 ongeldige normalisatie
+  ---
+  duration_ms: 0.123306
+  type: 'test'
+  ...
+# Subtest: 02.7 ongeldige normalisatie
+ok 9 - 02.7 ongeldige normalisatie
+  ---
+  duration_ms: 0.415386
+  type: 'test'
+  ...
+# Subtest: 02.8 ongeldige normalisatie
+ok 10 - 02.8 ongeldige normalisatie
+  ---
+  duration_ms: 0.429327
+  type: 'test'
+  ...
+# Subtest: 02.9 ongeldige normalisatie
+ok 11 - 02.9 ongeldige normalisatie
+  ---
+  duration_ms: 0.19926
+  type: 'test'
+  ...
+# Subtest: 03 bekende bron
+ok 12 - 03 bekende bron
+  ---
+  duration_ms: 0.88308
+  type: 'test'
+  ...
+# Subtest: 04 onbekende bron
+ok 13 - 04 onbekende bron
+  ---
+  duration_ms: 0.228955
+  type: 'test'
+  ...
+# Subtest: 05 stopwoorden
+ok 14 - 05 stopwoorden
+  ---
+  duration_ms: 0.198779
+  type: 'test'
+  ...
+# Subtest: 06 gewijzigde versie zichtbaar
+ok 15 - 06 gewijzigde versie zichtbaar
+  ---
+  duration_ms: 0.654436
+  type: 'test'
+  ...
+# Subtest: 07 replay zelfde request
+ok 16 - 07 replay zelfde request
+  ---
+  duration_ms: 0.227423
+  type: 'test'
+  ...
+# Subtest: 08 conflict zelfde requestId andere inhoud
+ok 17 - 08 conflict zelfde requestId andere inhoud
+  ---
+  duration_ms: 0.234233
+  type: 'test'
+  ...
+# Subtest: 09 oudere versie
+ok 18 - 09 oudere versie
+  ---
+  duration_ms: 0.221454
+  type: 'test'
+  ...
+# Subtest: 10 zelfde versie andere inhoud
+ok 19 - 10 zelfde versie andere inhoud
+  ---
+  duration_ms: 0.247833
+  type: 'test'
+  ...
+# Subtest: 11 onbekend document
+ok 20 - 11 onbekend document
+  ---
+  duration_ms: 0.164538
+  type: 'test'
+  ...
+# Subtest: 12.0 indexvalidatie
+ok 21 - 12.0 indexvalidatie
+  ---
+  duration_ms: 0.175044
+  type: 'test'
+  ...
+# Subtest: 12.1 indexvalidatie
+ok 22 - 12.1 indexvalidatie
+  ---
+  duration_ms: 0.114542
+  type: 'test'
+  ...
+# Subtest: 12.2 indexvalidatie
+ok 23 - 12.2 indexvalidatie
+  ---
+  duration_ms: 0.104157
+  type: 'test'
+  ...
+# Subtest: 12.3 indexvalidatie
+ok 24 - 12.3 indexvalidatie
+  ---
+  duration_ms: 0.099951
+  type: 'test'
+  ...
+# Subtest: 12.4 indexvalidatie
+ok 25 - 12.4 indexvalidatie
+  ---
+  duration_ms: 0.122465
+  type: 'test'
+  ...
+# Subtest: 12.5 indexvalidatie
+ok 26 - 12.5 indexvalidatie
+  ---
+  duration_ms: 0.0998
+  type: 'test'
+  ...
+# Subtest: 13 MCP preview echt core, niet protocol
+ok 27 - 13 MCP preview echt core, niet protocol
+  ---
+  duration_ms: 0.34547
+  type: 'test'
+  ...
+# Subtest: 14 MCP onbekende tool geweigerd
+ok 28 - 14 MCP onbekende tool geweigerd
+  ---
+  duration_ms: 0.197207
+  type: 'test'
+  ...
+# Subtest: 15 MCP contract weigert extra argument
+ok 29 - 15 MCP contract weigert extra argument
+  ---
+  duration_ms: 0.172089
+  type: 'test'
+  ...
+# Subtest: 16 analyse oorspronkelijke issue status
+ok 30 - 16 analyse oorspronkelijke issue status
+  ---
+  duration_ms: 0.291038
+  type: 'test'
+  ...
+# Subtest: 17 onbekend issue
+ok 31 - 17 onbekend issue
+  ---
+  duration_ms: 0.215044
+  type: 'test'
+  ...
+# Subtest: 18 issue injectie ready geweigerd
+ok 32 - 18 issue injectie ready geweigerd
+  ---
+  duration_ms: 0.163366
+  type: 'test'
+  ...
+# Subtest: 19 voorstel status
+ok 33 - 19 voorstel status
+  ---
+  duration_ms: 0.576469
+  type: 'test'
+  ...
+# Subtest: 20 review zonder juiste token
+ok 34 - 20 review zonder juiste token
+  ---
+  duration_ms: 0.287834
+  type: 'test'
+  ...
+# Subtest: 21 verkeerde digest
+ok 35 - 21 verkeerde digest
+  ---
+  duration_ms: 0.229095
+  type: 'test'
+  ...
+# Subtest: 22 pending blokkeert
+ok 36 - 22 pending blokkeert
+  ---
+  duration_ms: 0.217989
+  type: 'test'
+  ...
+# Subtest: 23 goedgekeurde demo is geen product readiness
+ok 37 - 23 goedgekeurde demo is geen product readiness
+  ---
+  duration_ms: 0.25218
+  type: 'test'
+  ...
+# Subtest: 24 afgewezen voorstel blijft geblokkeerd
+ok 38 - 24 afgewezen voorstel blijft geblokkeerd
+  ---
+  duration_ms: 0.175265
+  type: 'test'
+  ...
+# Subtest: 25 review na vervaltijd
+ok 39 - 25 review na vervaltijd
+  ---
+  duration_ms: 0.248925
+  type: 'test'
+  ...
+# Subtest: 26 herhaalde review zelfde besluit
+ok 40 - 26 herhaalde review zelfde besluit
+  ---
+  duration_ms: 0.15904
+  type: 'test'
+  ...
+# Subtest: 27 besluit omkeren verboden
+ok 41 - 27 besluit omkeren verboden
+  ---
+  duration_ms: 0.222736
+  type: 'test'
+  ...
+# Subtest: 28 scope van approval
+ok 42 - 28 scope van approval
+  ---
+  duration_ms: 0.208834
+  type: 'test'
+  ...
+# Subtest: 29 documentatie claimt geen uitgevoerde tests
+ok 43 - 29 documentatie claimt geen uitgevoerde tests
+  ---
+  duration_ms: 0.14632
+  type: 'test'
+  ...
+# Subtest: 30 upstream 503
+ok 44 - 30 upstream 503
+  ---
+  duration_ms: 0.145339
+  type: 'test'
+  ...
+# Subtest: 31 upstream 429
+ok 45 - 31 upstream 429
+  ---
+  duration_ms: 0.202596
+  type: 'test'
+  ...
+# Subtest: 32 ongeldige upstream status
+ok 46 - 32 ongeldige upstream status
+  ---
+  duration_ms: 0.20576
+  type: 'test'
+  ...
+# Subtest: 33 onbekende route
+ok 47 - 33 onbekende route
+  ---
+  duration_ms: 0.141093
+  type: 'test'
+  ...
+1..47
+# tests 47
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 91.952126

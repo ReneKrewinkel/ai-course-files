@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="455" viewBox="0 0 800 455" role="img" aria-label="Pilotdeployment">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#66717e"/></marker></defs>
+<rect width="800" height="455" fill="#ffffff"/>
+<text x="24" y="33" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#20252b">Pilotdeployment</text>
+<text x="24" y="53" font-family="Arial,sans-serif" font-size="12" fill="#5b6673"></text>
+<rect x="24" y="72" width="368" height="93" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="208.0" y="94" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">Client / reverse proxy</text>
+<text x="208.0" y="114" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">HTTPS; authenticatiegrens; API publiek volgens</text>
+<text x="208.0" y="130" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">beleid.</text>
+<rect x="408" y="72" width="368" height="93" rx="4" stroke="#3e795c" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="592.0" y="94" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#3e795c">Eén backendproces</text>
+<text x="592.0" y="114" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Express óf FastAPI met interne jobworker.</text>
+<rect x="24" y="185" width="368" height="93" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="208.0" y="207" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">Lokale persistente opslag</text>
+<text x="208.0" y="227" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">SQLite embedded en immutable bestanden; backup.</text>
+<rect x="408" y="185" width="368" height="93" rx="4" stroke="#3e795c" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="592.0" y="207" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#3e795c">Qdrant-proces</text>
+<text x="592.0" y="227" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Privénetwerk en persistente vectoropslag.</text>
+<rect x="24" y="298" width="368" height="93" rx="4" stroke="#385f8b" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="208.0" y="320" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#385f8b">Identity provider</text>
+<text x="208.0" y="340" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Externe authenticatie; goedgekeurde claims.</text>
+<rect x="408" y="298" width="368" height="93" rx="4" stroke="#3e795c" stroke-width="1.3" fill="#f7f9fa"/>
+<text x="592.0" y="320" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#3e795c">AI-provider</text>
+<text x="592.0" y="340" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">Alleen goedgekeurde egress en begrensde</text>
+<text x="592.0" y="356" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#20252b">aanvragen.</text>
+<text x="24" y="442" font-family="Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#94601e">De module 14 deployment werkt installatie en CI/CD verder uit.</text>
+</svg>

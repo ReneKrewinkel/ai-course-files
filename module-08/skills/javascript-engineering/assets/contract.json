@@ -1,0 +1,157 @@
+{
+  "id": "S05",
+  "name": "javascript-engineering",
+  "version": "0.8.0",
+  "status": "DRAFT",
+  "scope": "generic",
+  "dependencies": [
+    "S01"
+  ],
+  "activation": "Bij de gekozen JavaScript- of Node.js-implementatie van een afgebakend issue.",
+  "objective": "Realiseer de gekozen Node.js-variant.",
+  "inputs": [
+    "Selected JavaScript variant",
+    "Existing JS modules and package lock",
+    "Function and API contract"
+  ],
+  "outputs": [
+    "Small JS change",
+    "JS tests",
+    "Dependency and lint review"
+  ],
+  "permissions": {
+    "default": "deny",
+    "courseMode": "read-only analysis and synthetic offline exercises",
+    "approvedToolsRequired": true,
+    "remoteWrites": false
+  },
+  "rules": [
+    {
+      "id": "S05-R01",
+      "level": "MUST",
+      "text": "Match the project module system and runtime; use the existing package manager and lockfile."
+    },
+    {
+      "id": "S05-R02",
+      "level": "MUST",
+      "text": "Use pure functions for deterministic logic and explicit adapters for I/O; await asynchronous provider calls and handle rejected promises."
+    },
+    {
+      "id": "S05-R03",
+      "level": "MUST",
+      "text": "Preserve Unicode codepoint behavior where required (Array.from), avoid implicit coercion and validate external values before processing."
+    },
+    {
+      "id": "S05-R04",
+      "level": "MUST NOT",
+      "text": "Translate or modify the Python variant unless explicitly in scope."
+    },
+    {
+      "id": "S05-R05",
+      "level": "SHOULD",
+      "text": "Prefer the smallest reviewable change and reuse approved contracts and fixtures."
+    },
+    {
+      "id": "S05-R06",
+      "level": "MAY",
+      "text": "Propose a documented alternative for human review; do not execute an unapproved alternative."
+    }
+  ],
+  "procedure": [
+    "Resolve the issue, approved baseline, current scope and prerequisites before work.",
+    "Load only this Skill and relevant approved references; compare the input against the contract.",
+    "Apply the required rules to a bounded local proposal or synthetic exercise.",
+    "Run applicable checks when permitted; record actual evidence or NOT_EXECUTED/BLOCKED.",
+    "Stop at missing prerequisites, failures, scope changes or required human approval.",
+    "Return the scoped result and hand it to a human reviewer; do not approve your own work."
+  ],
+  "stopConditions": [
+    "JavaScript is not the selected variant or runtime is unknown.",
+    "A dependency or architectural change would be needed outside the approved scope.",
+    "Any mandatory rule conflict or unverified permission.",
+    "Required quality gate failed, not executed or blocked."
+  ],
+  "qualityGates": [
+    {
+      "id": "S05-G01",
+      "name": "Syntax",
+      "criterion": "Changed JavaScript files parse on the declared runtime.",
+      "evidence": "Record node --check and relevant lint output if configured."
+    },
+    {
+      "id": "S05-G02",
+      "name": "Tests",
+      "criterion": "Contract and boundary tests pass in the selected variant.",
+      "evidence": "Record node --test or the project test command and actual result."
+    }
+  ],
+  "evidence": {
+    "allowedStatuses": [
+      "PASS",
+      "FAIL",
+      "NOT_EXECUTED",
+      "BLOCKED",
+      "NOT_APPLICABLE"
+    ],
+    "reviewRequired": true,
+    "requiredFields": [
+      "gateId",
+      "status",
+      "method",
+      "observed",
+      "artifact",
+      "revision"
+    ],
+    "noAutomaticApproval": true
+  },
+  "traceability": {
+    "directIssueIds": [],
+    "languageConditional": true,
+    "requirementIds": [
+      "FR-001",
+      "FR-002",
+      "FR-003",
+      "FR-004",
+      "FR-005",
+      "FR-006",
+      "FR-007",
+      "FR-008",
+      "FR-009",
+      "FR-010",
+      "FR-011",
+      "FR-012",
+      "FR-013",
+      "FR-014",
+      "FR-015",
+      "FR-016",
+      "FR-017",
+      "FR-018",
+      "NFR-001",
+      "NFR-002",
+      "NFR-003",
+      "NFR-004",
+      "NFR-005",
+      "NFR-006",
+      "NFR-007",
+      "NFR-008",
+      "NFR-009",
+      "NFR-010",
+      "NFR-011",
+      "NFR-012",
+      "NFR-013",
+      "NFR-014",
+      "SEC-001",
+      "SEC-002",
+      "SEC-003",
+      "SEC-004",
+      "SEC-005",
+      "SEC-006",
+      "SEC-007",
+      "SEC-008",
+      "SEC-009",
+      "SEC-010"
+    ],
+    "candidateId": "S05"
+  },
+  "example": "For ISS-022, Array.from(text) prevents accidental UTF-16 surrogate splitting. No fs or fetch in the pure chunker."
+}

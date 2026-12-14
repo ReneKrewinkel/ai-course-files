@@ -1,0 +1,10 @@
+FROM python:3.12-slim
+WORKDIR /course
+COPY baseline/module-02/examples/python/requirements.txt /tmp/requirements-02.txt
+COPY baseline/module-05/examples/python/requirements.txt /tmp/requirements-05.txt
+RUN pip install --no-cache-dir -r /tmp/requirements-02.txt -r /tmp/requirements-05.txt
+COPY baseline /course/baseline
+COPY examples/fixtures/documents.json /course/examples/fixtures/documents.json
+USER 65534:65534
+WORKDIR /course/baseline/module-02/examples/python
+CMD ["python","-B","m06_live_server.py"]

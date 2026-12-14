@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="440" viewBox="0 0 1040 440" role="img" aria-labelledby="t d"><title id="t">MCP: beschrijving is geen autorisatie</title><desc id="d">S18 specificeert gedrag; de host en server dwingen echte toegangsrechten af.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 4L0 8Z" fill="#526477"/></marker></defs>
+<rect x="0" y="0" width="1040" height="440" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1040" height="7" rx="0" fill="#345e91" stroke="none" stroke-width="1.5"/>
+<text x="36" y="38" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#345e91" text-anchor="start">MODULE 08  /  FIGUUR 10</text>
+<text x="36" y="77" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#182635" text-anchor="start">MCP: beschrijving is geen autorisatie</text>
+<text x="36" y="106" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">S18 specificeert gedrag; de host en server dwingen echte toegangsrechten af.</text>
+<line x1="36" y1="124" x2="1004" y2="124" stroke="#a9b5c3" stroke-width="2"  />
+<rect x="36" y="150" width="275" height="133" rx="7" fill="#e8f0fa" stroke="#345e91" stroke-width="1.5"/>
+<text x="51" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Skill S18</text>
+<text x="51" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Toolnaam en schema</text>
+<text x="51" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Input valideren</text>
+<text x="51" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Stop bij mismatch</text>
+<rect x="389" y="150" width="262" height="133" rx="7" fill="#fff2e1" stroke="#9a612b" stroke-width="1.5"/>
+<text x="404" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">Runtime policy</text>
+<text x="404" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Server-identiteit</text>
+<text x="404" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Scope / allowlist</text>
+<text x="404" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Deny by default</text>
+<rect x="729" y="150" width="275" height="133" rx="7" fill="#e9f4ed" stroke="#386c53" stroke-width="1.5"/>
+<text x="744" y="179" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182635" text-anchor="start">MCP-server</text>
+<text x="744" y="207" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Eigen autorisatie</text>
+<text x="744" y="229" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">Voert toegestane</text>
+<text x="744" y="251" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#526477" text-anchor="start">handelingen uit</text>
+<line x1="311" y1="216" x2="389" y2="216" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<line x1="651" y1="216" x2="729" y2="216" stroke="#526477" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="36" y="308" width="968" height="43" rx="5" fill="#f7f9fc" stroke="#526477" stroke-width="1.5"/>
+<text x="520" y="336" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#526477" text-anchor="middle">search_knowledge: preview toegestaan   |   onbekende tool: DENIED</text>
+<line x1="36" y1="395" x2="1004" y2="395" stroke="#a9b5c3" stroke-width="2"  />
+<text x="36" y="420" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#526477" text-anchor="start">De cursuspreview voert geen MCP-handeling of netwerkrequest uit.</text>
+</svg>

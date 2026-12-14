@@ -1,0 +1,34 @@
+# Definition of Done — module 07
+
+- [ ] Bronbaseline ongewijzigd
+- [ ] 42 requirement-ID’s herkenbaar
+- [ ] 17 component-ID’s herkenbaar
+- [ ] 64 functie-ID’s behouden
+- [ ] 50 issue-ID’s aanwezig
+- [ ] Skill-catalogus heeft unieke IDs
+- [ ] Elke kandidaat heeft een doel
+- [ ] Elke kandidaat heeft scope
+- [ ] Elke kandidaat heeft validatie-intentie
+- [ ] Elke kandidaat heeft uitsluitingen
+- [ ] Alle dependencies verwijzen naar bekende Skills
+- [ ] Geen cycles
+- [ ] Zes issues inhoudelijk beoordeeld
+- [ ] Open vragen behouden
+- [ ] Issuedependencies behouden
+- [ ] Taalkeuze expliciet
+- [ ] Generieke en projectspecifieke kandidaten onderscheiden
+- [ ] Twee contextmanifesten aanwezig
+- [ ] Contextbudget inclusief reserve
+- [ ] Budgetoverschrijding blokkeert
+- [ ] Overlap geregistreerd
+- [ ] Conflict geregistreerd
+- [ ] Geen geheime data in context
+- [ ] MCP-toolanalyse aanwezig
+- [ ] n8n-workflowanalyse aanwezig
+- [ ] JavaScript-tests uitgevoerd
+- [ ] Python-tests uitgevoerd
+- [ ] Extra negatief testscenario uitgevoerd
+- [ ] Geen verzonnen bewijs
+- [ ] Kennistoets minimaal 15/20
+- [ ] Mondelinge toelichting voldoende
+- [ ] Reviewstatus en vervolg naar module 08 vastgelegd

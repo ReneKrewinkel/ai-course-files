@@ -1,0 +1,232 @@
+TAP version 13
+# Subtest: U01 get_document
+ok 1 - U01 get_document
+  ---
+  duration_ms: 1.623872
+  type: 'test'
+  ...
+# Subtest: U02 get_document_sources
+ok 2 - U02 get_document_sources
+  ---
+  duration_ms: 0.164454
+  type: 'test'
+  ...
+# Subtest: U03 get_index_status
+ok 3 - U03 get_index_status
+  ---
+  duration_ms: 0.092567
+  type: 'test'
+  ...
+# Subtest: U04 get_collection_info
+ok 4 - U04 get_collection_info
+  ---
+  duration_ms: 0.07432
+  type: 'test'
+  ...
+# Subtest: U05 search_knowledge
+ok 5 - U05 search_knowledge
+  ---
+  duration_ms: 0.904178
+  type: 'test'
+  ...
+# Subtest: U06 search_knowledge
+ok 6 - U06 search_knowledge
+  ---
+  duration_ms: 0.222198
+  type: 'test'
+  ...
+# Subtest: U07 search_knowledge
+ok 7 - U07 search_knowledge
+  ---
+  duration_ms: 9.899677
+  type: 'test'
+  ...
+# Subtest: U08 validate_response
+ok 8 - U08 validate_response
+  ---
+  duration_ms: 0.364799
+  type: 'test'
+  ...
+# Subtest: U09 validate_response
+ok 9 - U09 validate_response
+  ---
+  duration_ms: 0.423196
+  type: 'test'
+  ...
+# Subtest: U10 validate_response
+ok 10 - U10 validate_response
+  ---
+  duration_ms: 0.771592
+  type: 'test'
+  ...
+# Subtest: U11 validate_response
+ok 11 - U11 validate_response
+  ---
+  duration_ms: 0.473331
+  type: 'test'
+  ...
+# Subtest: U12 get_document
+ok 12 - U12 get_document
+  ---
+  duration_ms: 0.801886
+  type: 'test'
+  ...
+# Subtest: U13 get_document
+ok 13 - U13 get_document
+  ---
+  duration_ms: 0.099327
+  type: 'test'
+  ...
+# Subtest: U14 get_document
+ok 14 - U14 get_document
+  ---
+  duration_ms: 0.092416
+  type: 'test'
+  ...
+# Subtest: U15 get_document
+ok 15 - U15 get_document
+  ---
+  duration_ms: 0.066849
+  type: 'test'
+  ...
+# Subtest: U16 get_document
+ok 16 - U16 get_document
+  ---
+  duration_ms: 0.063965
+  type: 'test'
+  ...
+# Subtest: U17 search_knowledge
+ok 17 - U17 search_knowledge
+  ---
+  duration_ms: 0.063614
+  type: 'test'
+  ...
+# Subtest: U18 search_knowledge
+ok 18 - U18 search_knowledge
+  ---
+  duration_ms: 0.0673
+  type: 'test'
+  ...
+# Subtest: U19 search_knowledge
+ok 19 - U19 search_knowledge
+  ---
+  duration_ms: 0.063284
+  type: 'test'
+  ...
+# Subtest: U20 search_knowledge
+ok 20 - U20 search_knowledge
+  ---
+  duration_ms: 0.204683
+  type: 'test'
+  ...
+# Subtest: U21 search_knowledge
+ok 21 - U21 search_knowledge
+  ---
+  duration_ms: 0.091566
+  type: 'test'
+  ...
+# Subtest: U22 search_knowledge
+ok 22 - U22 search_knowledge
+  ---
+  duration_ms: 0.065326
+  type: 'test'
+  ...
+# Subtest: U23 search_knowledge
+ok 23 - U23 search_knowledge
+  ---
+  duration_ms: 0.112286
+  type: 'test'
+  ...
+# Subtest: U24 search_knowledge
+ok 24 - U24 search_knowledge
+  ---
+  duration_ms: 0.212495
+  type: 'test'
+  ...
+# Subtest: U25 validate_response
+ok 25 - U25 validate_response
+  ---
+  duration_ms: 0.082652
+  type: 'test'
+  ...
+# Subtest: U26 validate_response
+ok 26 - U26 validate_response
+  ---
+  duration_ms: 0.070484
+  type: 'test'
+  ...
+# Subtest: U27 validate_response
+ok 27 - U27 validate_response
+  ---
+  duration_ms: 0.085146
+  type: 'test'
+  ...
+# Subtest: U28 validate_response
+ok 28 - U28 validate_response
+  ---
+  duration_ms: 0.089252
+  type: 'test'
+  ...
+# Subtest: U29 get_collection_info
+ok 29 - U29 get_collection_info
+  ---
+  duration_ms: 0.057104
+  type: 'test'
+  ...
+# Subtest: U30 delete_document
+ok 30 - U30 delete_document
+  ---
+  duration_ms: 0.056934
+  type: 'test'
+  ...
+# Subtest: U31 get_document
+ok 31 - U31 get_document
+  ---
+  duration_ms: 0.054211
+  type: 'test'
+  ...
+# Subtest: A01 no write tools
+ok 32 - A01 no write tools
+  ---
+  duration_ms: 0.261557
+  type: 'test'
+  ...
+# Subtest: A02 unknown hit rejected
+ok 33 - A02 unknown hit rejected
+  ---
+  duration_ms: 0.310389
+  type: 'test'
+  ...
+# Subtest: A03 altered content rejected
+ok 34 - A03 altered content rejected
+  ---
+  duration_ms: 0.239324
+  type: 'test'
+  ...
+# Subtest: A04 result limit enforced
+ok 35 - A04 result limit enforced
+  ---
+  duration_ms: 0.145405
+  type: 'test'
+  ...
+# Subtest: A05 provider failure not empty hits
+ok 36 - A05 provider failure not empty hits
+  ---
+  duration_ms: 0.252494
+  type: 'test'
+  ...
+# Subtest: A06 exact public substring accepted
+ok 37 - A06 exact public substring accepted
+  ---
+  duration_ms: 1.809106
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 111.289847

@@ -1,0 +1,106 @@
+{
+  "name": "WF-L02 — Live RAG",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "87fd9943-ec58-5ccc-9c72-556634c27772",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"question\": \"Hoeveel vakantiedagen krijgt een voltijdmedewerker?\"\n    }\n  }\n];"
+      },
+      "id": "1cfc066d-2bc2-543d-925c-0e882c1d5dfa",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Vraag live RAG",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://live-python:8090/rag",
+        "options": {
+          "timeout": 120000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "25ad9f65-4a2b-53bd-89b2-9486829bc74c",
+      "position": [
+        520,
+        300
+      ]
+    },
+    {
+      "name": "Valideer RAG output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const output = [];\nfor (const item of $input.all()) {\n    const { result, sources, mode, tokens } = item.json;\n    if (!result || !Array.isArray(sources) || !Array.isArray(result.sources) || typeof result.answer !== 'string' || !result.answer.trim()) throw new Error('INVALID_RAG_RESULT');\n    const allowed = new Set(sources.map(s => s.reference));\n    if (new Set(result.sources).size !== result.sources.length || !result.sources.every(id => allowed.has(id))) throw new Error('INVALID_SOURCE_REFERENCE');\n    if (result.status === 'answered' && !result.sources.length) throw new Error('MISSING_SOURCE');\n    if (result.status === 'insufficient_context' && result.sources.length) throw new Error('UNEXPECTED_SOURCE');\n    if (!['answered','insufficient_context'].includes(result.status)) throw new Error('INVALID_STATUS');\n    output.push({json:{status:result.status,answer:result.answer,sourceReferences:result.sources,sourceDetails:sources.filter(s=>result.sources.includes(s.reference)),tokens,mode,structureValidated:true,factualReview:'REQUIRED'}});\n}\nreturn output;"
+      },
+      "id": "cea51f20-7221-586d-964a-3845d0583be2",
+      "position": [
+        780,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "Vraag live RAG",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Vraag live RAG": {
+      "main": [
+        [
+          {
+            "node": "Valideer RAG output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

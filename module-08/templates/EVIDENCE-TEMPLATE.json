@@ -1,0 +1,14 @@
+{
+  "skillId": "SXX",
+  "revision": "REPLACE_WITH_EXERCISE_REVISION",
+  "results": [
+    {
+      "gateId": "SXX-G01",
+      "status": "NOT_EXECUTED",
+      "method": "Planned check",
+      "observed": "No actual observation recorded",
+      "artifact": "Pending evidence",
+      "revision": "REPLACE_WITH_EXERCISE_REVISION"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "name": "WF-08 — Agentic development orchestrator",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "21862749-298b-5933-bc73-e06123a96258",
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "name": "Demo input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [\n  {\n    \"json\": {\n      \"issueId\": \"ISS-001\",\n      \"proposalId\": \"REPLACE\",\n      \"digest\": \"REPLACE\"\n    }\n  }\n];"
+      },
+      "id": "1d04d372-8f16-57e9-bd50-2772c14fb759",
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "name": "Orchestrator gate",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://python-lab:8080/orchestrate",
+        "options": {
+          "timeout": 10000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "id": "2861a1af-ecea-5b52-b69f-833e2eec7301",
+      "position": [
+        520,
+        300
+      ]
+    },
+    {
+      "name": "Demo plan toegestaan?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "ffb746e0-145c-5804-9e67-1cc60c166a2d",
+              "leftValue": "={{ $json.status === \"DEMO_PLAN_ONLY\" }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "position": [
+        780,
+        300
+      ],
+      "id": "1affdd94-2676-5d15-ac7e-61039114185b"
+    },
+    {
+      "name": "Preview only",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(i=>({json:{...i.json,nextAction:\"HUMAN_REVIEW_ONLY\"}}));"
+      },
+      "position": [
+        1040,
+        150
+      ],
+      "id": "8fd96de1-07e6-5b0d-aec3-a272d2e09cb4"
+    },
+    {
+      "name": "Blocked",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return $input.all().map(i=>({json:{...i.json,nextAction:\"STOP\"}}));"
+      },
+      "position": [
+        1040,
+        450
+      ],
+      "id": "f5fe7394-e712-59e0-8562-e82457a620ec"
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Demo input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo input": {
+      "main": [
+        [
+          {
+            "node": "Orchestrator gate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Orchestrator gate": {
+      "main": [
+        [
+          {
+            "node": "Demo plan toegestaan?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo plan toegestaan?": {
+      "main": [
+        [
+          {
+            "node": "Preview only",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Blocked",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

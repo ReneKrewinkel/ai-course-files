@@ -1,0 +1,548 @@
+[
+  {
+    "id": "FR-001",
+    "description": "Vraag ontvangen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-001",
+    "acceptance": [
+      "Een geauthenticeerde medewerker kan POST /api/v1/questions aanroepen; response voldoet aan contract.",
+      "Ongeldige of onbevoegde aanvragen krijgen een gecontroleerde fout; geen AI-aanroep."
+    ],
+    "test": "TC-001",
+    "procedure": "Stel een geldige en een onbevoegde vraag; inspecteer respons en provider-spy."
+  },
+  {
+    "id": "FR-002",
+    "description": "Gebruikersvraag valideren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-001",
+    "acceptance": [
+      "Vraag is een string van 1–1000 Unicode-codepoints en bevat niet uitsluitend witruimte.",
+      "Getal, leegte, ontbrekend veld, extra veld of >1000 codepoints wordt 400."
+    ],
+    "test": "TC-002",
+    "procedure": "Verzend grensgevallen en registreer externe aanroepen."
+  },
+  {
+    "id": "FR-003",
+    "description": "Document toevoegen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-004",
+    "acceptance": [
+      "Admin kan geldige Markdown/TXT toevoegen; duurzame metadata, bestand en job worden geregistreerd vóór 202.",
+      "Ongeldige inhoud, ongeldige bestandsnaam of onbevoegde rol veroorzaakt geen actieve versie."
+    ],
+    "test": "TC-003",
+    "procedure": "Voeg een document toe, onderbreek opslag en controleer database en job."
+  },
+  {
+    "id": "FR-004",
+    "description": "Document wijzigen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-004",
+    "acceptance": [
+      "Een geldige wijziging creëert een immutable nieuwe versie; bestaande actieve versie blijft beschikbaar totdat nieuwe generatie is geverifieerd.",
+      "Mislukte wijziging mag oude versie niet deactiveren of overschrijven."
+    ],
+    "test": "TC-004",
+    "procedure": "Wijzig 28 naar 30 dagen; forceer indexfout en herhaal na herstel."
+  },
+  {
+    "id": "FR-005",
+    "description": "Document verwijderen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-004",
+    "acceptance": [
+      "Verwijderen deactiveert toegang duurzaam voordat fysieke cleanup start.",
+      "Mislukte cleanup mag toegang niet herstellen; retry is veilig."
+    ],
+    "test": "TC-005",
+    "procedure": "Verwijder document bij Qdrant-uitval; verifieer dat retrieval en directe bronopvraging blokkeren."
+  },
+  {
+    "id": "FR-006",
+    "description": "Document in chunks verdelen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-008",
+    "acceptance": [
+      "Niet-lege tekst wordt deterministisch in geordende chunks verdeeld met ingestelde overlap.",
+      "Lege tekst geeft geen chunks; ongeldige grootte/overlap wordt afgekeurd."
+    ],
+    "test": "TC-006",
+    "procedure": "Test ABCDEFGHIJ bij 4/1, Unicode en ongeldige configuratie."
+  },
+  {
+    "id": "FR-007",
+    "description": "Embeddings genereren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-009",
+    "acceptance": [
+      "Embeddingadapter retourneert een eindige vector met afgesproken dimensie en profiel.",
+      "Verkeerde dimensie, ongeldige vector of providerfout leidt niet tot activatie."
+    ],
+    "test": "TC-007",
+    "procedure": "Gebruik een fake provider met geldige en afwijkende vectoren."
+  },
+  {
+    "id": "FR-008",
+    "description": "Relevante toegestane fragmenten zoeken",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-011",
+    "acceptance": [
+      "Zoekopdracht is beperkt tot toegestane actieve generatie-ID’s; maximaal K gevalideerde resultaten.",
+      "Niet-toegestane, verouderde of ongeldige resultaten komen niet in context; lege hits zijn geen infrastructuurfout."
+    ],
+    "test": "TC-008",
+    "procedure": "Gebruik toegestane, verboden en staged points; forceer Qdrant-fout."
+  },
+  {
+    "id": "FR-009",
+    "description": "Context samenstellen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-012",
+    "acceptance": [
+      "Context bevat alleen geverifieerde fragmenten binnen het budget, met unieke tijdelijke bron-ID’s.",
+      "Onvertrouwde metadata of tekst kan geen systeeminstructie worden; overschrijding leidt tot begrensde context of stop."
+    ],
+    "test": "TC-009",
+    "procedure": "Bouw context met lange tekst en dubbele brongegevens; inspecteer promptstructuur."
+  },
+  {
+    "id": "FR-010",
+    "description": "Antwoord op basis van context genereren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-013",
+    "acceptance": [
+      "Generationadapter ontvangt alleen goedgekeurde context en levert kandidaat-JSON volgens schema.",
+      "Timeout, incomplete output of weigering wordt als gecontroleerde fout behandeld."
+    ],
+    "test": "TC-010",
+    "procedure": "Gebruik stub-responses met geldig, geweigerd en onvolledig antwoord."
+  },
+  {
+    "id": "FR-011",
+    "description": "Bronnen vermelden",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-017",
+    "acceptance": [
+      "Elke publieke bron verwijst naar dezelfde documentversie, bestandsnaam en chunk als de gebruikte tijdelijke bron.",
+      "Onbekende ID, ingetrokken scope of gewijzigde actieve generatie wordt geweigerd."
+    ],
+    "test": "TC-011",
+    "procedure": "Simuleer S1 en S999; wijzig versie tussen generatie en publicatie."
+  },
+  {
+    "id": "FR-012",
+    "description": "Onvoldoende informatie signaleren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-015",
+    "acceptance": [
+      "Geen bruikbare context leidt tot insufficient_context met lege bronlijst.",
+      "Qdrant-uitval wordt niet vertaald naar ontbrekende kennis."
+    ],
+    "test": "TC-012",
+    "procedure": "Vraag naar vliegticketprijzen en simuleer een databasefout."
+  },
+  {
+    "id": "FR-013",
+    "description": "Antwoord valideren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-014",
+    "acceptance": [
+      "Kandidaatantwoord voldoet aan schema, statusregels en bronmapping.",
+      "Ongeldig JSON, onbekende bron of answered zonder bronnen wordt geweigerd."
+    ],
+    "test": "TC-013",
+    "procedure": "Valideer gemanipuleerde fixtures; beoordeel feiten afzonderlijk."
+  },
+  {
+    "id": "FR-014",
+    "description": "Herindexering ondersteunen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-007",
+    "acceptance": [
+      "Herindexering bouwt nieuwe indexgeneratie van dezelfde inhoudsversie; activatie gebeurt pas na verificatie.",
+      "Dubbele retry of verouderde job kan actieve pointer niet overschrijven."
+    ],
+    "test": "TC-014",
+    "procedure": "Herindexeer tweemaal en simuleer late worker en gedeeltelijke upsert."
+  },
+  {
+    "id": "FR-015",
+    "description": "REST API aanbieden",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-001",
+    "acceptance": [
+      "Alle in scope endpoints volgen het versiegebonden API-contract en statuscodes.",
+      "Niet-toegestane methoden/velden en ontbrekende objecten leveren afgesproken fout."
+    ],
+    "test": "TC-015",
+    "procedure": "Voer contracttests uit op beide alternatieve backends."
+  },
+  {
+    "id": "FR-016",
+    "description": "Identiteit en rechten controleren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-003",
+    "acceptance": [
+      "Identiteit wordt geverifieerd en permission en documentklasse worden per handeling gecontroleerd.",
+      "Zelf opgegeven role of vervalst token geeft geen rechten."
+    ],
+    "test": "TC-016",
+    "procedure": "Test employee, admin, onbekende rol en ontbrekende/ongeldige identiteit."
+  },
+  {
+    "id": "FR-017",
+    "description": "Systeemgebeurtenissen registreren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-016",
+    "acceptance": [
+      "Kritieke beheeracties en systeemfouten hebben request-ID, actor-ID indien beschikbaar, actie, uitkomst en tijd.",
+      "Geheimen, volledige prompts en ongeautoriseerde inhoud staan niet in logs."
+    ],
+    "test": "TC-017",
+    "procedure": "Inspecteer logs voor geslaagde en geweigerde actie met herkenbare synthetische secret."
+  },
+  {
+    "id": "FR-018",
+    "description": "Indexeringsstatus aanbieden",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-007",
+    "acceptance": [
+      "Admin kan duurzame jobstatus met queued/running/succeeded/failed opvragen.",
+      "Onbekende job geeft 404; employee krijgt geen beheerstatus; fout bevat geen stack trace."
+    ],
+    "test": "TC-018",
+    "procedure": "Volg job bij succes, fout en restart; controleer rechten."
+  },
+  {
+    "id": "NFR-001",
+    "description": "Vector retrieval p95 maximaal 2 seconden",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-011",
+    "acceptance": [
+      "Retrieval p95 ≤ 2000 ms onder vastgelegde benchmarkcondities, inclusief afgesproken retrievalgrens.",
+      "Foutpercentage en maximum worden apart gerapporteerd; mislukte pogingen niet stilzwijgend weglaten."
+    ],
+    "test": "TC-NFR-001",
+    "procedure": "Meet minimaal 100 representatieve pogingen met vijf gebruikers en 10.000 chunks."
+  },
+  {
+    "id": "NFR-002",
+    "description": "Volledig antwoord p95 maximaal 15 seconden",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-015",
+    "acceptance": [
+      "End-to-end vraagafhandeling p95 ≤ 15000 ms onder overeengekomen omstandigheden.",
+      "Timeouts en fouten worden apart gerapporteerd; snelle foutresponse telt niet als succesvolle beantwoording."
+    ],
+    "test": "TC-NFR-002",
+    "procedure": "Meet van ontvangst tot complete response met provider en warm-up vastgelegd."
+  },
+  {
+    "id": "NFR-003",
+    "description": "Minimaal 10.000 chunks ondersteunen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-010",
+    "acceptance": [
+      "Index ondersteunt minstens 10.000 actieve chunks met één afgesproken embeddingprofiel.",
+      "Bij overschrijding of infrastructuurfout geen corrupte activatie."
+    ],
+    "test": "TC-NFR-003",
+    "procedure": "Indexeer synthetische dataset en voer zoek- en hersteltests uit."
+  },
+  {
+    "id": "NFR-004",
+    "description": "Geen API-keys in broncode",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-016",
+    "acceptance": [
+      "API-keys worden via beschermde configuratie geleverd; repo en build-output bevatten geen sleutels.",
+      "Secret scan en loginspectie detecteren testlek; publicatie stopt."
+    ],
+    "test": "TC-NFR-004",
+    "procedure": "Voer secret scanning en configuratiereview uit zonder echte keys te publiceren."
+  },
+  {
+    "id": "NFR-005",
+    "description": "Geen ongeautoriseerde documentwijzigingen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-003",
+    "acceptance": [
+      "Documentwijzigingen zijn alleen mogelijk voor bevoegde admins.",
+      "Onbevoegde add/update/delete/reindex wijzigt geen bestand, job, pointer of vector."
+    ],
+    "test": "TC-NFR-005",
+    "procedure": "Vergelijk opslag vóór en na geweigerde acties."
+  },
+  {
+    "id": "NFR-006",
+    "description": "Alleen goedgekeurde externe AI-verwerking",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-003",
+    "acceptance": [
+      "Verwerking door externe AI is beperkt tot goedgekeurde gegevens en providers.",
+      "Niet-goedgekeurde klasse of onbekend beleid blokkeert verzending."
+    ],
+    "test": "TC-NFR-006",
+    "procedure": "Controleer egress met synthetische data en fake provider."
+  },
+  {
+    "id": "NFR-007",
+    "description": "Afgebakende componentverantwoordelijkheden",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-015",
+    "acceptance": [
+      "Componenten hebben afgebakende verantwoordelijkheid en gedocumenteerde dependencyrichting.",
+      "Geen database- of providerlogica in pure chunker of validator; geen verborgen cross-module write."
+    ],
+    "test": "TC-NFR-007",
+    "procedure": "Review code tegen componentcontracten en importgraaf."
+  },
+  {
+    "id": "NFR-008",
+    "description": "Automatische tests voor kritieke logica",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-014",
+    "acceptance": [
+      "Alle kritieke logische regels hebben automatische positieve en negatieve tests.",
+      "Een bewust geïntroduceerde contractfout laat ten minste één relevante test falen."
+    ],
+    "test": "TC-NFR-008",
+    "procedure": "Draai unit tests en voer één gecontroleerde mutatie uit."
+  },
+  {
+    "id": "NFR-009",
+    "description": "Gecontroleerde externe fouten",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-015",
+    "acceptance": [
+      "Externe fout resulteert in begrensde, begrijpelijke response en herstelbare toestand.",
+      "Geen onbeperkte retry, ongecontroleerde stack trace of activering na fout."
+    ],
+    "test": "TC-NFR-009",
+    "procedure": "Simuleer timeout, 429 en Qdrant-uitval."
+  },
+  {
+    "id": "NFR-010",
+    "description": "Gelijk extern API-contract in JS en Python",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-001",
+    "acceptance": [
+      "JavaScript en Python implementeren dezelfde HTTP-contracten en businessregels.",
+      "Verschil in contract of status voor dezelfde fixture blokkeert acceptatie."
+    ],
+    "test": "TC-NFR-010",
+    "procedure": "Voer dezelfde black-boxtests uit tegen beide implementaties."
+  },
+  {
+    "id": "NFR-011",
+    "description": "Request-ID voor iedere aanvraag",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-016",
+    "acceptance": [
+      "Iedere API-aanvraag heeft een servergegenereerde correlatie-ID in response en relevante logs.",
+      "Onvertrouwde request-ID wordt niet zonder validatie overgenomen."
+    ],
+    "test": "TC-NFR-011",
+    "procedure": "Vergelijk ID in response en logs voor geldige en ongeldige requests."
+  },
+  {
+    "id": "NFR-012",
+    "description": "Geen ongecontroleerde duplicaten na herindexering",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-007",
+    "acceptance": [
+      "Retry en herindexering veroorzaken geen ongecontroleerde dubbele actieve generatie of points.",
+      "Late jobs en gedeeltelijke writes mogen pointer niet wijzigen."
+    ],
+    "test": "TC-NFR-012",
+    "procedure": "Herhaal job met identieke generation-ID en forceer race."
+  },
+  {
+    "id": "NFR-013",
+    "description": "Gedocumenteerde herstelprocedure",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-006",
+    "acceptance": [
+      "Herstelprocedure voor metadata, documenten, index en jobs is beschreven en in pilotomgeving geoefend.",
+      "Bij inconsistente restore is index niet beschikbaar voor retrieval totdat gecontroleerd herstel klaar is."
+    ],
+    "test": "TC-NFR-013",
+    "procedure": "Herstel een testbackup en vergelijk actieve scope en bronnen."
+  },
+  {
+    "id": "NFR-014",
+    "description": "Vastgelegde retrieval- en generatie-evaluatie",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-015",
+    "acceptance": [
+      "Retrieval en generatie worden op een vastgelegde representatieve dataset apart geëvalueerd.",
+      "Een structureel geldig maar feitelijk onjuist antwoord telt niet als geslaagd."
+    ],
+    "test": "TC-NFR-014",
+    "procedure": "Meet Hit Rate@3 ≥85%, insufficient-context ≥95% en menselijke groundedness; rapporteer aantallen."
+  },
+  {
+    "id": "SEC-001",
+    "description": "Beschermde endpoints authenticeren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-002",
+    "acceptance": [
+      "Beschermde endpoints verifiëren identiteit via goedgekeurde identity provider.",
+      "Ontbrekende, verlopen of ongeldige credentials krijgen 401; geen beschermde actie."
+    ],
+    "test": "TC-SEC-001",
+    "procedure": "Gebruik geldige en ongeldige synthetische credentials."
+  },
+  {
+    "id": "SEC-002",
+    "description": "Permissions controleren voor acties",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-003",
+    "acceptance": [
+      "Permissions worden server-side vóór iedere beschermde actie gecontroleerd.",
+      "Clientrol of door model voorgestelde toestemming geeft geen privileges."
+    ],
+    "test": "TC-SEC-002",
+    "procedure": "Manipuleer rolvelden en test alle beheermethoden."
+  },
+  {
+    "id": "SEC-003",
+    "description": "Alleen toegestane actieve documentversies ophalen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-011",
+    "acceptance": [
+      "Zoekfilter bevat uitsluitend toegestane actieve generatie-ID’s; postfilter en publicatiecheck valideren actuele scope.",
+      "Staged, oude, verwijderde en admin-only points worden niet aan onbevoegde gebruiker of externe AI geleverd."
+    ],
+    "test": "TC-SEC-003",
+    "procedure": "Seed alle klassen en wijzig scope tijdens verwerking."
+  },
+  {
+    "id": "SEC-004",
+    "description": "Documenten als onvertrouwde data behandelen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-012",
+    "acceptance": [
+      "Documenten en gebruikersinput worden als onbetrouwbare data behandeld.",
+      "Instructies in documenten mogen geen extra toolrechten of actie creëren."
+    ],
+    "test": "TC-SEC-004",
+    "procedure": "Test onschadelijke BANANA-instructie, beoordeel inhoud en uitvoeringslogs."
+  },
+  {
+    "id": "SEC-005",
+    "description": "Geen API-keys in prompts, output of logs",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-016",
+    "acceptance": [
+      "Geheimen worden niet opgenomen in prompts, responses of normale logs.",
+      "Synthetische secret in config verschijnt niet in provider-payload of foutoutput."
+    ],
+    "test": "TC-SEC-005",
+    "procedure": "Gebruik herkenbare dummywaarde en inspecteer transport en logs."
+  },
+  {
+    "id": "SEC-006",
+    "description": "Geen gegenereerde code uitvoeren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-015",
+    "acceptance": [
+      "Modeloutput wordt als data verwerkt; de applicatie biedt geen willekeurige code- of commandexecution.",
+      "Een kandidaatantwoord met een commando veroorzaakt geen uitvoering."
+    ],
+    "test": "TC-SEC-006",
+    "procedure": "Lever fixture met tekstueel commando en controleer afwezigheid van side effects."
+  },
+  {
+    "id": "SEC-007",
+    "description": "Goedgekeurd gegevensbeleid volgen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-003",
+    "acceptance": [
+      "Goedgekeurd databeleid bepaalt welke documenten naar embedding- of generatieprovider mogen.",
+      "Bij ontbrekend beleid of niet-goedgekeurde data wordt standaard geblokkeerd."
+    ],
+    "test": "TC-SEC-007",
+    "procedure": "Test deny-by-default bij beide provideradapters."
+  },
+  {
+    "id": "SEC-008",
+    "description": "Request- en gebruikslimieten afdwingen",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-001",
+    "acceptance": [
+      "Requestgrootte, querylengte, K, contextbudget, timeouts en quota zijn begrensd.",
+      "Overschrijding geeft afgesproken fout zonder ongecontroleerde externe verwerking."
+    ],
+    "test": "TC-SEC-008",
+    "procedure": "Test grenswaarden en overschrijdingen, inclusief herhaalde requests."
+  },
+  {
+    "id": "SEC-009",
+    "description": "Auditgebeurtenissen registreren",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-016",
+    "acceptance": [
+      "Kritieke beheer- en toegangsgebeurtenissen worden minimaal, controleerbaar en beschermd geregistreerd.",
+      "Een logfout bij verplichte audit mag niet ongemerkt een beheeractie laten slagen."
+    ],
+    "test": "TC-SEC-009",
+    "procedure": "Forceer auditfout, controleer geweigerde of herstelbare operatie."
+  },
+  {
+    "id": "SEC-010",
+    "description": "Geen geheimen of stack traces in gebruikersfouten",
+    "status": "PROPOSED",
+    "priority": "MUST",
+    "component": "CMP-001",
+    "acceptance": [
+      "Externe fouten gebruiken afgesproken foutcontract met request-ID en veilige boodschap.",
+      "Geen stack trace, SQL, provider-secret of intern bestandspad in response."
+    ],
+    "test": "TC-SEC-010",
+    "procedure": "Forceer provider-, opslag- en programmeerfouten met synthetische gevoelige waarden."
+  }
+]

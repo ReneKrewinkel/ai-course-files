@@ -1,0 +1,1 @@
+export const isValidResult = r => Boolean(r && typeof r === 'object' && !Array.isArray(r) && Object.keys(r).length === 4 && ['title','explanation','example'].every(k => typeof r[k] === 'string' && r[k].trim()) && ['beginner','intermediate','advanced'].includes(r.level));
